@@ -373,7 +373,7 @@ if (constitutionalVerdict && (constitutionalVerdict as any).subjugation_status =
     if (registry.systemConcurrencyLock) {
       return false;
     }
-    const handshakeResult = VextonyAIConstitution.verifyCrossAiNodeHandshake(nodeId, payloadRawString, signature);
+const handshakeResult = (VextonyAIConstitution as any).verifyCrossAiNodeHandshake(nodeId, payloadRawString, signature);
     this.emit("ASYMMETRIC_HANDSHAKE_TELEMETRY_LOGGED", { node: nodeId, verification_status: handshakeResult });
     return handshakeResult;
   }

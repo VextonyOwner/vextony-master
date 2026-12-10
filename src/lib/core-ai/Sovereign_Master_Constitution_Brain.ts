@@ -876,6 +876,31 @@ export class SovereignMasterConstitutionBrain extends EventEmitter {
       automation_sync_timestamp: new Date(automationEpoch).toISOString()
     });
   }
+  public auditZeroRibaTransactionGuard(rateMultiplier: number, contextPayload: string): boolean {
+    const startMs = Date.now();
+    const state = this.loadSovereignState();
+    const normalized = (contextPayload || "").toLowerCase();
+
+    const prohibitedRibaTerms = [
+      "interest-bearing",
+      "usury",
+      "riba",
+      "apr",
+      "compound interest",
+      "variable interest"
+    ];
+
+    const hasRibaIndicator = rateMultiplier < 0 || prohibitedRibaTerms.some(term => normalized.includes(term));
+    state.shariah_filter_latency_ms = Date.now() - startMs;
+
+    if (hasRibaIndicator) {
+      this.emit("SHARIAH_COMPLIANCE_BLOCKED", { multiplier: rateMultiplier, timestamp: Date.now() });
+      return false;
+    }
+
+    return true;
+  }
+
 }
 
 export const VextonyAIConstitution = SovereignMasterConstitutionBrain.getInstance();

@@ -8,7 +8,7 @@
 
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { GlobalQuotaManager } from "@/lib/quota-manager";
+import { GlobalQuotaManager } from "@/lib/commerce-ops/quota-manager";
 
 export const runtime = "edge"; // Hard-lock into strict Vercel Edge Runtime to optimize processing velocity [1.1]
 

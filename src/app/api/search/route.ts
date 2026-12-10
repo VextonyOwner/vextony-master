@@ -10,7 +10,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { GlobalSearchMagnet } from "@/engine/SovereignSearch";
 import { GlobalSearchBrain } from "@/engine/Sovereign_Search_Brain";
-import { GlobalQuotaManager } from "@/lib/quota-manager";
+import { GlobalQuotaManager } from "@/lib/commerce-ops/quota-manager";
 
 export const runtime = "edge"; // Enforce strict Vercel Edge Runtime validation natively
 

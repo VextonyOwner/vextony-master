@@ -6,7 +6,7 @@
  * [COGNITIVE PERSONALITY LAYER: LOCKED WITH MASTER ASIF'S SOVEREIGN OFFSHORE CONSTITUTION]
  */
 
-import { GlobalVortexBrain } from "./vortex.brain";
+import { GlobalVortexBrain } from "../core-ai/vortex.brain";
 
 export interface ITreasuryTaxManifest {
   readonly calculatorId: string;

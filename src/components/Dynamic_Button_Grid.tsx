@@ -2,8 +2,8 @@
 
 import React, { Component } from "react";
 import { createHash, randomBytes } from "crypto";
-import { VextonyAIConstitution } from "../lib/Sovereign_Master_Constitution_Brain";
-import { VextonyPayloadBuffer } from "../lib/Omni_Channel_Payload_Buffer";
+import { VextonyAIConstitution } from "../lib/core-ai/Sovereign_Master_Constitution_Brain";
+import { VextonyPayloadBuffer } from "../lib/core-ai/Omni_Channel_Payload_Buffer";
 
 // ============================================================================
 // 🏛️ LAYER 1: UNIVERSAL MULTI-TENANT CONFIGURATION MATRIX & TYPE INTERFACES

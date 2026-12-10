@@ -8,7 +8,7 @@
  * [INTEGRATED EXTENSION: 6-DIMENSIONAL NEXT-GEN QUANTUM ADAPTIVE CAPABILITIES - ZERO HARDCODED PRICES]
  */
 
-import { GlobalPriceController, ButtonAccessSpecification } from "./price-controller";
+import { GlobalPriceController, ButtonAccessSpecification } from "../monetization/price-controller";
 
 // FEATURE 1: Self-Healing Code Engine (স্বয়ংক্রিয় ত্রুটি সংশোধন)
 export class VextonySelfHealingEngine {

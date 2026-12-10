@@ -7,11 +7,13 @@ import {
   ISeoDominance
 } from "./Sovereign_Master_Constitution_Brain";
 
-// ============================================================================
-// 1. ENTERPRISE EXECUTION INTERFACES & MULTI-LLM TELEMETRY TYPES
-// ============================================================================
-
 export type LLMProviderName = "GEMINI" | "OPENAI" | "ANTHROPIC";
+
+export type CitationAuthorityDomain =
+  | "ACADEMIC_PEER_REVIEWED"
+  | "GOVERNMENT_STATS"
+  | "PRIMARY_SCRIPTURE"
+  | "VERIFIED_INDUSTRY";
 
 export interface IExecutionRequest {
   readonly topicTitle: string;
@@ -58,10 +60,6 @@ export interface IEliteArticleArtifact {
   };
 }
 
-// ============================================================================
-// 2. LIVE MULTI-LLM & AGENTIC RAG EXECUTION ENGINE
-// ============================================================================
-
 export class LiveAIExecutionEngine {
   private static instance: LiveAIExecutionEngine | null = null;
   private readonly semanticCacheStore: Map<string, IEliteArticleArtifact>;
@@ -89,9 +87,6 @@ export class LiveAIExecutionEngine {
     return createHash("sha256").update(normalized).digest("hex");
   }
 
-  // --------------------------------------------------------------------------
-  // STAGE 1: REAL-TIME WEB GROUNDING (PERPLEXITY-STYLE RAG SEARCH)
-  // --------------------------------------------------------------------------
   private async fetchLiveWebGrounding(query: string): Promise<IGroundedSearchSnippet[]> {
     const tavilyKey = process.env.TAVILY_API_KEY;
     const serperKey = process.env.SERPER_API_KEY;
@@ -117,7 +112,7 @@ export class LiveAIExecutionEngine {
           }));
         }
       } catch {
-        // Fall through to Serper or deterministic verified baseline
+        // Fallback to next provider
       }
     }
 
@@ -140,16 +135,13 @@ export class LiveAIExecutionEngine {
           }));
         }
       } catch {
-        // Fall through safely
+        // Fallback safely
       }
     }
 
     return [];
   }
 
-  // --------------------------------------------------------------------------
-  // STAGE 2: MULTI-LLM ADAPTERS WITH CIRCUIT-BREAKER FAILOVER
-  // --------------------------------------------------------------------------
   private async invokeGeminiAPI(systemPrompt: string, userPrompt: string, isHighTier: boolean): Promise<IProviderResponse> {
     const apiKey = process.env.GEMINI_API_KEY;
     if (!apiKey) throw new Error("GEMINI_API_KEY_MISSING");
@@ -171,9 +163,7 @@ export class LiveAIExecutionEngine {
       })
     });
 
-    if (!response.ok) {
-      throw new Error(`GEMINI_HTTP_${response.status}`);
-    }
+    if (!response.ok) throw new Error(`GEMINI_HTTP_${response.status}`);
 
     const payload = (await response.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
@@ -214,9 +204,7 @@ export class LiveAIExecutionEngine {
       })
     });
 
-    if (!response.ok) {
-      throw new Error(`OPENAI_HTTP_${response.status}`);
-    }
+    if (!response.ok) throw new Error(`OPENAI_HTTP_${response.status}`);
 
     const payload = (await response.json()) as {
       choices?: Array<{ message?: { content?: string } }>;
@@ -256,9 +244,7 @@ export class LiveAIExecutionEngine {
       })
     });
 
-    if (!response.ok) {
-      throw new Error(`ANTHROPIC_HTTP_${response.status}`);
-    }
+    if (!response.ok) throw new Error(`ANTHROPIC_HTTP_${response.status}`);
 
     const payload = (await response.json()) as {
       content?: Array<{ text?: string }>;
@@ -308,9 +294,6 @@ export class LiveAIExecutionEngine {
     throw new Error(`ALL_LLM_PROVIDERS_EXHAUSTED: [${errors.join(" | ")}]`);
   }
 
-  // --------------------------------------------------------------------------
-  // STAGE 3: SYSTEM-2 AGENTIC PIPELINE (GROUND -> DRAFT -> CRITIQUE -> REFINE)
-  // --------------------------------------------------------------------------
   public async executeAutonomousArticlePipeline(req: IExecutionRequest): Promise<IEliteArticleArtifact> {
     const pipelineStart = Date.now();
     const cacheKey = this.buildSemanticCacheKey(req);
@@ -372,7 +355,6 @@ export class LiveAIExecutionEngine {
     let parsedArticle = this.parseStructuredJsonPayload(initialDraftResponse.rawText, req.topicTitle);
     let refinementPasses = 0;
 
-    // System-2 Quality Audit & Auto-Refinement Loop
     let complianceVerdict = VextonyAIConstitution.auditShariahAndEthicalCompliance(parsedArticle.markdownBody);
     let readabilityReport = VextonyAIConstitution.evaluateHumanReadability(parsedArticle.markdownBody);
 
@@ -435,6 +417,13 @@ export class LiveAIExecutionEngine {
       .digest("hex")
       .toUpperCase();
 
+    const verifiedCitationObjects: ICitationVerification[] = verifiedCitationsResult.validSources.map(url => ({
+      sourceUrlOrDoi: url,
+      authorityDomain: "VERIFIED_INDUSTRY" as CitationAuthorityDomain,
+      publicationYear: new Date().getFullYear(),
+      isVerifiedActive: true
+    }));
+
     const finalArtifact: IEliteArticleArtifact = Object.freeze({
       articleId: `ART_${contentSha256Hash.substring(0, 16)}`,
       slug,
@@ -442,14 +431,7 @@ export class LiveAIExecutionEngine {
       title: parsedArticle.title,
       executiveSummary: parsedArticle.executiveSummary,
       markdownBody: parsedArticle.markdownBody,
-      verifiedCitations: Object.freeze(
-        verifiedCitationsResult.validSources.map(url => ({
-          sourceUrlOrDoi: url,
-          authorityDomain: "VERIFIED_INDUSTRY",
-          publicationYear: new Date().getFullYear(),
-          isVerifiedActive: true
-        }))
-      ),
+      verifiedCitations: Object.freeze(verifiedCitationObjects),
       seoSchema,
       complianceVerdict,
       readabilityReport,
@@ -480,19 +462,42 @@ export class LiveAIExecutionEngine {
     markdownBody: string;
     citations: Array<{
       url: string;
-      authorityDomain: "ACADEMIC_PEER_REVIEWED" | "GOVERNMENT_STATS" | "PRIMARY_SCRIPTURE" | "VERIFIED_INDUSTRY";
+      authorityDomain: CitationAuthorityDomain;
       year: number;
     }>;
   } {
+    const allowedDomains: readonly CitationAuthorityDomain[] = [
+      "ACADEMIC_PEER_REVIEWED",
+      "GOVERNMENT_STATS",
+      "PRIMARY_SCRIPTURE",
+      "VERIFIED_INDUSTRY"
+    ];
+
     try {
       const cleanedJson = rawText.replace(/^```json\s*/i, "").replace(/```\s*$/i, "").trim();
       const parsed = JSON.parse(cleanedJson) as Record<string, unknown>;
+      const rawCitations = Array.isArray(parsed.citations) ? parsed.citations : [];
+
+      const sanitizedCitations = rawCitations.map((item: unknown) => {
+        const record = (item && typeof item === "object" ? item : {}) as Record<string, unknown>;
+        const rawDomain = typeof record.authorityDomain === "string" ? record.authorityDomain : "";
+        const validDomain: CitationAuthorityDomain = allowedDomains.includes(rawDomain as CitationAuthorityDomain)
+          ? (rawDomain as CitationAuthorityDomain)
+          : "VERIFIED_INDUSTRY";
+
+        return {
+          url: typeof record.url === "string" ? record.url : "",
+          authorityDomain: validDomain,
+          year: typeof record.year === "number" ? record.year : new Date().getFullYear()
+        };
+      });
+
       return {
         title: typeof parsed.title === "string" && parsed.title.trim() ? parsed.title : fallbackTitle,
         executiveSummary:
           typeof parsed.executiveSummary === "string" ? parsed.executiveSummary : `Executive overview of ${fallbackTitle}.`,
         markdownBody: typeof parsed.markdownBody === "string" ? parsed.markdownBody : rawText,
-        citations: Array.isArray(parsed.citations) ? parsed.citations : []
+        citations: sanitizedCitations
       };
     } catch {
       return {

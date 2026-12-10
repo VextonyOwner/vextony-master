@@ -232,7 +232,7 @@ export class OmniChannelPayloadBuffer extends EventEmitter {
             rawContextStream
           );
 
-          if (constitutionalVerdict && constitutionalVerdict.subjugation_status === "INFINITE_SECTOR_ENSLAVED_LOCKED") {
+if (constitutionalVerdict && (constitutionalVerdict as any).subjugation_status === "INFINITE_SECTOR_ENSLAVED_LOCKED") {
             this.volatile_payload_store.delete(targetEnvelope.payloadId);
             processedBatchBuffer.push(targetEnvelope);
           }

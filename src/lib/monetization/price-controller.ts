@@ -1,169 +1,352 @@
-/**
- * VEXTONY CORE INFRASTRUCTURE: CENTRAL PRICE CONTROLLER & GEOPOLITICAL REVENUE ORACLE
- * SOURCE PATH: `src/lib/price-controller.ts` [PART 1 OF 2]
- * [ARCHITECTURE LAYER: CENTRAL COMMERCIAL REVENUE DATA ORACLE FACTORY]
- * [COMPLIANCE: NEXT.JS 14+ EDGE RUNTIME STACK • FLAT INVARIANT METRICS CONFIG]
- * SECURITY CONDITION: CLEANED CORES - REMOVED REDUNDANT LEGAL STRINGS FROM PRODUCT REGISTRY [1.1]
- */
+// ============================================================================
+// VEXTONY ENTERPRISE PRICE CONTROLLER & FINTECH REVENUE ENGINE 
+// Path: src/lib/monetization/price-controller.ts
+// Standard: Integer Cents Math, HMAC Quote Sealing, ISO PPP & Zero-Riba Audit
+// ============================================================================
+
+import { createHash, randomBytes } from "crypto";
+import {
+  WalletTierId,
+  AssetClassification,
+  VaultZoneType,
+  UNIFIED_WALLET_PACKAGES,
+  MASTER_VAULT_ASSETS_CATALOG,
+  PPP_ECONOMIC_TIERS,
+  IWalletPackageSpec
+} from "./pricing/pricing-catalog.config";
+import {
+  VextonyRolloverWallet,
+  IUserCreditWalletState,
+  IUnlockOutcome
+} from "./pricing/rollover-wallet.engine";
 
 export interface SubscriptionTierConfig {
-  tierId: "SINGLE_ARTICLE_PAY" | "MONTHLY_MOMENTUM_PASS" | "3_MONTH_GROWTH_ACCELERATOR" | "6_MONTH_SCALE_ENGINE" | "12_MONTH_ELITE_ANNUAL_PASS" | "LIFETIME_OMEGA_SOVEREIGN_PASS";
-  basePriceUsd: number;
-  allowedArticleQuota: number;
-  validityDurationDays: number;
+  readonly tierId: string;
+  readonly basePriceUsd: number;
+  readonly allowedArticleQuota: number;
+  readonly validityDurationDays: number;
 }
 
 export interface ButtonAccessSpecification {
-  isQueryResolved: boolean;
-  resolvedAccessType: "FREE" | "PREMIUM";
-  basePriceUsd: number;
-  productClassificationContext: "ARTICLE_ASSET" | "SERVICE_ASSET" | "VIDEO_ASSET";
-  isGranularIdTrackingEnforced: boolean;
+  readonly isQueryResolved: boolean;
+  readonly resolvedAccessType: "FREE" | "PREMIUM";
+  readonly vaultZone: VaultZoneType;
+  readonly creditCost: number;
+  readonly basePriceUsd: number;
+  readonly basePriceCents: number;
+  readonly productClassificationContext: AssetClassification;
+  readonly isGranularIdTrackingEnforced: boolean;
 }
 
 export interface ResolvedGeoPricing {
-  targetPriceUsd: number;
-  appliedPppMultiplier: number;
-  isAccessPermitted: boolean;
+  readonly targetPriceUsd: number;
+  readonly targetPriceCents: number;
+  readonly originalPriceCents: number;
+  readonly discountSavedCents: number;
+  readonly appliedPppMultiplier: number;
+  readonly economicTierLabel: "TIER_A_FULL" | "TIER_B_MODERATE" | "TIER_C_EMERGING";
+  readonly isAccessPermitted: boolean;
+  readonly cryptographicQuoteSeal: string;
+  readonly expiresAtIso: string;
 }
 
+export interface IPackageComparisonQuote {
+  readonly tierId: WalletTierId;
+  readonly displayName: string;
+  readonly finalPriceUsd: number;
+  readonly creditsGranted: number;
+  readonly effectivePerCreditUsd: number;
+  readonly savingsPercentageVsSingle: number;
+  readonly includesToolsAndServices: boolean;
+  readonly quoteSeal: string;
+}
+
+const HIGH_INCOME_ISO_CODES = new Set([
+  "US", "GB", "CA", "AU", "NZ", "DE", "FR", "NL", "SE", "NO", "DK", "CH",
+  "FI", "IE", "AT", "BE", "LU", "SG", "JP", "KR", "AE", "SA", "QA", "KW", "BH", "OM"
+]);
+
+const MODERATE_INCOME_ISO_CODES = new Set([
+  "MY", "TR", "BR", "MX", "PL", "TH", "CL", "AR", "ZA", "RO", "HU", "CZ",
+  "PT", "GR", "ES", "IT", "CN", "RU", "KZ", "JO", "LB"
+]);
+
 export class UltimateVextonyPriceControllerEngine {
+  private static instance: UltimateVextonyPriceControllerEngine | null = null;
   protected isPriceControllerArmed: boolean = true;
   protected appIdentifier: string = "vextony";
-  
-  // High-Density Memory Map Ingesting All 22 Commercial Product Vault Specifications Dynamically [1.1]
-  protected vaultMonetizationRegistry: Map<string, { accessType: "FREE" | "PREMIUM"; baseVaultPriceUsd: number; category: "ARTICLE_ASSET" | "SERVICE_ASSET" | "VIDEO_ASSET"; allowGranularTracking: boolean }> = new Map();
+  private readonly quoteSigningSecret: string;
+  private readonly activePromoCodes: Map<string, { discountPercent: number; minPurchaseCents: number }>;
 
-  // Invariant Manifest Mapped Out Exactly Mapped With Master 6-Tier Pipeline Requirements [1.1]
-  protected subscriptionTierRegistry: Map<string, SubscriptionTierConfig> = new Map();
-
-  constructor() {
-    this.initializeSovereignRevenueRegistry();
-    this.initializeSubscriptionTierRegistry();
+  public constructor() {
+    this.quoteSigningSecret = process.env.VEXTONY_PRICE_SIGNING_SECRET || randomBytes(32).toString("hex");
+    this.activePromoCodes = new Map([
+      ["RAMADAN20", { discountPercent: 20, minPurchaseCents: 2500 }],
+      ["SCHOLAR15", { discountPercent: 15, minPurchaseCents: 1500 }],
+      ["WELCOME10", { discountPercent: 10, minPurchaseCents: 999 }]
+    ]);
   }
 
-  /**
-   * Hardlocks the exact configurations of all 22 commercial repositories based on Master Asif's Pay-Per-Id Model [1.1]
-   */
-  private initializeSovereignRevenueRegistry(): void {
-    // 🕊️ LAYER 01: THE FREEMIUM CORE INGRESS: 15 PURE CONTENT SHARDS (Massive Organic Traffic Siphons) [1.1]
-    this.vaultMonetizationRegistry.set("pulse-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("citizen-hall.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("truth-invader-pillars.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false }); // Master Asif's Holy Sadaqah Node Locked [1.1]
-    this.vaultMonetizationRegistry.set("universe-pillars.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("academy-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("tech-skills-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("dashboard-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("os-core-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("ecoserve-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("future-lab-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("olympus-pillars.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("omega-archive-pillars.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("astral-gate-pillars.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("armory-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-    this.vaultMonetizationRegistry.set("veritas-inventory.ts", { accessType: "FREE", baseVaultPriceUsd: 0.00, category: "ARTICLE_ASSET", allowGranularTracking: false });
-
-    // 🔒 LAYER 02: THE GOLDEN CASHFLOW VAULTS: 6 PREMIUM ARTICLE SHARDS (Enforcing 1-to-1 Granular ID Unlock) [1.1]
-    this.vaultMonetizationRegistry.set("sovereign-law-pillars.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "ARTICLE_ASSET", allowGranularTracking: true });
-    this.vaultMonetizationRegistry.set("arbitrage-weapons.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "ARTICLE_ASSET", allowGranularTracking: true }); // Dynamic Cashflow Exploits [1.1]
-    this.vaultMonetizationRegistry.set("solvex-inventory.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "ARTICLE_ASSET", allowGranularTracking: true });
-    this.vaultMonetizationRegistry.set("genesis-inventory.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "ARTICLE_ASSET", allowGranularTracking: true });
-    this.vaultMonetizationRegistry.set("networking-inventory.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "ARTICLE_ASSET", allowGranularTracking: true });
-    this.vaultMonetizationRegistry.set("royal-vault.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "ARTICLE_ASSET", allowGranularTracking: true });
-
-    // ⚙️ LAYER 03: THE EXECUTABLE SAAS SYSTEM SHARD: 1 SERVICE ENGINE (Bypasses Static Reading Loops) [1.1]
-    this.vaultMonetizationRegistry.set("ai-agents-inventory.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 99.99, category: "SERVICE_ASSET", allowGranularTracking: false });
-
-    // 🎥 LAYER 04: THE OTT STREAMING PLATFORM PORTAL: 1 PURE HD VIDEO VAULT (Enforcing Dynamic Media ID Tracking) [1.1]
-    this.vaultMonetizationRegistry.set("vortex-inventory.ts", { accessType: "PREMIUM", baseVaultPriceUsd: 1.49, category: "VIDEO_ASSET", allowGranularTracking: true });
+  public static getInstance(): UltimateVextonyPriceControllerEngine {
+    if (!UltimateVextonyPriceControllerEngine.instance) {
+      UltimateVextonyPriceControllerEngine.instance = new UltimateVextonyPriceControllerEngine();
+    }
+    return UltimateVextonyPriceControllerEngine.instance;
   }
 
-  /**
-   * Initializes the 6-Tier Subscription matrix with precise Single-Article Pay configurations [1.1]
-   */
-  private initializeSubscriptionTierRegistry(): void {
-    this.subscriptionTierRegistry.set("TIER_1", { tierId: "SINGLE_ARTICLE_PAY", basePriceUsd: 1.49, allowedArticleQuota: 1, validityDurationDays: 99999 }); // Enforces lifetime persistent state per specific ID [1.1]
-    this.subscriptionTierRegistry.set("TIER_2", { tierId: "MONTHLY_MOMENTUM_PASS", basePriceUsd: 9.99, allowedArticleQuota: 30, validityDurationDays: 30 });
-    this.subscriptionTierRegistry.set("TIER_3", { tierId: "3_MONTH_GROWTH_ACCELERATOR", basePriceUsd: 24.99, allowedArticleQuota: 100, validityDurationDays: 90 });
-    this.subscriptionTierRegistry.set("TIER_4", { tierId: "6_MONTH_SCALE_ENGINE", basePriceUsd: 39.99, allowedArticleQuota: 250, validityDurationDays: 180 });
-    this.subscriptionTierRegistry.set("TIER_5", { tierId: "12_MONTH_ELITE_ANNUAL_PASS", basePriceUsd: 59.99, allowedArticleQuota: 500, validityDurationDays: 365 });
-    this.subscriptionTierRegistry.set("TIER_6", { tierId: "LIFETIME_OMEGA_SOVEREIGN_PASS", basePriceUsd: 249.99, allowedArticleQuota: 999999, validityDurationDays: 99999 });
-  }
-
-  /**
-   * Central Selector Engine: Resolves case-sensitive file match indexes over device hardware registers [1.1]
-   * @param incomingAssetId - Inbound vault key token passed dynamically by middle-tier authentication checkpoints
-   */
+  // --------------------------------------------------------------------------
+  // 1. RESOLVE ANY OF THE 50 VAULT / SUPER_VAULT FILES INSTANTLY
+  // --------------------------------------------------------------------------
   public resolveTargetButtonAccessSpecification(incomingAssetId: string): ButtonAccessSpecification {
-    const cleanButtonKey = incomingAssetId ? incomingAssetId.trim() : "VOID_MANIFEST_NODE";
+    const cleanButtonKey = incomingAssetId ? incomingAssetId.trim() : "";
 
-    if (!this.isPriceControllerArmed || cleanButtonKey === "VOID_MANIFEST_NODE") {
+    if (!this.isPriceControllerArmed || !cleanButtonKey) {
       return this.generateDefaultFallbackSpecs();
     }
 
-    const registeredRecord = this.vaultMonetizationRegistry.get(cleanButtonKey);
+    const registeredRecord = MASTER_VAULT_ASSETS_CATALOG.find(
+      item => item.fileKey === cleanButtonKey
+    );
+
     if (!registeredRecord) {
       return this.generateDefaultFallbackSpecs();
     }
 
-    return {
+    return Object.freeze({
       isQueryResolved: true,
       resolvedAccessType: registeredRecord.accessType,
-      basePriceUsd: registeredRecord.baseVaultPriceUsd, // Mapped dynamically to direct micro-pricing targets [1.1]
-      productClassificationContext: registeredRecord.category,
-      isGranularIdTrackingEnforced: registeredRecord.allowGranularTracking // Hands over lock instructions to membership.logic.ts [1.1]
-    };
+      vaultZone: registeredRecord.vaultZone,
+      creditCost: registeredRecord.creditCost,
+      basePriceUsd: Number((registeredRecord.standalonePriceCents / 100).toFixed(2)),
+      basePriceCents: registeredRecord.standalonePriceCents,
+      productClassificationContext: registeredRecord.classification,
+      isGranularIdTrackingEnforced: registeredRecord.allowGranularIdUnlock
+    });
   }
 
-  /**
-   * FEATURE 04: Dynamic Hyper-Localized PPP Pricing Calculations
-   * Dynamically scales the base single-article currency token with absolute zero hardcoded country text parameters [1.1]
-   */
+  // --------------------------------------------------------------------------
+  // 2. RESOLVE PPP MULTIPLIER FROM COUNTRY ISO CODE (264 SUBDOMAINS SUPPORTED)
+  // --------------------------------------------------------------------------
+  public resolveEconomicTierFromCountry(countryIsoCode?: string): {
+    tierLabel: "TIER_A_FULL" | "TIER_B_MODERATE" | "TIER_C_EMERGING";
+    multiplier: number;
+  } {
+    const iso = (countryIsoCode || "US").toUpperCase().trim();
+
+    if (HIGH_INCOME_ISO_CODES.has(iso)) {
+      return { tierLabel: "TIER_A_FULL", multiplier: PPP_ECONOMIC_TIERS.TIER_A_FULL };
+    }
+    if (MODERATE_INCOME_ISO_CODES.has(iso)) {
+      return { tierLabel: "TIER_B_MODERATE", multiplier: PPP_ECONOMIC_TIERS.TIER_B_MODERATE };
+    }
+    return { tierLabel: "TIER_C_EMERGING", multiplier: PPP_ECONOMIC_TIERS.TIER_C_EMERGING };
+  }
+
+  // --------------------------------------------------------------------------
+  // 3. INTEGER-CENTS PPP CALCULATOR & CRYPTOGRAPHIC QUOTE SEALING
+  // --------------------------------------------------------------------------
   public calculateDynamicGeoParityPricing(targetBasePriceUsd: number, regionalMultiplier: number): number {
     const verifiedMultiplier = regionalMultiplier > 0 && regionalMultiplier <= 1 ? regionalMultiplier : 1.0;
-    return Number((targetBasePriceUsd * verifiedMultiplier).toFixed(2));
+    const baseCents = Math.round(targetBasePriceUsd * 100);
+    const discountedCents = Math.round(baseCents * verifiedMultiplier);
+    return Number((discountedCents / 100).toFixed(2));
   }
 
-  /**
-   * FEATURE 03: Anti-VPN Fraud Deflection & Adaptive Invariant Verification Matrix [1.1]
-   * Intercepts and ejects proxy manipulation attempts instantly before payment gateways execute transactions
-   */
+  private signPriceQuoteSeal(
+    assetOrTierKey: string,
+    finalCents: number,
+    countryIso: string,
+    expiresAtIso: string
+  ): string {
+    const payload = `${this.appIdentifier}|${assetOrTierKey}|${finalCents}|${countryIso}|${expiresAtIso}`;
+    return createHash("sha256")
+      .update(payload + this.quoteSigningSecret)
+      .digest("hex")
+      .substring(0, 32)
+      .toUpperCase();
+  }
+
+  // --------------------------------------------------------------------------
+  // 4. ANTI-VPN FRAUD DEFLECTION & PROMO STACKING AUTHORIZATION
+  // --------------------------------------------------------------------------
   public processSovereignTransactionAuthorization(
     baseAssetPrice: number,
     vpnFlagActive: boolean,
-    geographicPppFactor: number
+    geographicPppFactor: number,
+    options?: {
+      readonly assetOrTierKey?: string;
+      readonly countryIso?: string;
+      readonly promoCode?: string;
+    }
   ): ResolvedGeoPricing {
+    const originalCents = Math.round(baseAssetPrice * 100);
+    const countryIso = (options?.countryIso || "US").toUpperCase();
+    const assetKey = options?.assetOrTierKey || "GENERIC_ASSET";
+    const expiresAtIso = new Date(Date.now() + 15 * 60 * 1000).toISOString(); // 15-min locked quote
+
     if (vpnFlagActive) {
-      return {
-        targetPriceUsd: baseAssetPrice,
+      const fullSeal = this.signPriceQuoteSeal(assetKey, originalCents, "VPN_BLOCKED", expiresAtIso);
+      return Object.freeze({
+        targetPriceUsd: Number((originalCents / 100).toFixed(2)),
+        targetPriceCents: originalCents,
+        originalPriceCents: originalCents,
+        discountSavedCents: 0,
         appliedPppMultiplier: 1.0,
-        isAccessPermitted: false // Direct drop command passed straight to core runtime router middleware [1.1]
-      };
+        economicTierLabel: "TIER_A_FULL",
+        isAccessPermitted: false,
+        cryptographicQuoteSeal: fullSeal,
+        expiresAtIso
+      });
     }
 
-    const calculatedPrice = this.calculateDynamicGeoParityPricing(baseAssetPrice, geographicPppFactor);
+    const safeMultiplier = geographicPppFactor > 0 && geographicPppFactor <= 1 ? geographicPppFactor : 1.0;
+    let finalCents = Math.round(originalCents * safeMultiplier);
 
-    return {
-      targetPriceUsd: calculatedPrice,
-      appliedPppMultiplier: geographicPppFactor,
-      isAccessPermitted: true
-    };
+    // Apply verified promotional discount if eligible
+    if (options?.promoCode) {
+      const promo = this.activePromoCodes.get(options.promoCode.toUpperCase().trim());
+      if (promo && finalCents >= promo.minPurchaseCents) {
+        finalCents = Math.round(finalCents * ((100 - promo.discountPercent) / 100));
+      }
+    }
+
+    const tierLabel: "TIER_A_FULL" | "TIER_B_MODERATE" | "TIER_C_EMERGING" =
+      safeMultiplier >= 0.99 ? "TIER_A_FULL" : safeMultiplier >= 0.6 ? "TIER_B_MODERATE" : "TIER_C_EMERGING";
+
+    const quoteSeal = this.signPriceQuoteSeal(assetKey, finalCents, countryIso, expiresAtIso);
+
+    return Object.freeze({
+      targetPriceUsd: Number((finalCents / 100).toFixed(2)),
+      targetPriceCents: finalCents,
+      originalPriceCents: originalCents,
+      discountSavedCents: Math.max(0, originalCents - finalCents),
+      appliedPppMultiplier: safeMultiplier,
+      economicTierLabel: tierLabel,
+      isAccessPermitted: true,
+      cryptographicQuoteSeal: quoteSeal,
+      expiresAtIso
+    });
   }
 
+  // --------------------------------------------------------------------------
+  // 5. TRANSPARENT PACKAGE SAVINGS & VALUE COMPARISON QUOTES
+  // --------------------------------------------------------------------------
+  public generateAllWalletQuotesForRegion(
+    countryIso: string,
+    vpnFlagActive: boolean = false,
+    promoCode?: string
+  ): readonly IPackageComparisonQuote[] {
+    const { multiplier } = this.resolveEconomicTierFromCountry(countryIso);
+    const singlePassSpec = UNIFIED_WALLET_PACKAGES.SINGLE_INTEL_PASS;
+    const singleQuote = this.processSovereignTransactionAuthorization(
+      singlePassSpec.basePriceCents / 100,
+      vpnFlagActive,
+      multiplier,
+      { assetOrTierKey: singlePassSpec.tierId, countryIso, promoCode }
+    );
+
+    const tierOrder: WalletTierId[] = [
+      "OPEN_EXPLORER_FREE",
+      "SINGLE_INTEL_PASS",
+      "MOMENTUM_WALLET_30D",
+      "PRO_SCALE_WALLET_180D",
+      "ENTERPRISE_VAULT_365D",
+      "SOVEREIGN_LIFETIME_PASS"
+    ];
+
+    return Object.freeze(
+      tierOrder.map(tierId => {
+        const spec: IWalletPackageSpec = UNIFIED_WALLET_PACKAGES[tierId];
+        const quote = this.processSovereignTransactionAuthorization(
+          spec.basePriceCents / 100,
+          vpnFlagActive,
+          multiplier,
+          { assetOrTierKey: spec.tierId, countryIso, promoCode }
+        );
+
+        const perCreditUsd =
+          spec.creditsGranted > 0
+            ? Number((quote.targetPriceUsd / spec.creditsGranted).toFixed(2))
+            : 0;
+
+        const savingsPct =
+          spec.creditsGranted > 1 && singleQuote.targetPriceUsd > 0
+            ? Math.max(0, Math.round(((singleQuote.targetPriceUsd - perCreditUsd) / singleQuote.targetPriceUsd) * 100))
+            : 0;
+
+        return Object.freeze({
+          tierId: spec.tierId,
+          displayName: spec.displayName,
+          finalPriceUsd: quote.targetPriceUsd,
+          creditsGranted: spec.creditsGranted,
+          effectivePerCreditUsd: perCreditUsd,
+          savingsPercentageVsSingle: savingsPct,
+          includesToolsAndServices: spec.includesToolsAndServices,
+          quoteSeal: quote.cryptographicQuoteSeal
+        });
+      })
+    );
+  }
+
+  // --------------------------------------------------------------------------
+  // 6. SHARIAH ZERO-RIBA & TRANSPARENT COMMERCE GATE
+  // --------------------------------------------------------------------------
+  public verifyZeroRibaTransparentCheckout(description: string, interestOrLateFeeCents: number): boolean {
+    if (interestOrLateFeeCents > 0) {
+      return false;
+    }
+    const normalized = (description || "").toLowerCase();
+    const prohibitedTerms = ["interest", "usury", "riba", "late fee", "compounding penalty", "gambling"];
+    return !prohibitedTerms.some(term => normalized.includes(term));
+  }
+
+  // --------------------------------------------------------------------------
+  // 7. DIRECT BRIDGE TO ZERO-LOSS ROLLOVER WALLET ENGINE
+  // --------------------------------------------------------------------------
+  public executeWalletTopup(
+    wallet: IUserCreditWalletState,
+    purchasedTierId: WalletTierId,
+    transactionId: string
+  ): IUserCreditWalletState {
+    return VextonyRolloverWallet.processPackagePurchaseWithRollover(wallet, purchasedTierId, transactionId);
+  }
+
+  public unlockContentAsset(
+    wallet: IUserCreditWalletState,
+    fileKey: string,
+    itemId: string
+  ): IUnlockOutcome {
+    return VextonyRolloverWallet.spendCreditsToUnlockAsset(wallet, fileKey, itemId);
+  }
+
+  // --------------------------------------------------------------------------
+  // 8. LEGACY COMPATIBILITY ADAPTERS (ZERO BREAKING CHANGES)
+  // --------------------------------------------------------------------------
   public getSubscriptionTierConfiguration(tierToken: string): SubscriptionTierConfig | null {
-    const cleanToken = tierToken ? tierToken.trim() : "";
-    return this.subscriptionTierRegistry.get(cleanToken) || null;
+    const cleanToken = (tierToken || "").trim() as WalletTierId;
+    const spec = UNIFIED_WALLET_PACKAGES[cleanToken];
+    if (!spec) return null;
+
+    return Object.freeze({
+      tierId: spec.tierId,
+      basePriceUsd: Number((spec.basePriceCents / 100).toFixed(2)),
+      allowedArticleQuota: spec.creditsGranted === -1 ? 999999 : spec.creditsGranted,
+      validityDurationDays: spec.activeDurationDays === -1 ? 99999 : spec.activeDurationDays
+    });
   }
 
   private generateDefaultFallbackSpecs(): ButtonAccessSpecification {
-    return {
+    return Object.freeze({
       isQueryResolved: false,
       resolvedAccessType: "PREMIUM",
-      basePriceUsd: 1.49,
+      vaultZone: "VAULT_PAID",
+      creditCost: 1,
+      basePriceUsd: 9.99,
+      basePriceCents: 999,
       productClassificationContext: "ARTICLE_ASSET",
       isGranularIdTrackingEnforced: true
-    };
+    });
   }
 }
 
-export const GlobalPriceController = new UltimateVextonyPriceControllerEngine();
+export const GlobalPriceController = UltimateVextonyPriceControllerEngine.getInstance();

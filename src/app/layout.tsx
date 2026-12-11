@@ -1,9 +1,9 @@
 import React from "react";
 import type { Metadata, Viewport } from "next";
-import "./globals.css";
+import { VEXTONY_CORE_CSS } from "../../vextony-styles";
 
 // ============================================================================
-// VEXTONY MASTER GLOBAL FRAMEWORK LAYOUT SYSTEM
+// VEXTONY MASTER GLOBAL FRAMEWORK LAYOUT SYSTEM (POSTCSS-BYPASS & CSP-SAFE)
 // Path: src/app/layout.tsx
 // ============================================================================
 
@@ -27,6 +27,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark">
+      <head>
+        <style dangerouslySetInnerHTML={{ __html: VEXTONY_CORE_CSS }} />
+      </head>
       <body className="min-h-screen bg-[#050811] text-white antialiased">
         {children}
       </body>

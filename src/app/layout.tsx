@@ -1,6 +1,5 @@
 import React from "react";
 import type { Metadata, Viewport } from "next";
-import "./globals.css";
 
 // ============================================================================
 // VEXTONY MASTER GLOBAL FRAMEWORK LAYOUT SYSTEM
@@ -27,6 +26,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark">
+      <head>
+        <link rel="stylesheet" href="/vextony.css" />
+      </head>
       <body className="min-h-screen bg-[#050811] text-white antialiased">
         {children}
       </body>

@@ -1,0 +1,1 @@
+Always read `latest_project_inventory.txt` at the root directory first before starting any task, as it contains the latest project map and file relationships.

@@ -1,0 +1,560 @@
+TOTAL FILES: 186
+========================
+
+File: src/app/api/cron/route.ts
+Imports: next/server, next/server, @/infrastructure/api/quota-meter
+
+File: src/app/api/search/route.ts
+Imports: next/server, next/server, @/features/search/services/search-engine, @/features/search/services/query-engine, @/infrastructure/api/quota-meter
+
+File: src/app/layout.tsx
+Imports: react, next
+
+File: src/app/page.tsx
+Imports: react, next, ../features/app-shell/components/main-grid
+
+File: src/features/account/services/membership-logic.js
+Imports: ../../billing/plan-comparison
+
+File: src/features/ads/components/digital-showcase.tsx
+Imports: react, ../../../types/content-library
+
+File: src/features/ads/services/ad-slot-manager.ts
+Imports: None
+
+File: src/features/analytics/services/intent-telemetry.ts
+Imports: events
+
+File: src/features/app-shell/components/application-layout.tsx
+Imports: react, ../../../types/content-library, ../../ads/components/digital-showcase, ../../content-catalog/components/vault-explorer, ../../content-catalog/components/executive-vault, ../../reader/components/article-reader, ../../wallet/wallet-dashboard
+
+File: src/features/app-shell/components/main-grid.tsx
+Imports: react, ./application-layout
+
+File: src/features/app-shell/services/app-state-hydrator.ts
+Imports: None
+
+File: src/features/app-shell/services/button-registry.ts
+Imports: None
+
+File: src/features/audio/services/voice-clone-protection.ts
+Imports: None
+
+File: src/features/auth/services/brute-force-lock.ts
+Imports: None
+
+File: src/features/auth/services/digital-identity-shield.ts
+Imports: None
+
+File: src/features/auth/services/zkp-core.ts
+Imports: None
+
+File: src/features/automation/services/agent-constructor.ts
+Imports: None
+
+File: src/features/automation/services/automation-logic.ts
+Imports: None
+
+File: src/features/billing/config/package-catalog.ts
+Imports: None
+
+File: src/features/billing/plan-comparison.ts
+Imports: crypto, ./config/package-catalog, ../wallet/services/rollover-freeze
+
+File: src/features/compliance/services/content-protection.ts
+Imports: None
+
+File: src/features/compliance/services/content-safety-filter.ts
+Imports: None
+
+File: src/features/compliance/services/trade-regulations.ts
+Imports: None
+
+File: src/features/content-catalog/components/executive-vault.tsx
+Imports: react, ../../../types/content-library
+
+File: src/features/content-catalog/components/vault-explorer.tsx
+Imports: react, ../../../types/content-library
+
+File: src/features/content-catalog/data/articles/aerospace-space-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/agriculture-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/astral-gate-pillars.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/bio-neuro-tech-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/bio-neuro-tech-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/citizen-hall.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/education-research-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/education-research-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/energy-power-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/finance-banking-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/finance-banking-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/government-defense-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/healthcare-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/healthcare-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/it-ai-software-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/it-ai-software-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/legal-justice-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/legal-justice-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/manufacturing-heavy-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/media-arts-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/olympus-pillars.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/omega-archive-pillars.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/quantum-web4-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/quantum-web4-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/real-estate-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/real-estate-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/royal-vault.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/sovereign-law-pillars.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/synthetic-assets-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/synthetic-assets-paid.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/transport-tourism-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/truth-invader-pillars.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/universe-pillars.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/veritas-inventory.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/wholesale-retail-free.ts
+Imports: None
+
+File: src/features/content-catalog/data/articles/wholesale-retail-paid.ts
+Imports: None
+
+File: src/features/content-catalog/services/free-content-routes.ts
+Imports: events
+
+File: src/features/creator-studio/services/image-engine.ts
+Imports: None
+
+File: src/features/design-system/services/holographic-engine.ts
+Imports: None
+
+File: src/features/design-system/services/liquid-interface.js
+Imports: None
+
+File: src/features/device-platform/services/device-detector.js
+Imports: None
+
+File: src/features/device-platform/services/gpu-scaler.js
+Imports: None
+
+File: src/features/discovery/components/reading-feed.tsx
+Imports: react
+
+File: src/features/discovery/services/vortex-router.ts
+Imports: None
+
+File: src/features/documents/services/format-architect.ts
+Imports: None
+
+File: src/features/finance/services/decentralized-finance.ts
+Imports: None
+
+File: src/features/finance/services/halal-trade-validator.ts
+Imports: None
+
+File: src/features/finance/services/inflation-tracker.ts
+Imports: None
+
+File: src/features/finance/services/riba-detector.ts
+Imports: None
+
+File: src/features/finance/services/shariah-banking-shield.ts
+Imports: None
+
+File: src/features/finance/services/tax-calculator.ts
+Imports: ../../discovery/services/vortex-router
+
+File: src/features/intelligence/services/command-engine.ts
+Imports: None
+
+File: src/features/intelligence/services/neural-stream-injector.ts
+Imports: None
+
+File: src/features/knowledge-hub/services/socratic-dialogue.ts
+Imports: events
+
+File: src/features/learning/data/courses/academy-inventory.ts
+Imports: None
+
+File: src/features/learning/data/courses/tech-skills-inventory.ts
+Imports: None
+
+File: src/features/learning/data/courses/vortex-inventory.ts
+Imports: None
+
+File: src/features/legal/config/trust-charter.ts
+Imports: None
+
+File: src/features/localization/services/language-manager.js
+Imports: None
+
+File: src/features/localization/services/platform-language-router.ts
+Imports: None
+
+File: src/features/marketing/services/campaign-planner.ts
+Imports: None
+
+File: src/features/marketing/services/funnel-architect.ts
+Imports: None
+
+File: src/features/marketing/services/signal-distributor.ts
+Imports: None
+
+File: src/features/marketplace/data/services/ecoserve-inventory.ts
+Imports: None
+
+File: src/features/marketplace/data/services/networking-inventory.ts
+Imports: None
+
+File: src/features/marketplace/services/direct-sourcing.ts
+Imports: None
+
+File: src/features/marketplace/services/supplier-blacklist.ts
+Imports: None
+
+File: src/features/observability/services/node-health.ts
+Imports: None
+
+File: src/features/observability/services/runtime-invariants.ts
+Imports: None
+
+File: src/features/observability/services/system-logs.ts
+Imports: events
+
+File: src/features/orders/services/shipping-optimizer.ts
+Imports: None
+
+File: src/features/partnerships/services/affiliate-funnel.ts
+Imports: None
+
+File: src/features/payments/components/verified-checkout.tsx
+Imports: react
+
+File: src/features/payments/services/shadow-pay.js
+Imports: None
+
+File: src/features/payments/services/stripe-gateway.ts
+Imports: None
+
+File: src/features/permissions/services/auth-gate.js
+Imports: @/features/permissions/services/jwt-session, @/features/auth/services/zkp-core
+
+File: src/features/permissions/services/jwt-session.ts
+Imports: None
+
+File: src/features/permissions/services/session-validator.ts
+Imports: events, crypto
+
+File: src/features/permissions/services/tenant-auth-router.ts
+Imports: None
+
+File: src/features/permissions/services/vault-access-guard.ts
+Imports: events
+
+File: src/features/permissions/services/vault-lock.ts
+Imports: None
+
+File: src/features/permissions/services/zero-trust-sentinel.ts
+Imports: None
+
+File: src/features/privacy/services/volatile-data-purge.ts
+Imports: None
+
+File: src/features/publishing/services/editorial-humanizer.ts
+Imports: None
+
+File: src/features/publishing/services/editorial-workflow.ts
+Imports: crypto, ../../../_unassigned/sovereign-master-constitution-brain
+
+File: src/features/publishing/services/metadata-generator.ts
+Imports: None
+
+File: src/features/publishing/services/story-publisher.ts
+Imports: events
+
+File: src/features/reader/components/article-reader.tsx
+Imports: react, ../../../types/content-library, ../../ads/components/digital-showcase
+
+File: src/features/search/services/query-engine.ts
+Imports: None
+
+File: src/features/search/services/search-engine.js
+Imports: None
+
+File: src/features/security/services/commit-integrity.ts
+Imports: None
+
+File: src/features/security/services/deep-scan.ts
+Imports: None
+
+File: src/features/security/services/encryption-core.ts
+Imports: None
+
+File: src/features/security/services/encryption.ts
+Imports: None
+
+File: src/features/security/services/interlock-trigger.ts
+Imports: None
+
+File: src/features/security/services/intrusion-alerts.js
+Imports: None
+
+File: src/features/security/services/kill-switch.js
+Imports: None
+
+File: src/features/trust-safety/services/ddos-mitigator.ts
+Imports: None
+
+File: src/features/trust-safety/services/deception-detection.ts
+Imports: None
+
+File: src/features/trust-safety/services/honeypot-detection.ts
+Imports: None
+
+File: src/features/trust-safety/services/inbound-firewall.ts
+Imports: None
+
+File: src/features/trust-safety/services/payload-sanitizer.ts
+Imports: events, crypto
+
+File: src/features/trust-safety/services/payment-risk-shield.ts
+Imports: None
+
+File: src/features/trust-safety/services/rate-limiter.ts
+Imports: None
+
+File: src/features/trust-safety/services/spam-protection.ts
+Imports: None
+
+File: src/features/trust-safety/services/threat-analysis.ts
+Imports: None
+
+File: src/features/utilities/components/quantum-clock.tsx
+Imports: react
+
+File: src/features/utilities/data/tools/ai-agents-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/arbitrage-weapons.ts
+Imports: None
+
+File: src/features/utilities/data/tools/armory-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/dashboard-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/future-lab-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/genesis-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/os-core-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/pulse-inventory.ts
+Imports: None
+
+File: src/features/utilities/data/tools/solvex-inventory.ts
+Imports: None
+
+File: src/features/video/services/video-data-pipeline.ts
+Imports: None
+
+File: src/features/wallet/services/rollover-freeze.ts
+Imports: ../../billing/config/package-catalog
+
+File: src/features/wallet/services/wallet-connect.js
+Imports: None
+
+File: src/features/wallet/wallet-dashboard.tsx
+Imports: react, ../../types/content-library
+
+File: src/infrastructure/api/quota-meter.ts
+Imports: None
+
+File: src/infrastructure/database/multi-tenant-database.ts
+Imports: pg
+
+File: src/infrastructure/messaging/payload-buffer.ts
+Imports: events, crypto, ../../_unassigned/sovereign-master-constitution-brain.ts
+
+File: src/infrastructure/networking/api-rotator.js
+Imports: None
+
+File: src/infrastructure/networking/api-router-cache.ts
+Imports: events
+
+File: src/infrastructure/networking/device-network-risk.ts
+Imports: None
+
+File: src/infrastructure/networking/ip-masker.ts
+Imports: None
+
+File: src/infrastructure/networking/proxy-balancer.ts
+Imports: None
+
+File: src/infrastructure/networking/proxy-rotator.ts
+Imports: None
+
+File: src/infrastructure/networking/region-failover.js
+Imports: None
+
+File: src/infrastructure/networking/shadow-ingress.ts
+Imports: None
+
+File: src/infrastructure/networking/sub-gateway.ts
+Imports: None
+
+File: src/infrastructure/networking/subdomain-router.ts
+Imports: None
+
+File: src/infrastructure/networking/vercel-gatekeeper.ts
+Imports: events
+
+File: src/infrastructure/networking/vortex-gatekeeper.ts
+Imports: events
+
+File: src/infrastructure/payments/local-gateway-router.js
+Imports: None
+
+File: src/infrastructure/storage/immutable-ledger.ts
+Imports: events, crypto
+
+File: src/middleware.ts
+Imports: next/server, next/server
+
+File: src/types/content-library.ts
+Imports: None
+
+File: src/types/env.d.ts
+Imports: None
+
+File: src/_unassigned/ambient-audio-engine.js
+Imports: None
+
+File: src/_unassigned/brainwave-sync.ts
+Imports: None
+
+File: src/_unassigned/crypto-signal-ai.ts
+Imports: None
+
+File: src/_unassigned/engagement-ghost.ts
+Imports: None
+
+File: src/_unassigned/fleet-commander.ts
+Imports: None
+
+File: src/_unassigned/influence-grid.ts
+Imports: None
+
+File: src/_unassigned/mass-psychology-hack.ts
+Imports: None
+
+File: src/_unassigned/meditation-matrix.ts
+Imports: None
+
+File: src/_unassigned/offshore-setup-logic.ts
+Imports: None
+
+File: src/_unassigned/omega-point-logic.js
+Imports: None
+
+File: src/_unassigned/ops-payload.ts
+Imports: None
+
+File: src/_unassigned/persuading-logic.ts
+Imports: None
+
+File: src/_unassigned/saas-builder-core.ts
+Imports: None
+
+File: src/_unassigned/shadow-crawl-parasite.js
+Imports: None
+
+File: src/_unassigned/shadow-influencer-network.ts
+Imports: None
+
+File: src/_unassigned/solomon-architect.js
+Imports: None
+
+File: src/_unassigned/sovereign-master-constitution-brain.ts
+Imports: events, crypto
+
+File: src/_unassigned/stealth-post-bot.ts
+Imports: None
+
+File: src/_unassigned/truth-verifier-v3.js
+Imports: None
+
+File: src/_unassigned/vextony-final-command.js
+Imports: None
+
+File: src/_unassigned/viral-lab.js
+Imports: None

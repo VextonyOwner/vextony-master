@@ -1,0 +1,122 @@
+# `src/content-data/`
+
+## Responsibility
+
+- English: Article, course, service, and tool data separated by access tier.
+- বাংলা: অ্যাক্সেস স্তর অনুযায়ী আর্টিকেল, কোর্স, সার্ভিস ও টুলের ডেটা।
+
+## Planned files
+
+- `src/content-data/articles/free-zone/aerospace-space-free.ts` — implemented source present; #159
+- `src/content-data/articles/free-zone/agriculture-free.ts` — implemented source present; #160
+- `src/content-data/articles/free-zone/astral-gate-pillars.ts` — implemented source present; #161
+- `src/content-data/articles/free-zone/bio-neuro-tech-free.ts` — implemented source present; #162
+- `src/content-data/articles/free-zone/citizen-hall.ts` — implemented source present; #163
+- `src/content-data/articles/free-zone/education-research-free.ts` — implemented source present; #164
+- `src/content-data/articles/free-zone/energy-power-free.ts` — implemented source present; #165
+- `src/content-data/articles/free-zone/finance-banking-free.ts` — implemented source present; #166
+- `src/content-data/articles/free-zone/future-lab-inventory.ts` — implemented source present; #167
+- `src/content-data/articles/free-zone/genesis-inventory.ts` — implemented source present; #168
+- `src/content-data/articles/free-zone/government-defense-free.ts` — implemented source present; #169
+- `src/content-data/articles/free-zone/healthcare-free.ts` — implemented source present; #170
+- `src/content-data/articles/free-zone/index.ts` — planned; implementation not created
+- `src/content-data/articles/free-zone/it-ai-software-free.ts` — implemented source present; #171
+- `src/content-data/articles/free-zone/legal-justice-free.ts` — implemented source present; #172
+- `src/content-data/articles/free-zone/manufacturing-heavy-free.ts` — implemented source present; #173
+- `src/content-data/articles/free-zone/media-arts-free.ts` — implemented source present; #174
+- `src/content-data/articles/free-zone/pulse-inventory.ts` — implemented source present; #175
+- `src/content-data/articles/free-zone/quantum-web4-free.ts` — implemented source present; #176
+- `src/content-data/articles/free-zone/real-estate-free.ts` — implemented source present; #177
+- `src/content-data/articles/free-zone/synthetic-assets-free.ts` — implemented source present; #178
+- `src/content-data/articles/free-zone/transport-tourism-free.ts` — implemented source present; #179
+- `src/content-data/articles/free-zone/truth-invader-pillars.ts` — implemented source present; #180
+- `src/content-data/articles/free-zone/universe-pillars.ts` — implemented source present; #181
+- `src/content-data/articles/free-zone/wholesale-retail-free.ts` — implemented source present; #182
+- `src/content-data/articles/index.ts` — planned; implementation not created
+- `src/content-data/articles/paid-zone/bio-neuro-tech-paid.ts` — implemented source present; #183
+- `src/content-data/articles/paid-zone/education-research-paid.ts` — implemented source present; #184
+- `src/content-data/articles/paid-zone/finance-banking-paid.ts` — implemented source present; #185
+- `src/content-data/articles/paid-zone/healthcare-paid.ts` — implemented source present; #186
+- `src/content-data/articles/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/articles/paid-zone/it-ai-software-paid.ts` — implemented source present; #187
+- `src/content-data/articles/paid-zone/legal-justice-paid.ts` — implemented source present; #188
+- `src/content-data/articles/paid-zone/olympus-pillars.ts` — implemented source present; #189
+- `src/content-data/articles/paid-zone/omega-archive-pillars.ts` — implemented source present; #190
+- `src/content-data/articles/paid-zone/quantum-web4-paid.ts` — implemented source present; #191
+- `src/content-data/articles/paid-zone/real-estate-paid.ts` — implemented source present; #192
+- `src/content-data/articles/paid-zone/royal-vault.ts` — implemented source present; #193
+- `src/content-data/articles/paid-zone/sovereign-law-pillars.ts` — implemented source present; #194
+- `src/content-data/articles/paid-zone/synthetic-assets-paid.ts` — implemented source present; #195
+- `src/content-data/articles/paid-zone/veritas-inventory.ts` — implemented source present; #196
+- `src/content-data/articles/paid-zone/wholesale-retail-paid.ts` — implemented source present; #197
+- `src/content-data/courses/free-zone/academy-inventory.ts` — implemented source present; #198
+- `src/content-data/courses/free-zone/index.ts` — planned; implementation not created
+- `src/content-data/courses/free-zone/tech-skills-inventory.ts` — implemented source present; #199
+- `src/content-data/courses/index.ts` — planned; implementation not created
+- `src/content-data/courses/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/courses/paid-zone/vortex-inventory.ts` — implemented source present; #200
+- `src/content-data/index.ts` — planned; implementation not created
+- `src/content-data/services/free-zone/ecoserve-inventory.ts` — implemented source present; #201
+- `src/content-data/services/free-zone/index.ts` — planned; implementation not created
+- `src/content-data/services/free-zone/networking-inventory.ts` — implemented source present; #202
+- `src/content-data/services/index.ts` — planned; implementation not created
+- `src/content-data/services/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/services/paid-zone/solvex-inventory.ts` — implemented source present; #203
+- `src/content-data/tools/index.ts` — planned; implementation not created
+- `src/content-data/tools/paid-zone/ai-agents-inventory.ts` — implemented source present; #204
+- `src/content-data/tools/paid-zone/armory-inventory.ts` — implemented source present; #205
+- `src/content-data/tools/paid-zone/dashboard-inventory.ts` — implemented source present; #206
+- `src/content-data/tools/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/tools/paid-zone/os-core-inventory.ts` — implemented source present; #207
+
+## Blueprint features
+
+- **#159** (`articles/free-zone/aerospace-space-free.ts`): মহাকাশ গবেষণা ও অ্যারোস্পেস প্রযুক্তির ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#160** (`articles/free-zone/agriculture-free.ts`): আধুনিক কৃষি, খাদ্য নিরাপত্তা ও এগ্রি-টেকের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#161** (`articles/free-zone/astral-gate-pillars.ts`): বৈশ্বিক নেটওয়ার্কিং ও কৌশলগত জ্ঞানের ফ্রি পিলার ডেটা।
+- **#162** (`articles/free-zone/bio-neuro-tech-free.ts`): বায়োটেকনোলজি ও নিউরোসায়েন্সের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#163** (`articles/free-zone/citizen-hall.ts`): নাগরিক অধিকার, সমাজ ও বৈশ্বিক নীতিমালার ফ্রি জ্ঞান ডেটা।
+- **#164** (`articles/free-zone/education-research-free.ts`): উচ্চশিক্ষা ও গবেষণা পদ্ধতির ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#165** (`articles/free-zone/energy-power-free.ts`): নবায়নযোগ্য জ্বালানি ও বিদ্যুৎ খাতের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#166** (`articles/free-zone/finance-banking-free.ts`): বৈশ্বিক অর্থনীতি ও নৈতিক ব্যাংকিংয়ের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#167** (`articles/free-zone/future-lab-inventory.ts`): ভবিষ্যতের উদীয়মান প্রযুক্তি ও উদ্ভাবন নিয়ে ফ্রি গবেষণা ডেটা।
+- **#168** (`articles/free-zone/genesis-inventory.ts`): মৌলিক বিজ্ঞান ও সভ্যতার সূচনা বিষয়ক ফ্রি জ্ঞান ডেটা।
+- **#169** (`articles/free-zone/government-defense-free.ts`): জনপ্রশাসন ও বৈশ্বিক নিরাপত্তা নীতির ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#170** (`articles/free-zone/healthcare-free.ts`): জনস্বাস্থ্য ও আধুনিক চিকিৎসা ব্যবস্থার ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#171** (`articles/free-zone/it-ai-software-free.ts`): তথ্যপ্রযুক্তি, সফটওয়্যার ও কৃত্রিম বুদ্ধিমত্তার ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#172** (`articles/free-zone/legal-justice-free.ts`): আন্তর্জাতিক আইন ও বিচার ব্যবস্থার ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#173** (`articles/free-zone/manufacturing-heavy-free.ts`): ভারী শিল্প ও উৎপাদন খাতের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#174** (`articles/free-zone/media-arts-free.ts`): গণমাধ্যম, সংস্কৃতি ও সৃজনশীল শিল্পের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#175** (`articles/free-zone/pulse-inventory.ts`): সমসাময়িক বৈশ্বিক প্রবণতা ও বাজার বিশ্লেষণের ফ্রি ডেটা।
+- **#176** (`articles/free-zone/quantum-web4-free.ts`): কোয়ান্টাম কম্পিউটিং ও পরবর্তী প্রজন্মের ওয়েবের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#177** (`articles/free-zone/real-estate-free.ts`): আবাসন, নগর পরিকল্পনা ও অবকাঠামোর ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#178** (`articles/free-zone/synthetic-assets-free.ts`): ডিজিটাল সম্পদ ও আধুনিক আর্থিক উপকরণের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#179** (`articles/free-zone/transport-tourism-free.ts`): পরিবহন, লজিস্টিকস ও পর্যটন খাতের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#180** (`articles/free-zone/truth-invader-pillars.ts`): তথ্য যাচাই ও অনুসন্ধানী গবেষণার ফ্রি পিলার ডেটা।
+- **#181** (`articles/free-zone/universe-pillars.ts`): জ্যোতির্বিজ্ঞান ও বিশ্বতত্ত্ব বিষয়ক ফ্রি জ্ঞান ডেটা।
+- **#182** (`articles/free-zone/wholesale-retail-free.ts`): পাইকারি, খুচরা বাণিজ্য ও সাপ্লাই চেইনের ফ্রি সেক্টর রিপোর্ট ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#183** (`articles/paid-zone/bio-neuro-tech-paid.ts`): বায়োটেক ও নিউরোসায়েন্সের প্রিমিয়াম এক্সিকিউটিভ গবেষণা রিপোর্ট ডেটা।
+- **#184** (`articles/paid-zone/education-research-paid.ts`): বৈশ্বিক শিক্ষা ও গবেষণা নীতির প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#185** (`articles/paid-zone/finance-banking-paid.ts`): ব্যাংকিং, বিনিয়োগ ও শরিয়াহ ফাইন্যান্সের প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#186** (`articles/paid-zone/healthcare-paid.ts`): স্বাস্থ্য খাত ও ফার্মাসিউটিক্যালস বিশ্লেষণের প্রিমিয়াম রিপোর্ট ডেটা।
+- **#187** (`articles/paid-zone/it-ai-software-paid.ts`): এন্টারপ্রাইজ এআই ও সফটওয়্যার ইন্ডাস্ট্রির প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#188** (`articles/paid-zone/legal-justice-paid.ts`): কর্পোরেট আইন ও আন্তর্জাতিক বাণিজ্য চুক্তির প্রিমিয়াম রিপোর্ট ডেটা।
+- **#189** (`articles/paid-zone/olympus-pillars.ts`): উচ্চপর্যায়ের নেতৃত্ব ও কৌশলগত ব্যবস্থাপনার পেইড পিলার ডেটা।
+- **#190** (`articles/paid-zone/omega-archive-pillars.ts`): গভীর ঐতিহাসিক ও বিরল গবেষণা আর্কাইভের পেইড পিলার ডেটা।
+- **#191** (`articles/paid-zone/quantum-web4-paid.ts`): কোয়ান্টাম প্রযুক্তি ও ভবিষ্যৎ ইন্টারনেটের প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#192** (`articles/paid-zone/real-estate-paid.ts`): বৈশ্বিক রিয়েল এস্টেট বিনিয়োগ ও বাজার বিশ্লেষণের প্রিমিয়াম রিপোর্ট ডেটা।
+- **#193** (`articles/paid-zone/royal-vault.ts`): সম্পদ ব্যবস্থাপনা ও প্রাতিষ্ঠানিক অর্থনীতির পেইড রিসার্চ ডেটা।
+- **#194** (`articles/paid-zone/sovereign-law-pillars.ts`): আন্তর্জাতিক নীতিমালা ও আইনি কাঠামোর পেইড পিলার ডেটা।
+- **#195** (`articles/paid-zone/synthetic-assets-paid.ts`): আধুনিক আর্থিক বাজার ও ডিজিটাল অ্যাসেটের প্রিমিয়াম রিপোর্ট ডেটা।
+- **#196** (`articles/paid-zone/veritas-inventory.ts`): বিশেষ অনুসন্ধানী ও ফ্যাক্ট-চেকড প্রিমিয়াম রিপোর্ট ডেটা।
+- **#197** (`articles/paid-zone/wholesale-retail-paid.ts`): গ্লোবাল রিটেইল ও ই-কমার্স স্ট্র্যাটেজির প্রিমিয়াম রিপোর্ট ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#198** (`courses/free-zone/academy-inventory.ts`): মৌলিক দক্ষতা ও একাডেমিক প্রশিক্ষণের ফ্রি কোর্স তালিকা ডেটা।
+- **#199** (`courses/free-zone/tech-skills-inventory.ts`): আধুনিক প্রযুক্তি ও সফটওয়্যার শেখার ফ্রি কোর্স তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#200** (`courses/paid-zone/vortex-inventory.ts`): অ্যাডভান্সড প্রফেশনাল ও বিশেষজ্ঞ প্রশিক্ষণের পেইড কোর্স তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#201** (`services/free-zone/ecoserve-inventory.ts`): পরিবেশ, টেকসই উন্নয়ন ও সামাজিক সেবার ফ্রি কনসালটেশন তালিকা ডেটা।
+- **#202** (`services/free-zone/networking-inventory.ts`): বিজনেস নেটওয়ার্কিং ও পার্টনারশিপ গড়ে তোলার ফ্রি সেবা তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#203** (`services/paid-zone/solvex-inventory.ts`): কর্পোরেট সমস্যা সমাধান ও বিশেষজ্ঞ কনসালটেশনের পেইড সার্ভিস তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#204** (`tools/paid-zone/ai-agents-inventory.ts`): অটোমেটেড এআই এজেন্ট ও প্রোডাক্টিভিটি টুলসের পেইড ক্যাটালগ ডেটা।
+- **#205** (`tools/paid-zone/armory-inventory.ts`): সাইবার নিরাপত্তা ও ডিজিটাল সুরক্ষা টুলসের পেইড ক্যাটালগ ডেটা।
+- **#206** (`tools/paid-zone/dashboard-inventory.ts`): বিজনেস অ্যানালিটিক্স ও ড্যাশবোর্ড টুলসের পেইড ক্যাটালগ ডেটা।
+- **#207** (`tools/paid-zone/os-core-inventory.ts`): কোর সিস্টেম ইউটিলিটি ও ওয়ার্কফ্লো টুলসের পেইড ক্যাটালগ ডেটা। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর খ ▸ বাণিজ্য ও আয় ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৫ │ src/billing-wallet/ কাজ: ওয়ালেট, পেমেন্ট, বিলিং ও প্রমোশন মোট: ৫টি ফোল্ডার · ২০টি ফাইল (+৫টি index.ts) · ৪৭টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────

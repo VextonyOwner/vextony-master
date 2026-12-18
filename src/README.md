@@ -1,0 +1,1295 @@
+# `src/`
+
+## Responsibility
+
+- English: Application source, organized according to the finalized blueprint.
+- বাংলা: চূড়ান্ত ব্লুপ্রিন্ট অনুযায়ী সাজানো অ্যাপ্লিকেশন source।
+
+## Planned files
+
+- `src/_unassigned/ambient-audio-engine.js` — implemented source present; #802
+- `src/_unassigned/arbitrage-weapons.ts` — implemented source present; #801
+- `src/_unassigned/brainwave-sync.ts` — implemented source present; #803
+- `src/_unassigned/crypto-signal-ai.py` — implemented source present at `src/_unassigned/crypto-signal-ai.ts`; #804
+- `src/_unassigned/engagement-ghost.ts` — implemented source present; #805
+- `src/_unassigned/fleet-commander.ts` — implemented source present; #806
+- `src/_unassigned/influence-grid.json` — implemented source present at `src/_unassigned/influence-grid.ts`; #807
+- `src/_unassigned/mass-psychology-hack.ts` — implemented source present; #808
+- `src/_unassigned/meditation-matrix.tsx` — implemented source present; #809
+- `src/_unassigned/offshore-setup-logic.ts` — implemented source present; #810
+- `src/_unassigned/omega-point-logic.js` — implemented source present; #811
+- `src/_unassigned/ops-payload.ts` — implemented source present; #812
+- `src/_unassigned/persuading-logic.ts` — implemented source present; #813
+- `src/_unassigned/saas-builder-core.ts` — implemented source present; #814
+- `src/_unassigned/shadow-crawl-parasite.js` — implemented source present; #815
+- `src/_unassigned/shadow-influencer-network.ts` — implemented source present; #816
+- `src/_unassigned/solomon-architect.js` — implemented source present; #817
+- `src/_unassigned/stealth-post-bot.ts` — implemented source present; #818
+- `src/_unassigned/truth-verifier-v3.js` — implemented source present; #819
+- `src/_unassigned/vextony-final-command.js` — implemented source present; #820
+- `src/ai-missions/content-localization/01-content-writer.ts` — planned; implementation not created; #569
+- `src/ai-missions/content-localization/03-cultural-localizer.ts` — planned; implementation not created; #570
+- `src/ai-missions/content-localization/04-grammar-refractor.ts` — planned; implementation not created; #571
+- `src/ai-missions/content-localization/07-thumbnail-artist.ts` — planned; implementation not created; #572
+- `src/ai-missions/content-localization/17-ui-button-localizer.ts` — planned; implementation not created; #573
+- `src/ai-missions/content-localization/23-dialect-humanizer.ts` — planned; implementation not created; #574
+- `src/ai-missions/content-localization/index.ts` — planned; implementation not created
+- `src/ai-missions/data-media-feeds/05-lightspeed-feed-engine.ts` — planned; implementation not created; #575
+- `src/ai-missions/data-media-feeds/08-space-telemetry-node.ts` — planned; implementation not created; #576
+- `src/ai-missions/data-media-feeds/09-math-science-shield.ts` — planned; implementation not created; #577
+- `src/ai-missions/data-media-feeds/10-treasury-rate-node.ts` — planned; implementation not created; #578
+- `src/ai-missions/data-media-feeds/11-global-news-scout.ts` — planned; implementation not created; #579
+- `src/ai-missions/data-media-feeds/index.ts` — planned; implementation not created
+- `src/ai-missions/index.ts` — planned; implementation not created
+- `src/ai-missions/mission-scheduler.ts` — planned; implementation not created; #568
+- `src/ai-missions/security-compliance-ops/02-input-security-guard.ts` — planned; implementation not created; #589
+- `src/ai-missions/security-compliance-ops/06-code-health-auditor.ts` — planned; implementation not created; #590
+- `src/ai-missions/security-compliance-ops/14-revenue-shariah-guard.ts` — planned; implementation not created; #591
+- `src/ai-missions/security-compliance-ops/19-db-janitor-backup.ts` — planned; implementation not created; #592
+- `src/ai-missions/security-compliance-ops/21-global-tax-compliance.ts` — planned; implementation not created; #593
+- `src/ai-missions/security-compliance-ops/24-fraud-chargeback-shield.ts` — planned; implementation not created; #594
+- `src/ai-missions/security-compliance-ops/index.ts` — planned; implementation not created
+- `src/ai-missions/seo-growth-support/12-social-trend-monitor.ts` — planned; implementation not created; #580
+- `src/ai-missions/seo-growth-support/13-automated-postman.ts` — planned; implementation not created; #581
+- `src/ai-missions/seo-growth-support/15-sitemap-seo-indexer.ts` — planned; implementation not created; #582
+- `src/ai-missions/seo-growth-support/16-vector-embeddings-core.ts` — planned; implementation not created; #583
+- `src/ai-missions/seo-growth-support/18-search-meta-optimizer.ts` — planned; implementation not created; #584
+- `src/ai-missions/seo-growth-support/20-ai-support-responder.ts` — planned; implementation not created; #585
+- `src/ai-missions/seo-growth-support/22-internal-spider-web.ts` — planned; implementation not created; #586
+- `src/ai-missions/seo-growth-support/25-monthly-expansion-advisor.ts` — planned; implementation not created; #587
+- `src/ai-missions/seo-growth-support/26-executive-mail-reporter.ts` — planned; implementation not created; #588
+- `src/ai-missions/seo-growth-support/index.ts` — planned; implementation not created
+- `src/app/about/page.tsx` — planned; implementation not created; #447
+- `src/app/api/auth/[...nextauth]/route.ts` — planned; implementation not created; #454
+- `src/app/api/cron/route.ts` — implemented source present; #456
+- `src/app/api/health/route.ts` — planned; implementation not created; #455
+- `src/app/api/search/route.ts` — implemented source present; #457
+- `src/app/api/webhooks/sslcommerz/route.ts` — planned; implementation not created; #453
+- `src/app/api/webhooks/stripe/route.ts` — planned; implementation not created; #452
+- `src/app/app-shell.ts` — implemented source present at `src/app/app-shell.tsx`; #432, #433, #434, #435, #436, #437, #438, #439
+- `src/app/contact/page.tsx` — planned; implementation not created; #450
+- `src/app/layout.tsx` — implemented source present; #445
+- `src/app/manifest.ts` — planned; implementation not created; #444
+- `src/app/opengraph-image.tsx` — planned; implementation not created; #443
+- `src/app/page.tsx` — implemented source present; #446
+- `src/app/privacy-policy/page.tsx` — planned; implementation not created; #448
+- `src/app/release-ledger.ts` — planned; implementation not created; #440
+- `src/app/robots.ts` — planned; implementation not created; #442
+- `src/app/sitemap.ts` — planned; implementation not created; #441
+- `src/app/terms/page.tsx` — planned; implementation not created; #449
+- `src/app/trust-center/page.tsx` — planned; implementation not created; #451
+- `src/billing-wallet/billing/decentralized-finance-audit.ts` — implemented source present; #244
+- `src/billing-wallet/billing/fiat-inflation-tracker.ts` — implemented source present; #245
+- `src/billing-wallet/billing/finance-ledger.ts` — planned; implementation not created; #235, #236, #237, #238, #239, #240
+- `src/billing-wallet/billing/global-tax-calculator.js` — implemented source present at `src/billing-wallet/billing/global-tax-calculator.ts`; #242
+- `src/billing-wallet/billing/halal-trade-validator.ts` — implemented source present; #246
+- `src/billing-wallet/billing/index.ts` — planned; implementation not created
+- `src/billing-wallet/billing/plan-subscriptions.ts` — implemented source present; #232, #233, #234
+- `src/billing-wallet/billing/pricing-catalog-config.ts` — implemented source present; #241
+- `src/billing-wallet/billing/riba-detector-engine.ts` — implemented source present; #247
+- `src/billing-wallet/billing/shariah-banking-shield.ts` — implemented source present; #243
+- `src/billing-wallet/index.ts` — planned; implementation not created
+- `src/billing-wallet/payments/hybrid-checkout-modal.tsx` — planned; implementation not created; #229
+- `src/billing-wallet/payments/index.ts` — planned; implementation not created
+- `src/billing-wallet/payments/privacy-payment-gateway.js` — implemented source present; #231
+- `src/billing-wallet/payments/refund-processor.ts` — planned; implementation not created; #228
+- `src/billing-wallet/payments/stripe-payment-gateway.ts` — implemented source present; #230
+- `src/billing-wallet/payments/verified-checkout.ts` — implemented source present at `src/billing-wallet/payments/verified-checkout.tsx`; #220, #221, #222, #223, #224, #225, #226, #227
+- `src/billing-wallet/promotions/index.ts` — planned; implementation not created
+- `src/billing-wallet/promotions/pricing-coupons.ts` — planned; implementation not created; #248, #249, #250, #251, #252, #253
+- `src/billing-wallet/promotions/regional-price-controller.ts` — planned; implementation not created; #254
+- `src/billing-wallet/wallet/index.ts` — planned; implementation not created
+- `src/billing-wallet/wallet/rollover-wallet-engine.ts` — implemented source present; #218
+- `src/billing-wallet/wallet/user-wallet-drawer.tsx` — planned; implementation not created; #216, #217
+- `src/billing-wallet/wallet/wallet-dashboard.ts` — implemented source present at `src/billing-wallet/wallet/wallet-dashboard.tsx`; #208, #209, #210, #211, #212, #213, #214, #215
+- `src/billing-wallet/wallet/web3-wallet-connect.js` — implemented source present; #219
+- `src/commerce-growth/ads/ad-slot-optimizer.js` — implemented source present at `src/commerce-growth/ads/ad-slot-optimizer.ts`; #293
+- `src/commerce-growth/ads/announcement-signal-distributor.ts` — implemented source present; #296
+- `src/commerce-growth/ads/campaign-funnel-architect.tsx` — implemented source present; #294
+- `src/commerce-growth/ads/digital-showcase-screen.tsx` — implemented source present; #292
+- `src/commerce-growth/ads/index.ts` — planned; implementation not created
+- `src/commerce-growth/ads/marketing-campaigns.ts` — planned; implementation not created; #288, #289, #290, #291
+- `src/commerce-growth/ads/privacy-campaign-tracker.tsx` — implemented source present; #295
+- `src/commerce-growth/ads/showcase-screen.ts` — planned; implementation not created; #282, #283, #284, #285, #286, #287
+- `src/commerce-growth/index.ts` — planned; implementation not created
+- `src/commerce-growth/marketplace/affiliate-funnel-tracker.ts` — implemented source present; #275
+- `src/commerce-growth/marketplace/direct-sourcing-engine.js` — implemented source present at `src/commerce-growth/marketplace/direct-sourcing-engine.ts`; #274
+- `src/commerce-growth/marketplace/dispute-refund-arbitrator.ts` — planned; implementation not created; #272
+- `src/commerce-growth/marketplace/index.ts` — planned; implementation not created
+- `src/commerce-growth/marketplace/partner-portals.ts` — planned; implementation not created; #269, #270, #271
+- `src/commerce-growth/marketplace/supplier-blacklist.json` — implemented source present at `src/commerce-growth/marketplace/supplier-blacklist.ts`; #273
+- `src/commerce-growth/marketplace/vendor-services.ts` — planned; implementation not created; #266, #267, #268
+- `src/commerce-growth/rewards/embeddable-calculator-widget.ts` — planned; implementation not created; #280
+- `src/commerce-growth/rewards/index.ts` — planned; implementation not created
+- `src/commerce-growth/rewards/referral-rewards.ts` — planned; implementation not created; #276, #277, #278, #279
+- `src/commerce-growth/rewards/unlock-by-share-gate.ts` — planned; implementation not created; #281
+- `src/commerce-growth/storefront/abandoned-checkout-recovery.ts` — planned; implementation not created; #264
+- `src/commerce-growth/storefront/digital-delivery.ts` — planned; implementation not created; #260, #261
+- `src/commerce-growth/storefront/digital-gift-voucher.ts` — planned; implementation not created; #262
+- `src/commerce-growth/storefront/digital-license-issuer.ts` — planned; implementation not created; #263
+- `src/commerce-growth/storefront/index.ts` — planned; implementation not created
+- `src/commerce-growth/storefront/shipping-optimizer.js` — implemented source present at `src/commerce-growth/storefront/shipping-optimizer.ts`; #265
+- `src/commerce-growth/storefront/shopping-cart.ts` — planned; implementation not created; #255, #256, #257, #258, #259
+- `src/community-tools/admin-console/admin-controls.ts` — planned; implementation not created; #420, #421, #422, #423, #424, #425, #426, #427
+- `src/community-tools/admin-console/index.ts` — planned; implementation not created
+- `src/community-tools/admin-console/maintenance-metrics.ts` — planned; implementation not created; #428, #429
+- `src/community-tools/admin-console/revenue-payout-ledger.ts` — planned; implementation not created; #430
+- `src/community-tools/community/index.ts` — planned; implementation not created
+- `src/community-tools/community/reader-comments.ts` — planned; implementation not created; #337, #338, #339, #340, #341, #342, #343
+- `src/community-tools/community/research-network.ts` — planned; implementation not created; #344, #345, #346, #347
+- `src/community-tools/help-center/index.ts` — planned; implementation not created
+- `src/community-tools/help-center/nps-feedback-survey.ts` — planned; implementation not created; #374
+- `src/community-tools/help-center/public-changelog-feed.ts` — planned; implementation not created; #373
+- `src/community-tools/help-center/support-tickets.ts` — planned; implementation not created; #367, #368, #369, #370, #371, #372
+- `src/community-tools/index.ts` — planned; implementation not created
+- `src/community-tools/messaging/direct-inbox.ts` — planned; implementation not created; #348, #349, #350
+- `src/community-tools/messaging/email-digests.ts` — planned; implementation not created; #354, #355, #356, #357, #358
+- `src/community-tools/messaging/index.ts` — planned; implementation not created
+- `src/community-tools/messaging/live-briefings.ts` — planned; implementation not created; #351, #352, #353
+- `src/community-tools/notifications/alert-center.ts` — planned; implementation not created; #359, #360, #361, #362, #363, #364, #365
+- `src/community-tools/notifications/index.ts` — planned; implementation not created
+- `src/community-tools/notifications/whatsapp-telegram-digest.ts` — planned; implementation not created; #366
+- `src/community-tools/organizations/client-crm.ts` — planned; implementation not created; #385, #386, #387, #388
+- `src/community-tools/organizations/editorial-team.ts` — planned; implementation not created; #389, #390, #391, #392
+- `src/community-tools/organizations/enterprise-domain.ts` — planned; implementation not created; #383, #384
+- `src/community-tools/organizations/events-calendar.ts` — planned; implementation not created; #397, #398, #399, #400
+- `src/community-tools/organizations/index.ts` — planned; implementation not created
+- `src/community-tools/organizations/research-projects.ts` — planned; implementation not created; #393, #394, #395, #396
+- `src/community-tools/organizations/team-workspace.ts` — planned; implementation not created; #375, #376, #377, #378, #379, #380, #381, #382
+- `src/community-tools/utilities/advanced-calculators.ts` — planned; implementation not created; #409, #410, #411, #412, #413
+- `src/community-tools/utilities/daily-calculators.ts` — planned; implementation not created; #401, #402, #403, #404, #405, #406, #407, #408
+- `src/community-tools/utilities/eye-wellbeing.ts` — planned; implementation not created; #414, #415, #416, #417
+- `src/community-tools/utilities/index.ts` — planned; implementation not created
+- `src/community-tools/utilities/programmatic-converter-pages.ts` — planned; implementation not created; #418
+- `src/community-tools/utilities/quantum-live-clock.tsx` — implemented source present; #419
+- `src/compliance/Sovereign_Master_Constitution_Brain.ts` — implemented source present at `src/compliance/sovereign-constitution.ts`; #746
+- `src/compliance/consumer-rights.ts` — planned; implementation not created; #729, #730, #731
+- `src/compliance/cookie-consent-ledger.ts` — planned; implementation not created; #741
+- `src/compliance/dmca-watermark-guard.ts` — planned; implementation not created; #740
+- `src/compliance/editorial-governance.ts` — implemented source present; #732, #733, #734, #735, #736, #737
+- `src/compliance/ethical-compliance.ts` — planned; implementation not created; #716, #717, #718, #719, #720
+- `src/compliance/gdpr-right-to-erasure.ts` — planned; implementation not created; #739
+- `src/compliance/index.ts` — planned; implementation not created
+- `src/compliance/legal-policies.ts` — planned; implementation not created; #721, #722, #723, #724, #725, #726, #727, #728
+- `src/compliance/legal-trust-charter.ts` — implemented source present; #742
+- `src/compliance/mental-shield.ts` — implemented source present; #745
+- `src/compliance/propaganda-detector.ts` — implemented source present; #744
+- `src/compliance/trade-regulations.ts` — implemented source present; #743
+- `src/compliance/zakat-nisab-live-oracle.ts` — planned; implementation not created; #738
+- `src/components/accessibility-audit.ts` — planned; implementation not created; #505, #506, #507
+- `src/components/accessibility-core.ts` — planned; implementation not created; #497, #498, #499, #500, #501, #502, #503, #504
+- `src/components/adaptive-navigation-shell.ts` — planned; implementation not created; #508
+- `src/components/device-addons.ts` — planned; implementation not created; #480, #481, #482
+- `src/components/device-detector.js` — implemented source present; #509
+- `src/components/device-layout.ts` — planned; implementation not created; #472, #473, #474, #475, #476, #477, #478, #479
+- `src/components/gpu-scaler.js` — implemented source present; #510
+- `src/components/index.ts` — planned; implementation not created
+- `src/components/navigation-bars.ts` — planned; implementation not created; #483, #484, #485, #486, #487, #488, #489, #490
+- `src/components/navigation-menus.ts` — planned; implementation not created; #491, #492, #493, #494, #495, #496
+- `src/components/space-telemetry-widget.tsx` — planned; implementation not created; #511
+- `src/components/treasury-rate-widget.tsx` — planned; implementation not created; #512
+- `src/config/bilingual-subdomain.ts` — implemented source present; #540, #541, #542
+- `src/config/feature-flag-evaluator.ts` — planned; implementation not created; #544
+- `src/config/formatters.ts` — planned; implementation not created; #543
+- `src/config/index.ts` — planned; implementation not created
+- `src/config/language-registry.ts` — planned; implementation not created; #532, #533, #534, #535, #536, #537, #538, #539
+- `src/config/live-language-manager.js` — implemented source present; #545
+- `src/config/localization-brain.ts` — planned; implementation not created; #546
+- `src/content-data/articles/free-zone/aerospace-space-free.ts` — implemented source present; #159
+- `src/content-data/articles/free-zone/agriculture-free.ts` — implemented source present; #160
+- `src/content-data/articles/free-zone/astral-gate-pillars.ts` — implemented source present; #161
+- `src/content-data/articles/free-zone/bio-neuro-tech-free.ts` — implemented source present; #162
+- `src/content-data/articles/free-zone/citizen-hall.ts` — implemented source present; #163
+- `src/content-data/articles/free-zone/education-research-free.ts` — implemented source present; #164
+- `src/content-data/articles/free-zone/energy-power-free.ts` — implemented source present; #165
+- `src/content-data/articles/free-zone/finance-banking-free.ts` — implemented source present; #166
+- `src/content-data/articles/free-zone/future-lab-inventory.ts` — implemented source present; #167
+- `src/content-data/articles/free-zone/genesis-inventory.ts` — implemented source present; #168
+- `src/content-data/articles/free-zone/government-defense-free.ts` — implemented source present; #169
+- `src/content-data/articles/free-zone/healthcare-free.ts` — implemented source present; #170
+- `src/content-data/articles/free-zone/index.ts` — planned; implementation not created
+- `src/content-data/articles/free-zone/it-ai-software-free.ts` — implemented source present; #171
+- `src/content-data/articles/free-zone/legal-justice-free.ts` — implemented source present; #172
+- `src/content-data/articles/free-zone/manufacturing-heavy-free.ts` — implemented source present; #173
+- `src/content-data/articles/free-zone/media-arts-free.ts` — implemented source present; #174
+- `src/content-data/articles/free-zone/pulse-inventory.ts` — implemented source present; #175
+- `src/content-data/articles/free-zone/quantum-web4-free.ts` — implemented source present; #176
+- `src/content-data/articles/free-zone/real-estate-free.ts` — implemented source present; #177
+- `src/content-data/articles/free-zone/synthetic-assets-free.ts` — implemented source present; #178
+- `src/content-data/articles/free-zone/transport-tourism-free.ts` — implemented source present; #179
+- `src/content-data/articles/free-zone/truth-invader-pillars.ts` — implemented source present; #180
+- `src/content-data/articles/free-zone/universe-pillars.ts` — implemented source present; #181
+- `src/content-data/articles/free-zone/wholesale-retail-free.ts` — implemented source present; #182
+- `src/content-data/articles/index.ts` — planned; implementation not created
+- `src/content-data/articles/paid-zone/bio-neuro-tech-paid.ts` — implemented source present; #183
+- `src/content-data/articles/paid-zone/education-research-paid.ts` — implemented source present; #184
+- `src/content-data/articles/paid-zone/finance-banking-paid.ts` — implemented source present; #185
+- `src/content-data/articles/paid-zone/healthcare-paid.ts` — implemented source present; #186
+- `src/content-data/articles/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/articles/paid-zone/it-ai-software-paid.ts` — implemented source present; #187
+- `src/content-data/articles/paid-zone/legal-justice-paid.ts` — implemented source present; #188
+- `src/content-data/articles/paid-zone/olympus-pillars.ts` — implemented source present; #189
+- `src/content-data/articles/paid-zone/omega-archive-pillars.ts` — implemented source present; #190
+- `src/content-data/articles/paid-zone/quantum-web4-paid.ts` — implemented source present; #191
+- `src/content-data/articles/paid-zone/real-estate-paid.ts` — implemented source present; #192
+- `src/content-data/articles/paid-zone/royal-vault.ts` — implemented source present; #193
+- `src/content-data/articles/paid-zone/sovereign-law-pillars.ts` — implemented source present; #194
+- `src/content-data/articles/paid-zone/synthetic-assets-paid.ts` — implemented source present; #195
+- `src/content-data/articles/paid-zone/veritas-inventory.ts` — implemented source present; #196
+- `src/content-data/articles/paid-zone/wholesale-retail-paid.ts` — implemented source present; #197
+- `src/content-data/courses/free-zone/academy-inventory.ts` — implemented source present; #198
+- `src/content-data/courses/free-zone/index.ts` — planned; implementation not created
+- `src/content-data/courses/free-zone/tech-skills-inventory.ts` — implemented source present; #199
+- `src/content-data/courses/index.ts` — planned; implementation not created
+- `src/content-data/courses/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/courses/paid-zone/vortex-inventory.ts` — implemented source present; #200
+- `src/content-data/index.ts` — planned; implementation not created
+- `src/content-data/services/free-zone/ecoserve-inventory.ts` — implemented source present; #201
+- `src/content-data/services/free-zone/index.ts` — planned; implementation not created
+- `src/content-data/services/free-zone/networking-inventory.ts` — implemented source present; #202
+- `src/content-data/services/index.ts` — planned; implementation not created
+- `src/content-data/services/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/services/paid-zone/solvex-inventory.ts` — implemented source present; #203
+- `src/content-data/tools/index.ts` — planned; implementation not created
+- `src/content-data/tools/paid-zone/ai-agents-inventory.ts` — implemented source present; #204
+- `src/content-data/tools/paid-zone/armory-inventory.ts` — implemented source present; #205
+- `src/content-data/tools/paid-zone/dashboard-inventory.ts` — implemented source present; #206
+- `src/content-data/tools/paid-zone/index.ts` — planned; implementation not created
+- `src/content-data/tools/paid-zone/os-core-inventory.ts` — implemented source present; #207
+- `src/content-hub/catalog/archive-browser.ts` — planned; implementation not created; #001, #002, #003, #004, #005, #006, #007, #008
+- `src/content-hub/catalog/catalog-loader.ts` — planned; implementation not created; #009, #010
+- `src/content-hub/catalog/dynamic-button-grid.tsx` — implemented source present; #011, #012
+- `src/content-hub/catalog/executive-vault-panel.tsx` — implemented source present; #015, #016
+- `src/content-hub/catalog/index.ts` — planned; implementation not created
+- `src/content-hub/catalog/master-grid-orchestrator.tsx` — planned; implementation not created; #013, #014
+- `src/content-hub/catalog/open-archive-panel.tsx` — implemented source present; #017, #018
+- `src/content-hub/catalog/open-routes-manifest.ts` — implemented source present; #019
+- `src/content-hub/data-explorer/index.ts` — planned; implementation not created
+- `src/content-hub/data-explorer/interactive-poll-vs-battle.ts` — planned; implementation not created; #060
+- `src/content-hub/data-explorer/market-charts.ts` — planned; implementation not created; #051, #052, #053, #054, #055, #056, #057, #058
+- `src/content-hub/data-explorer/metric-overlay.ts` — planned; implementation not created; #059
+- `src/content-hub/discovery/dynamic-feed.tsx` — implemented source present; #027, #028
+- `src/content-hub/discovery/home-feed.ts` — planned; implementation not created; #020, #021, #022, #023, #024, #025, #026
+- `src/content-hub/discovery/index.ts` — planned; implementation not created
+- `src/content-hub/discovery/topic-vortex-engine.ts` — implemented source present; #029
+- `src/content-hub/index.ts` — planned; implementation not created
+- `src/content-hub/search/index.ts` — planned; implementation not created
+- `src/content-hub/search/instant-search-client.js` — implemented source present; #049
+- `src/content-hub/search/instant-search.ts` — implemented source present; #030, #031, #032, #033, #034, #035, #036, #037
+- `src/content-hub/search/search-filters.ts` — planned; implementation not created; #038, #039, #040, #041, #042, #043, #044, #045
+- `src/content-hub/search/search-ranking-brain.ts` — planned; implementation not created; #050
+- `src/content-hub/search/smart-search.ts` — planned; implementation not created; #046, #047, #048
+- `src/database/index.ts` — planned; implementation not created
+- `src/database/migrations.ts` — planned; implementation not created; #794
+- `src/database/query-connection-pooler.ts` — planned; implementation not created; #795
+- `src/database/schema.ts` — planned; implementation not created; #791, #792
+- `src/database/seed.ts` — planned; implementation not created; #793
+- `src/engines/ai-token-cost-watchdog.ts` — planned; implementation not created; #564
+- `src/engines/conversion-funnel-tracker.ts` — planned; implementation not created; #566
+- `src/engines/hallucination-citation-verifier.ts` — planned; implementation not created; #565
+- `src/engines/index.ts` — planned; implementation not created
+- `src/engines/llm-fallback-router.ts` — planned; implementation not created; #563
+- `src/engines/neural-pulse-reader.ts` — implemented source present; #567
+- `src/engines/readership-analytics.ts` — planned; implementation not created; #558, #559, #560, #561, #562
+- `src/hooks/index.ts` — planned; implementation not created
+- `src/hooks/use-debounce.ts` — planned; implementation not created; #531
+- `src/hooks/use-local-storage.ts` — planned; implementation not created; #530
+- `src/hooks/use-network-status.ts` — planned; implementation not created; #529
+- `src/hooks/use-platform-os.ts` — planned; implementation not created; #528
+- `src/infrastructure/custom-domain-ssl-provisioner.ts` — planned; implementation not created; #779
+- `src/infrastructure/dead-letter-queue.ts` — planned; implementation not created; #783
+- `src/infrastructure/distributed-tracing.ts` — planned; implementation not created; #782
+- `src/infrastructure/edge-failover.ts` — implemented source present at `src/infrastructure/edge-failover.js`; #769
+- `src/infrastructure/file-uploader.ts` — planned; implementation not created; #780
+- `src/infrastructure/graceful-shutdown-handler.ts` — planned; implementation not created; #778
+- `src/infrastructure/image-cdn-optimizer.ts` — planned; implementation not created; #781
+- `src/infrastructure/immutable-ledger.ts` — implemented source present; #785
+- `src/infrastructure/index.ts` — planned; implementation not created
+- `src/infrastructure/multi-tenant-db.ts` — implemented source present; #784
+- `src/infrastructure/node-validator.ts` — implemented source present; #789
+- `src/infrastructure/payload-buffer.ts` — implemented source present; #786
+- `src/infrastructure/proxy-image-cache.ts` — planned; implementation not created; #790
+- `src/infrastructure/quota-manager.ts` — implemented source present; #787
+- `src/infrastructure/realtime-event-stream.ts` — planned; implementation not created; #777
+- `src/infrastructure/redis-rate-cache.ts` — planned; implementation not created; #776
+- `src/infrastructure/storage-cache.ts` — planned; implementation not created; #770, #771, #772, #773, #774, #775
+- `src/infrastructure/system-logs.ts` — implemented source present; #788
+- `src/infrastructure/system-monitoring.ts` — implemented source present; #761, #762, #763, #764, #765, #766, #767, #768
+- `src/integrations/api-playground.ts` — planned; implementation not created; #603
+- `src/integrations/device-sync.ts` — planned; implementation not created; #615, #616, #617, #618, #619
+- `src/integrations/email-bounce-suppression.ts` — planned; implementation not created; #620
+- `src/integrations/index.ts` — planned; implementation not created
+- `src/integrations/podcast-rss-publisher.ts` — planned; implementation not created; #622
+- `src/integrations/public-api.ts` — planned; implementation not created; #595, #596, #597, #598, #599, #600, #601, #602
+- `src/integrations/regional-markets.ts` — planned; implementation not created; #610, #611, #612, #613, #614
+- `src/integrations/third-party-sync.ts` — planned; implementation not created; #604, #605, #606, #607, #608, #609
+- `src/integrations/transactional-template-engine.ts` — planned; implementation not created; #621
+- `src/media-learning/audio/audio-bookmarks.ts` — planned; implementation not created; #131
+- `src/media-learning/audio/audio-narrator.ts` — planned; implementation not created; #123, #124, #125, #126, #127, #128, #129, #130
+- `src/media-learning/audio/index.ts` — planned; implementation not created
+- `src/media-learning/audio/voice-clone-shield.js` — implemented source present at `src/media-learning/audio/voice-clone-shield.ts`; #132
+- `src/media-learning/index.ts` — planned; implementation not created
+- `src/media-learning/knowledge-hub/help-glossary.ts` — planned; implementation not created; #152, #153, #154, #155, #156, #157
+- `src/media-learning/knowledge-hub/index.ts` — planned; implementation not created
+- `src/media-learning/knowledge-hub/socratic-dialogue-engine.ts` — implemented source present; #158
+- `src/media-learning/learning/index.ts` — planned; implementation not created
+- `src/media-learning/learning/study-tracks.ts` — planned; implementation not created; #147, #148, #149, #150, #151
+- `src/media-learning/video/dual-subtitles.ts` — planned; implementation not created; #141
+- `src/media-learning/video/index.ts` — planned; implementation not created
+- `src/media-learning/video/knowledge-games.ts` — planned; implementation not created; #142, #143, #144, #145
+- `src/media-learning/video/video-player.ts` — planned; implementation not created; #133, #134, #135, #136, #137, #138, #139, #140
+- `src/media-learning/video/video-script-architect.ts` — implemented source present; #146
+- `src/middleware.ts` — implemented source present; #431
+- `src/native-apps/capacitor.config.ts` — planned; implementation not created; #549
+- `src/native-apps/desktop-tauri/desktop-tray-and-shortcuts.ts` — planned; implementation not created; #554
+- `src/native-apps/desktop-tauri/index.ts` — planned; implementation not created
+- `src/native-apps/desktop-tauri/local-filesystem-vault.ts` — planned; implementation not created; #555
+- `src/native-apps/index.ts` — planned; implementation not created
+- `src/native-apps/mobile-capacitor/in-app-purchase-bridge.ts` — planned; implementation not created; #552
+- `src/native-apps/mobile-capacitor/index.ts` — planned; implementation not created
+- `src/native-apps/mobile-capacitor/native-biometric-auth.ts` — planned; implementation not created; #551
+- `src/native-apps/mobile-capacitor/native-share-and-haptics.ts` — planned; implementation not created; #553
+- `src/native-apps/tauri.conf.json` — planned; implementation not created; #550
+- `src/native-apps/universal-bridge/deep-link-universal-router.ts` — planned; implementation not created; #556
+- `src/native-apps/universal-bridge/index.ts` — planned; implementation not created
+- `src/native-apps/universal-bridge/push-token-registry.ts` — planned; implementation not created; #557
+- `src/networking/anon-node-router.ts` — planned; implementation not created; #755
+- `src/networking/api-rotator.js` — implemented source present; #750
+- `src/networking/api-router-cache.ts` — implemented source present; #751
+- `src/networking/emergency-relocation.js` — planned; implementation not created; #749
+- `src/networking/ghost-vpn-logic.js` — implemented source present at `src/networking/ghost-vpn-logic.ts`; #760
+- `src/networking/index.ts` — planned; implementation not created
+- `src/networking/ip-masker.ts` — implemented source present; #752
+- `src/networking/local-gateway-router.js` — implemented source present; #748
+- `src/networking/omega-sub-gateway.ts` — implemented source present; #757
+- `src/networking/proxy-balancer.ts` — implemented source present; #753
+- `src/networking/proxy-rotator.ts` — implemented source present; #754
+- `src/networking/shadow-ingress.ts` — implemented source present; #756
+- `src/networking/subdomain-router.ts` — implemented source present; #747
+- `src/networking/vercel-gatekeeper.ts` — implemented source present; #758
+- `src/networking/vortex-gatekeeper.ts` — implemented source present; #759
+- `src/reading-studio/creator-studio/content-execution-engine.ts` — planned; implementation not created; #113
+- `src/reading-studio/creator-studio/dynamic-social-og-generator.ts` — planned; implementation not created; #110
+- `src/reading-studio/creator-studio/editorial-humanizer.ts` — implemented source present; #112
+- `src/reading-studio/creator-studio/image-processor.ts` — implemented source present; #111
+- `src/reading-studio/creator-studio/index.ts` — planned; implementation not created
+- `src/reading-studio/creator-studio/narrative-story-builder.ts` — implemented source present; #114
+- `src/reading-studio/creator-studio/publishing-flow.ts` — planned; implementation not created; #104, #105, #106, #107, #108, #109
+- `src/reading-studio/creator-studio/seo-metadata-generator.ts` — implemented source present; #115
+- `src/reading-studio/creator-studio/visual-cards.ts` — planned; implementation not created; #100, #101, #102, #103
+- `src/reading-studio/documents/citation-pdf-verifier.ts` — planned; implementation not created; #098
+- `src/reading-studio/documents/document-viewer.ts` — planned; implementation not created; #093, #094, #095, #096, #097
+- `src/reading-studio/documents/format-architect.ts` — implemented source present; #099
+- `src/reading-studio/documents/index.ts` — planned; implementation not created
+- `src/reading-studio/highlights-notes/index.ts` — planned; implementation not created
+- `src/reading-studio/highlights-notes/library-bookmarks.ts` — planned; implementation not created; #079, #080, #081, #082, #083, #084, #085, #086
+- `src/reading-studio/highlights-notes/note-organizer.ts` — planned; implementation not created; #087, #088, #089, #090, #091, #092
+- `src/reading-studio/index.ts` — planned; implementation not created
+- `src/reading-studio/intelligence/content-intelligence-core.ts` — implemented source present; #121
+- `src/reading-studio/intelligence/context-stream-injector.ts` — implemented source present; #122
+- `src/reading-studio/intelligence/index.ts` — planned; implementation not created
+- `src/reading-studio/intelligence/smart-summary.ts` — planned; implementation not created; #116, #117, #118, #119, #120
+- `src/reading-studio/reader/article-reader.ts` — implemented source present at `src/reading-studio/reader/article-reader.tsx`; #061, #062, #063, #064, #065, #066, #067, #068
+- `src/reading-studio/reader/executive-article-reader.tsx` — planned; implementation not created; #077, #078
+- `src/reading-studio/reader/index.ts` — planned; implementation not created
+- `src/reading-studio/reader/reading-tools.ts` — planned; implementation not created; #069, #070, #071, #072, #073, #074, #075, #076
+- `src/security/access-permissions.ts` — implemented source present; #671, #672, #673, #674, #675
+- `src/security/account-recovery-guardian.ts` — planned; implementation not created; #685
+- `src/security/admin-guard.ts` — planned; implementation not created; #686
+- `src/security/advanced-encryption.ts` — implemented source present; #701
+- `src/security/audit-trail-logger.ts` — planned; implementation not created; #687
+- `src/security/bot-moderation.ts` — planned; implementation not created; #676, #677, #678, #679, #680, #681
+- `src/security/brute-force-lock.ts` — implemented source present; #697
+- `src/security/commit-integrity-check.ts` — implemented source present; #703
+- `src/security/ddos-mitigator.ts` — implemented source present; #708
+- `src/security/deception-detector.ts` — implemented source present; #715
+- `src/security/defense-firewall.ts` — implemented source present; #710
+- `src/security/digital-identity-shield.ts` — implemented source present; #698
+- `src/security/emergency-kill-switch.js` — implemented source present; #700
+- `src/security/encryption-core.ts` — implemented source present; #702
+- `src/security/enterprise-sso-saml.ts` — planned; implementation not created; #684
+- `src/security/google-one-tap-login.ts` — planned; implementation not created; #682
+- `src/security/honeypot-bot-trap.ts` — implemented source present; #713
+- `src/security/hybrid-auth-router.ts` — implemented source present; #690
+- `src/security/index.ts` — planned; implementation not created
+- `src/security/interlock-trigger.ts` — implemented source present; #705
+- `src/security/intrusion-alert-system.js` — implemented source present; #699
+- `src/security/jwt-shield.ts` — implemented source present; #693
+- `src/security/login-auth.ts` — implemented source present at `src/security/login-auth.js`; #635, #636, #637, #638, #639, #640, #641, #642
+- `src/security/login-protection.ts` — planned; implementation not created; #654, #655, #656, #657
+- `src/security/malicious-payload-parser.ts` — implemented source present; #714
+- `src/security/multi-account-keys.ts` — planned; implementation not created; #643, #644, #645
+- `src/security/payload-deep-scan.ts` — implemented source present; #704
+- `src/security/payment-security-shield.ts` — implemented source present; #712
+- `src/security/privacy-controls.ts` — planned; implementation not created; #658, #659, #660, #661, #662, #663, #664, #665
+- `src/security/prompt-injection-sanitizer.ts` — planned; implementation not created; #688
+- `src/security/rate-limiter-interceptor.ts` — implemented source present; #707
+- `src/security/session-auth-store.ts` — planned; implementation not created; #691
+- `src/security/session-provider.tsx` — planned; implementation not created; #683
+- `src/security/spam-immunity-guard.ts` — implemented source present; #709
+- `src/security/threat-analyzer.ts` — implemented source present; #711
+- `src/security/two-factor-devices.ts` — planned; implementation not created; #646, #647, #648, #649, #650, #651, #652, #653
+- `src/security/vault-access-guard.ts` — implemented source present; #692
+- `src/security/vault-lock.ts` — implemented source present; #694
+- `src/security/volatile-session-timer.ts` — implemented source present; #706
+- `src/security/webhook-replay-guard.ts` — planned; implementation not created; #689
+- `src/security/zero-log-privacy.ts` — planned; implementation not created; #666, #667, #668, #669, #670
+- `src/security/zero-trust-sentinel.ts` — implemented source present; #695
+- `src/security/zkp-identity-core.ts` — implemented source present; #696
+- `src/seo-growth/ai-citation-optimizer.ts` — planned; implementation not created; #298
+- `src/seo-growth/index.ts` — planned; implementation not created
+- `src/seo-growth/indexnow-instant-ping.ts` — planned; implementation not created; #299
+- `src/seo-growth/json-ld-schema.ts` — planned; implementation not created; #297
+- `src/seo-growth/llms-full.ts` — planned; implementation not created; #300
+- `src/store/button-matrix.ts` — implemented source present; #527
+- `src/store/global-state-hydrator.ts` — implemented source present; #526
+- `src/store/index.ts` — planned; implementation not created
+- `src/store/offline-conflict-resolver.ts` — planned; implementation not created; #525
+- `src/store/workspace-profiles.ts` — planned; implementation not created; #521, #522, #523, #524
+- `src/store/workspace-tabs.ts` — planned; implementation not created; #513, #514, #515, #516, #517, #518, #519, #520
+- `src/styles/display-contrast.ts` — planned; implementation not created; #466, #467, #468
+- `src/styles/globals.css` — planned; implementation not created; #469
+- `src/styles/holographic-engine.ts` — implemented source present; #470
+- `src/styles/index.ts` — planned; implementation not created
+- `src/styles/liquid-interface.js` — implemented source present; #471
+- `src/styles/theme-presets.ts` — planned; implementation not created; #458, #459, #460, #461, #462, #463, #464, #465
+- `src/types/content-library.ts` — implemented source present; #547
+- `src/types/env.d.ts` — implemented source present; #548
+- `src/types/index.ts` — planned; implementation not created
+- `src/user-workspace/account/account-sharing.ts` — planned; implementation not created; #309, #310
+- `src/user-workspace/account/index.ts` — planned; implementation not created
+- `src/user-workspace/account/membership-tier-logic.js` — implemented source present at `src/user-workspace/account/membership-tier-logic.ts`; #311
+- `src/user-workspace/account/user-profile.ts` — planned; implementation not created; #301, #302, #303, #304, #305, #306, #307, #308
+- `src/user-workspace/index.ts` — planned; implementation not created
+- `src/user-workspace/offline/index.ts` — planned; implementation not created
+- `src/user-workspace/offline/offline-fallback.ts` — planned; implementation not created; #335, #336
+- `src/user-workspace/offline/pwa-offline.ts` — planned; implementation not created; #327, #328, #329, #330, #331, #332, #333, #334
+- `src/user-workspace/onboarding/index.ts` — planned; implementation not created
+- `src/user-workspace/onboarding/welcome-tour.ts` — planned; implementation not created; #319, #320, #321, #322, #323, #324, #325, #326
+- `src/user-workspace/settings/index.ts` — planned; implementation not created
+- `src/user-workspace/settings/settings-hub.ts` — planned; implementation not created; #312, #313, #314, #315, #316, #317, #318
+- `src/workers/ab-testing-engine.ts` — planned; implementation not created; #632
+- `src/workers/agent-constructor.tsx` — implemented source present; #634
+- `src/workers/automated-db-snapshot.ts` — planned; implementation not created; #631
+- `src/workers/automation-logic.ts` — implemented source present; #633
+- `src/workers/feature-experiments.ts` — planned; implementation not created; #627, #628, #629, #630
+- `src/workers/index.ts` — planned; implementation not created
+- `src/workers/scheduled-tasks.ts` — planned; implementation not created; #623, #624, #625, #626
+
+## Blueprint features
+
+- **#001** (`content-hub/catalog/archive-browser.ts`): Open Archive-এর ফ্রি ও পেইড জোনের পরিষ্কার বাটন ব্যবস্থা
+- **#002** (`content-hub/catalog/archive-browser.ts`): Executive Archive-এর সেক্টর অনুযায়ী ফ্রি ও পেইড জোনের বাটন
+- **#003** (`content-hub/catalog/archive-browser.ts`): প্রতিটি ধাপে আলাদা মিনিমাল সার্চ বার (Search...)
+- **#004** (`content-hub/catalog/archive-browser.ts`): ভেতরের ক্লাস্টারগুলোকে সাব-বাটন না বানিয়ে বোল্ড Section Headers আকারে দেখানো
+- **#005** (`content-hub/catalog/archive-browser.ts`): মোবাইলে এক টানে নির্দিষ্ট ক্লাস্টারে যাওয়ার Horizontal Quick-Jump Pills
+- **#006** (`content-hub/catalog/archive-browser.ts`): সেক্টরে ক্লিক করা মাত্রই সরাসরি সার্চ বার ও রিপোর্ট শিরোনামের তালিকা দেখানো
+- **#007** (`content-hub/catalog/archive-browser.ts`): হলুদ রঙমুক্ত রয়্যাল ইন্ডিগো ও টাইটানিয়াম কার্ড ডিজাইন
+- **#008** (`content-hub/catalog/archive-browser.ts`): ইউজার যে সেক্টরে বেশি ক্লিক করে সেটিকে অটোমেটিক সবার ওপরে সাজানো (Most Used Ranking)
+- **#009** (`content-hub/catalog/catalog-loader.ts`): প্রতিটি সেক্টরে মোট কয়টি রিপোর্ট বা আইটেম আছে তার লাইভ সংখ্যা ব্যাজ
+- **#010** (`content-hub/catalog/catalog-loader.ts`): content-data ফোল্ডারের ফাইলগুলো থেকে নিরাপদ শিরোনাম, সারসংক্ষেপ ও রেফারেন্স লোড করার সার্ভার ইঞ্জিন
+- **#011** (`content-hub/catalog/dynamic-button-grid.tsx`): হোমপেজ ও ভল্ট ড্যাশবোর্ডে মূল ক্যাটাগরি বাটনগুলোকে সুন্দর গ্রিড আকারে দেখানোর কম্পোনেন্ট।
+- **#012** (`content-hub/catalog/dynamic-button-grid.tsx`): ইউজারের ক্লিক ও ব্যবহারের ওপর ভিত্তি করে বাটনগুলো সাজানো এবং রেসপন্সিভ মোবাইল-ডেস্কটপ লেআউট নিয়ন্ত্রণ করে।
+- **#013** (`content-hub/catalog/master-grid-orchestrator.tsx`): পুরো ওয়েবসাইটের মূল ড্যাশবোর্ড কন্ট্রোলার, যা ট্যাব পরিবর্তন, সার্চ ফিল্টার, থিম মোড এবং কন্টেন্ট কার্ডগুলোকে একসাথে পরিচালনা করে।
+- **#014** (`content-hub/catalog/master-grid-orchestrator.tsx`): ইউজার কোন রিপোর্ট বা টুল আনলক করেছে তা ট্র্যাক করে স্ক্রিনে আপডেট দেখায়।
+- **#015** (`content-hub/catalog/executive-vault-panel.tsx`): Executive Archive (২৭টি সেক্টর)-এর ফ্রি ও পেইড জোনের রিপোর্টগুলো দেখানোর মূল প্যানেল।
+- **#016** (`content-hub/catalog/executive-vault-panel.tsx`): প্রতিটি ইন্ডাস্ট্রি সেক্টরের ভেতরে রিপোর্টের তালিকা, সার্চ বার এবং ক্রেডিট লক ব্যাজ প্রদর্শন করে।
+- **#017** (`content-hub/catalog/open-archive-panel.tsx`): Open Archive (২৩টি ইনভেন্টরি)-এর কন্টেন্ট, কোর্স, সার্ভিস ও টুলসগুলোকে ক্লাস্টার হেডার আকারে দেখানোর ব্রাউজার প্যানেল।
+- **#018** (`content-hub/catalog/open-archive-panel.tsx`): মোবাইল ইউজারদের জন্য দ্রুত ক্লাস্টারে যাওয়ার কুইক-জাম্প পিলস এবং সার্চ সুবিধা দেয়।
+- **#019** (`content-hub/catalog/open-routes-manifest.ts`): ফ্রি জোনের কোন কোন কন্টেন্ট ও রুট সবার জন্য উন্মুক্ত এবং গুগল সার্চ বটের জন্য ইনডেক্সযোগ্য, তার তালিকা নিয়ন্ত্রণ করে। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#020** (`content-hub/discovery/home-feed.ts`): হোমপেজের প্রধান ৩টি প্রাইওরিটি ট্যাব (Trending, Executive Reports, Open Archive)
+- **#021** (`content-hub/discovery/home-feed.ts`): মাঝখানে কোনো বিজ্ঞাপন বা অপ্রয়োজনীয় প্যারাগ্রাফ ছাড়া পরিচ্ছন্ন ইনফিনিট স্ক্রল রিডিং ফিড
+- **#022** (`content-hub/discovery/home-feed.ts`): পাঠকদের পঠন ও রিঅ্যাকশন অনুযায়ী জনপ্রিয় রিপোর্টগুলো সবার ওপরে আনা (Trending Ranker)
+- **#023** (`content-hub/discovery/home-feed.ts`): নতুন প্রকাশিত ও সম্প্রতি আপডেট হওয়া রিপোর্টের New / Updated ব্যাজ
+- **#024** (`content-hub/discovery/home-feed.ts`): ইউজারের পছন্দের সেক্টর অনুযায়ী ব্যক্তিগতকৃত ফিড (Curated For You)
+- **#025** (`content-hub/discovery/home-feed.ts`): এক ক্লিকে ফিডের নতুন রিপোর্ট রিফ্রেশ করার বাটন
+- **#026** (`content-hub/discovery/home-feed.ts`): ইউজার চাইলে হোমপেজের কার্ড বা সেকশনগুলোকে ড্র্যাগ-অ্যান্ড-ড্রপ করে ওপরে-নিচে সাজানো
+- **#027** (`content-hub/discovery/dynamic-feed.tsx`): হোমপেজের নিচে পরিচ্ছন্ন ইনফিনিট স্ক্রল রিডিং ফিড রেন্ডার করার UI কম্পোনেন্ট।
+- **#028** (`content-hub/discovery/dynamic-feed.tsx`): পাঠকদের জন্য নতুন ও ট্রেন্ডিং রিপোর্টগুলোর শিরোনাম, সারসংক্ষেপ এবং পড়ার সময় কার্ড আকারে দেখায়।
+- **#029** (`content-hub/discovery/topic-vortex-engine.ts`): ইউজারের আগ্রহ ও কুয়েরি অনুযায়ী প্রাসঙ্গিক কন্টেন্ট ও ডেটা পাইপলাইন সাজিয়ে দেওয়ার ডিসকভারি ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#030** (`content-hub/search/instant-search.ts`): টাইপ করার সাথে সাথে ট্রেন্ডিং সাজেশন ও দ্রুত ফলাফল দেখানো (Instant Autocomplete)
+- **#031** (`content-hub/search/instant-search.ts`): সার্চ বক্সে টাইপ করার সময় সাজেশন অন/অফ করার সুইচ
+- **#032** (`content-hub/search/instant-search.ts`): হুবহু বাক্য মিলিয়ে খোঁজার অপারেটর ("exact phrase")
+- **#033** (`content-hub/search/instant-search.ts`): কোনো শব্দ বাদ দিয়ে খোঁজার অপারেটর (-exclude)
+- **#034** (`content-hub/search/instant-search.ts`): শুধু শিরোনামের ভেতরে খোঁজার অপারেটর (intitle:)
+- **#035** (`content-hub/search/instant-search.ts`): দুটি শব্দের যেকোনো একটি খোঁজার অপারেটর (OR)
+- **#036** (`content-hub/search/instant-search.ts`): নির্দিষ্ট সাল বা সংখ্যার রেঞ্জ ফিল্টার (2020..2026)
+- **#037** (`content-hub/search/instant-search.ts`): হুবহু শব্দ মিলিয়ে সার্চ (Verbatim Search Mode)
+- **#038** (`content-hub/search/search-filters.ts`): বিভাগ অনুযায়ী ফিল্টার (All, Open Archive, Executive Reports, Videos, Tools)
+- **#039** (`content-hub/search/search-filters.ts`): সময় অনুযায়ী ফিল্টার (Any Time, Past 24 Hours, Past Week, Past Month, Past Year)
+- **#040** (`content-hub/search/search-filters.ts`): সেফসার্চ ফিল্টার (SafeSearch: Strict / Moderate)
+- **#041** (`content-hub/search/search-filters.ts`): সার্চ রেজাল্ট নতুন ট্যাবে ওপেন করার সুইচ
+- **#042** (`content-hub/search/search-filters.ts`): মুখে বলে সার্চ (Voice Search) এবং মুখে উত্তর শোনা (Spoken Answers)
+- **#043** (`content-hub/search/search-filters.ts`): ডকুমেন্ট বা চার্টের ছবি দিয়ে সম্পর্কিত রিপোর্ট খোঁজা (Visual Document Lookup)
+- **#044** (`content-hub/search/search-filters.ts`): খোলা রিপোর্টের ভেতরে নির্দিষ্ট শব্দ খুঁজে বের করা (Find in Page / Ctrl+F)
+- **#045** (`content-hub/search/search-filters.ts`): সার্চ হিস্ট্রি দেখা, পজ করা এবং এক ক্লিকে মুছে ফেলা
+- **#046** (`content-hub/search/smart-search.ts`): বানানে সামান্য ভুল করে সার্চ করলেও সঠিক রিপোর্ট খুঁজে বের করা (Typo-Tolerant Fuzzy Search)
+- **#047** (`content-hub/search/smart-search.ts`): নির্দিষ্ট সার্চ ফিল্টার সেভ করে রাখলে নতুন মিল পাওয়া মাত্রই অ্যালার্ট পাওয়া
+- **#048** (`content-hub/search/smart-search.ts`): একাডেমিক জার্নাল, সরকারি নথি ও স্বাধীন গবেষণার সূত্রগুলোকে আলাদা লেন্স দিয়ে ফিল্টার করা
+- **#049** (`content-hub/search/instant-search-client.js`): সার্চ বক্সে টাইপ করার সাথে সাথে তাৎক্ষণিক ফলাফল ফিল্টার ও সাজেশন দেখানোর ক্লায়েন্ট-সাইড সার্চ ইঞ্জিন।
+- **#050** (`content-hub/search/search-ranking-brain.ts`): সার্চ কুয়েরি বিশ্লেষণ করে সবচেয়ে প্রাসঙ্গিক আর্টিকেল, কোর্স বা টুলগুলোকে র‍্যাংকিং করে সবার ওপরে আনার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#051** (`content-hub/data-explorer/market-charts.ts`): অর্থনীতি, ফাইন্যান্স ও ইন্ডাস্ট্রির পরিসংখ্যান পরিষ্কার গ্রাফ ও চার্ট আকারে দেখা
+- **#052** (`content-hub/data-explorer/market-charts.ts`): কোন বিষয়গুলো পাঠকরা সবচেয়ে বেশি খুঁজছেন ও পড়ছেন তার লাইভ তালিকা (Trending Topics Pulse)
+- **#053** (`content-hub/data-explorer/market-charts.ts`): ইউজারের পছন্দের বিষয়ে নতুন রিপোর্ট প্রকাশিত হলে ইমেইল বা অ্যাপে নোটিফিকেশন পাঠানো
+- **#054** (`content-hub/data-explorer/market-charts.ts`): দুটি ইন্ডাস্ট্রি বা দেশের অর্থনৈতিক ডেটা পাশাপাশি তুলনা করার টুল
+- **#055** (`content-hub/data-explorer/market-charts.ts`): গ্রাফ বা চার্টের নির্দিষ্ট বছরের ওপর আঙুল বা মাউস নিলে সঠিক সংখ্যা দেখা (Interactive Zoom & Tooltip)
+- **#056** (`content-hub/data-explorer/market-charts.ts`): বিভিন্ন দেশের কেন্দ্রীয় ব্যাংকের সভা ও অর্থনৈতিক রিপোর্ট প্রকাশের ক্যালেন্ডার
+- **#057** (`content-hub/data-explorer/market-charts.ts`): কোন খাতে প্রবৃদ্ধি বা পরিবর্তন সবচেয়ে বেশি হচ্ছে তার ভিজ্যুয়াল হিটম্যাপ
+- **#058** (`content-hub/data-explorer/market-charts.ts`): অর্থনৈতিক চার্টের ওপর ইউজার নিজেই দাগ টেনে বা নোট বসিয়ে বিশ্লেষণ সেভ করা
+- **#059** (`content-hub/data-explorer/metric-overlay.ts`): একই গ্রাফের ওপর দুটি ভিন্ন সূচক (যেমন মুদ্রাস্ফীতি বনাম বিনিয়োগ প্রবৃদ্ধি) একসাথে বসিয়ে তুলনা করা
+- **#060** (`content-hub/data-explorer/interactive-poll-vs-battle.ts`): যেকোনো দুটি অর্থনৈতিক নীতি, প্রযুক্তি বা কোম্পানির মধ্যে পাঠকদের লাইভ ভোট ও তুলনা (Compare A vs B) দেখানোর ইন্টারঅ্যাক্টিভ স্ক্রিন কার্ড। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০২ │ src/reading-studio/ কাজ: রিডার, হাইলাইট-নোট, ডকুমেন্ট ভিউ, ক্রিয়েটর স্টুডিও ও স্মার্ট সারসংক্ষেপ মোট: ৬টি ফোল্ডার · ১৯টি ফাইল (+৬টি index.ts) · ৬২টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#061** (`reading-studio/reader/article-reader.ts`): মূল এক্সিকিউটিভ রিডিং স্ক্রিন (পেইড রিপোর্টের সারসংক্ষেপ ও প্রথম ৩ প্যারাগ্রাফ ফ্রি প্রিভিউসহ)
+- **#062** (`reading-studio/reader/article-reader.ts`): ১-ক্লিক ক্রেডিট আনলক ও স্থায়ী মালিকানা নিশ্চিতকরণ
+- **#063** (`reading-studio/reader/article-reader.ts`): ফন্ট সাইজ অ্যাডজাস্টার (Small, Normal, Large, Extra Large)
+- **#064** (`reading-studio/reader/article-reader.ts`): ফন্ট স্টাইল সুইচার (Modern Sans, Editorial Serif, Monospace)
+- **#065** (`reading-studio/reader/article-reader.ts`): লাইন স্পেসিং ও কলাম মার্জিন উইডথ কন্ট্রোল
+- **#066** (`reading-studio/reader/article-reader.ts`): দ্রুত পড়ার সুবিধার্থে প্রতিটি শব্দের শুরুর অংশ বোল্ড করার ১-ক্লিক টগল (Bionic Reading Mode)
+- **#067** (`reading-studio/reader/article-reader.ts`): পেজের একদম ওপরে সূক্ষ্ম রিডিং প্রোগ্রেস বার
+- **#068** (`reading-studio/reader/article-reader.ts`): আনুমানিক পড়ার সময় ব্যাজ (5 min read)
+- **#069** (`reading-studio/reader/reading-tools.ts`): ফুলস্ক্রিন ডিস্ট্রাকশন-ফ্রি ফোকাস রিডিং মোড
+- **#070** (`reading-studio/reader/reading-tools.ts`): যেকোনো রিপোর্টকে পরিচ্ছন্ন PDF বা প্রিন্ট ফরম্যাটে সেভ করা (Print & Save as PDF)
+- **#071** (`reading-studio/reader/reading-tools.ts`): সূত্র নম্বরে মাউস বা আঙুল রাখলেই নিচে না গিয়ে সেখানেই পপ-আপে তথ্য দেখা (Footnote Hover Card)
+- **#072** (`reading-studio/reader/reading-tools.ts`): লম্বা রিপোর্ট স্ক্রল করার সময় ডান পাশে অধ্যায়ের ভাসমান মিনি ম্যাপ
+- **#073** (`reading-studio/reader/reading-tools.ts`): পড়ার সময় বর্তমান প্যারাগ্রাফটি সবসময় স্ক্রিনের ঠিক মাঝখানে স্থির রাখা (Typewriter Center-Line Focus)
+- **#074** (`reading-studio/reader/reading-tools.ts`): রিপোর্টের ভেতরে থাকা সব সংখ্যা ও তারিখ এক বক্সে আলাদা করে দেখা
+- **#075** (`reading-studio/reader/reading-tools.ts`): স্ক্রিনের ঠিক মাঝখানে একটি করে শব্দ নির্ধারিত গতিতে দেখানোর স্পিড-রিডিং মোড (RSVP)
+- **#076** (`reading-studio/reader/reading-tools.ts`): লম্বা প্যারাগ্রাফ পড়ার সময় লাইন হারিয়ে না যায় সেজন্য মাউস বা আঙুলের সাথে চলা হাইলাইট রুলার
+- **#077** (`reading-studio/reader/executive-article-reader.tsx`): মূল আর্টিকেল ও রিপোর্ট পড়ার রিডার স্ক্রিন—যেখানে ফন্ট সাইজ পরিবর্তন, Bionic Reading মোড, অডিও রিডার (Text-to-Speech), APA সাইটেশন কপি এবং PDF প্রিন্ট বাটন রয়েছে।
+- **#078** (`reading-studio/reader/executive-article-reader.tsx`): পেইড রিপোর্টের ক্ষেত্রে প্রথম ৩ প্যারাগ্রাফ ফ্রি প্রিভিউ দেখিয়ে ক্রেডিট দিয়ে আনলক করার সুবিধা দেয়। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#079** (`reading-studio/highlights-notes/library-bookmarks.ts`): ইউজারের কেনা সব পেইড রিপোর্টের স্থায়ী ও সার্চেবল ব্যক্তিগত লাইব্রেরি (My Unlocked Library)
+- **#080** (`reading-studio/highlights-notes/library-bookmarks.ts`): স্টার (★) চিহ্ন দিয়ে প্রিয় রিপোর্ট বুকমার্ক করা
+- **#081** (`reading-studio/highlights-notes/library-bookmarks.ts`): পরে পড়ার জন্য আলাদা তালিকা (Reading List)
+- **#082** (`reading-studio/highlights-notes/library-bookmarks.ts`): বিষয় অনুযায়ী বুকমার্ক ফোল্ডার তৈরি ও সাজানো
+- **#083** (`reading-studio/highlights-notes/library-bookmarks.ts`): বুকমার্ক ইমপোর্ট ও এক্সপোর্ট (HTML ও JSON ফরম্যাটে)
+- **#084** (`reading-studio/highlights-notes/library-bookmarks.ts`): রিপোর্টের গুরুত্বপূর্ণ লাইন বিভিন্ন রঙে হাইলাইট করে সেভ রাখা (Text Highlighter)
+- **#085** (`reading-studio/highlights-notes/library-bookmarks.ts`): রিপোর্টের পাশে নিজের ব্যক্তিগত নোট ও চেকলিস্ট লিখে রাখা (Personal Margin Notes)
+- **#086** (`reading-studio/highlights-notes/library-bookmarks.ts`): সেভ করা নোটের ভেতরে সার্চ ও কালার কোডিং
+- **#087** (`reading-studio/highlights-notes/note-organizer.ts`): একটি নোটের ভেতরে অন্য রিপোর্টের লিংক দিলে স্বয়ংক্রিয়ভাবে ব্যাকলিংক তৈরি হওয়া
+- **#088** (`reading-studio/highlights-notes/note-organizer.ts`): বুকমার্ক ফোল্ডারের ভেতরে একাধিক স্তরের সাব-ফোল্ডার তৈরি
+- **#089** (`reading-studio/highlights-notes/note-organizer.ts`): ভুল করে ডিলিট হওয়া নোট বা বুকমার্ক ৩০ দিনের মধ্যে রিস্টোর করা (Recycle Bin)
+- **#090** (`reading-studio/highlights-notes/note-organizer.ts`): রিপোর্টের সব হাইলাইট করা অংশ আলাদা সারসংক্ষেপ ফাইলে ডাউনলোড
+- **#091** (`reading-studio/highlights-notes/note-organizer.ts`): ইউজার এক মাস আগে যেসব গুরুত্বপূর্ণ লাইন হাইলাইট করেছিল, তা মনে করিয়ে দেওয়ার জন্য প্রতিদিন ৩টি করে রিভিউ কার্ড
+- **#092** (`reading-studio/highlights-notes/note-organizer.ts`): বিশেষজ্ঞ পাঠকদের অনুমোদিত পাবলিক টীকা বা ব্যাখ্যা মূল লেখার পাশে দেখার সুবিধা ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#093** (`reading-studio/documents/document-viewer.ts`): সংযুক্ত PDF, স্প্রেডশিট বা রিসার্চ শিট অ্যাপের ভেতরেই খুলে দেখা (Document Viewer Modal)
+- **#094** (`reading-studio/documents/document-viewer.ts`): রিপোর্টের ভেতরের ডেটা টেবিলগুলোকে CSV বা Excel ফরম্যাটে ডাউনলোড করা
+- **#095** (`reading-studio/documents/document-viewer.ts`): গবেষকদের জন্য রেফারেন্স ও নোট একসাথে ডাউনলোড করার সুবিধা (Citation Bundle)
+- **#096** (`reading-studio/documents/document-viewer.ts`): Markdown এবং Plain Text ফরম্যাটে রিপোর্ট এক্সপোর্ট
+- **#097** (`reading-studio/documents/document-viewer.ts`): মোবাইল ফোনের ছোট স্ক্রিনে PDF পড়ার সময় চারপাশের অপ্রয়োজনীয় সাদা মার্জিন স্বয়ংক্রিয়ভাবে কেটে লেখা বড় করা
+- **#098** (`reading-studio/documents/citation-pdf-verifier.ts`): ডাউনলোড করা কোনো গবেষণা রিপোর্ট বা সার্টিফিকেট আসল কি না তা যাচাই করার পাবলিক ভেরিফিকেশন পেজ (/verify/[id]) এবং রেজাল্ট কার্ড।
+- **#099** (`reading-studio/documents/format-architect.ts`): যেকোনো রিপোর্ট বা ডেটা টেবিলকে পরিচ্ছন্ন Markdown, JSON বা ডাউনলোডযোগ্য ডকুমেন্ট ফরম্যাটে রূপান্তর করার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#100** (`reading-studio/creator-studio/visual-cards.ts`): রিপোর্টের যেকোনো গুরুত্বপূর্ণ লাইন সিলেক্ট করে ব্র্যান্ড লোগোসহ সুন্দর ইমেজ কার্ড তৈরি (Visual Quote Card Maker)
+- **#101** (`reading-studio/creator-studio/visual-cards.ts`): বড় কোনো রিপোর্টের মূল পয়েন্টগুলোকে প্রেজেন্টেশন স্লাইড ভিউতে রূপান্তর করা (Executive Slide Builder)
+- **#102** (`reading-studio/creator-studio/visual-cards.ts`): রিপোর্টের চার্ট বা ডায়াগ্রাম পরিষ্কার ছবি হিসেবে সেভ করার টুল (Diagram Snapshot)
+- **#103** (`reading-studio/creator-studio/visual-cards.ts`): যেকোনো রিপোর্ট বা প্যারাগ্রাফের ডিরেক্ট শেয়ারযোগ্য QR Code তৈরি
+- **#104** (`reading-studio/creator-studio/publishing-flow.ts`): রিপোর্ট খসড়া থেকে যাচাই হয়ে পাবলিশ হওয়ার সম্পাদকীয় ধাপ নিয়ন্ত্রণ (Editorial Workflow)
+- **#105** (`reading-studio/creator-studio/publishing-flow.ts`): কোনো রিপোর্ট আপডেট হলে তার আগের সংস্করণ ও পরিবর্তনের তারিখ দেখা (Revision History)
+- **#106** (`reading-studio/creator-studio/publishing-flow.ts`): প্রতিটি রিপোর্টের নিচে যাচাইকৃত প্রাইমারি সূত্র তালিকা (Primary References)
+- **#107** (`reading-studio/creator-studio/publishing-flow.ts`): ১-ক্লিকে APA, IEEE ও MLA ফরম্যাটে একাডেমিক সাইটেশন কপি
+- **#108** (`reading-studio/creator-studio/publishing-flow.ts`): কপিরাইট ও মেধাস্বত্ব সুরক্ষা যাচাই
+- **#109** (`reading-studio/creator-studio/publishing-flow.ts`): দ্রুত পরিবর্তনশীল বিষয়ের রিপোর্টে সর্বশেষ তথ্য যাচাইয়ের তারিখ স্পষ্ট ব্যাজে দেখানো (Freshness Indicator)
+- **#110** (`reading-studio/creator-studio/dynamic-social-og-generator.ts`): ইউজার যখন যাকাত ক্যালকুলেটর বা কোনো কুইজ ব্যবহার করবে, তখন তার ফলাফলের ওপর ভিত্তি করে স্বয়ংক্রিয়ভাবে হোয়াটসঅ্যাপ ও ফেসবুকে শেয়ারযোগ্য সুন্দর কার্ড ছবি তৈরি করে।
+- **#111** (`reading-studio/creator-studio/image-processor.ts`): আর্টিকেলের ফিচার্ড ছবি ও থাম্বনেইল কম্প্রেস, রিসাইজ এবং অপ্টিমাইজ করার ইমেজ ইঞ্জিন।
+- **#112** (`reading-studio/creator-studio/editorial-humanizer.ts`): এআই দিয়ে লেখা খসড়া আর্টিকেলকে মানুষের স্বাভাবিক লেখার ছন্দে ও প্রাঞ্জল ভাষায় রূপান্তর করার এডিটোরিয়াল ইঞ্জিন।
+- **#113** (`reading-studio/creator-studio/content-execution-engine.ts`): নতুন আর্টিকেল বা রিসার্চ সামারি তৈরি ও সম্পাদনা করার মূল প্রোডাকশন ইঞ্জিন।
+- **#114** (`reading-studio/creator-studio/narrative-story-builder.ts`): ঐতিহাসিক, বৈজ্ঞানিক ও শিক্ষামূলক বিষয়গুলোকে গল্পের ছলে সহজবোধ্য করে সাজানোর কন্টেন্ট মডিউল।
+- **#115** (`reading-studio/creator-studio/seo-metadata-generator.ts`): প্রতিটি আর্টিকেল ও পেজের জন্য গুগল-বান্ধব SEO শিরোনাম (Title), বিবরণ (Meta Description) এবং ওপেনগ্রাফ ট্যাগ তৈরির ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#116** (`reading-studio/intelligence/smart-summary.ts`): দীর্ঘ রিপোর্টের মূল ৩টি পয়েন্ট এক ক্লিকে সংক্ষিপ্ত আকারে দেখানো (Executive Key Takeaways)
+- **#117** (`reading-studio/intelligence/smart-summary.ts`): ইউজার যে রিপোর্ট পড়ছে তার সাথে প্রাসঙ্গিক অন্য রিপোর্টগুলো নিচে সাজিয়ে দেওয়া (Related Briefs)
+- **#118** (`reading-studio/intelligence/smart-summary.ts`): রিপোর্টের কোনো জটিল বা কারিগরি লাইন সিলেক্ট করলে সহজ ভাষায় ব্যাখ্যা দেখানো (Inline Concept Explainer)
+- **#119** (`reading-studio/intelligence/smart-summary.ts`): দুটি ভিন্ন রিপোর্ট বা ইন্ডাস্ট্রি বিশ্লেষণ পাশাপাশি রেখে তুলনা করা
+- **#120** (`reading-studio/intelligence/smart-summary.ts`): সাধারণ পাঠক নাকি বিশেষজ্ঞ পর্যায়ের ব্যাখ্যা দেখতে চান তা বাছাই করা (Difficulty Calibrator)
+- **#121** (`reading-studio/intelligence/content-intelligence-core.ts`): কন্টেন্টের মান যাচাই, অনুপযুক্ত শব্দ ফিল্টার এবং মূল সারসংক্ষেপ বিশ্লেষণ করার বুদ্ধিমত্তা ইঞ্জিন।
+- **#122** (`reading-studio/intelligence/context-stream-injector.ts`): পাঠক যে বিষয়টি পড়ছেন তার সাথে প্রাসঙ্গিক রেফারেন্স ও ব্যাখ্যা সংযুক্ত করার ইঞ্জিন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৩ │ src/media-learning/ কাজ: অডিও, ভিডিও, শেখার ট্র্যাক ও নলেজ হাব মোট: ৫টি ফোল্ডার · ১০টি ফাইল (+৫টি index.ts) · ৩৬টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#123** (`media-learning/audio/audio-narrator.ts`): নেটিভ অডিও রিডার (Text-to-Speech প্লে, পজ ও স্টপ কন্ট্রোল)
+- **#124** (`media-learning/audio/audio-narrator.ts`): অডিও শোনার গতি নিয়ন্ত্রণ (0.75x, 1.0x, 1.25x, 1.5x, 2.0x)
+- **#125** (`media-learning/audio/audio-narrator.ts`): ভাষা ও ভয়েস অ্যাকসেন্ট সিলেক্টর
+- **#126** (`media-learning/audio/audio-narrator.ts`): দীর্ঘ গবেষণা রিপোর্টের সংক্ষিপ্ত অডিও আলোচনা শোনার মিনি প্লেয়ার (Audio Briefing Player)
+- **#127** (`media-learning/audio/audio-narrator.ts`): অডিও চলার সময় নিচে পঠিত লাইনগুলো হাইলাইট হয়ে দেখা (Live Audio Captions)
+- **#128** (`media-learning/audio/audio-narrator.ts`): ব্যাকগ্রাউন্ড অডিও প্লেব্যাক (ফোনের স্ক্রিন বন্ধ করেও রিপোর্ট শোনা)
+- **#129** (`media-learning/audio/audio-narrator.ts`): অডিওতে কথার মাঝখানের অতিরিক্ত নীরবতা স্বয়ংক্রিয়ভাবে কমিয়ে সময় বাঁচানো (Smart Silence Trimmer)
+- **#130** (`media-learning/audio/audio-narrator.ts`): কোলাহলপূর্ণ জায়গায় স্পষ্ট শোনার জন্য ভয়েস এনহ্যান্সার ও ভলিউম বুস্ট
+- **#131** (`media-learning/audio/audio-bookmarks.ts`): অডিও রিডার শোনার সময় হেডফোনের বাটনে বা স্ক্রিনে ট্যাপ করে নির্দিষ্ট সেকেন্ডে অডিও বুকমার্ক ও নোট যোগ করা
+- **#132** (`media-learning/audio/voice-clone-shield.js`): প্ল্যাটফর্মের অডিও ব্রিফিং ও ভয়েস ডেটা যেন কেউ অবৈধভাবে নকল বা বিকৃত করতে না পারে, তার অডিও সুরক্ষা ফিল্টার। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#133** (`media-learning/video/video-player.ts`): এম্বেডেড ও হোস্টেড গবেষণা ভিডিও দেখার কাস্টম প্লেয়ার
+- **#134** (`media-learning/video/video-player.ts`): Picture-in-Picture (PiP): ভিডিও ছোট স্ক্রিনে চালু রেখে একই সাথে অন্য রিপোর্ট পড়া
+- **#135** (`media-learning/video/video-player.ts`): লম্বা ভিডিওর নির্দিষ্ট অধ্যায়ে সরাসরি যাওয়ার টাইমস্ট্যাম্প (Video Chapter Markers)
+- **#136** (`media-learning/video/video-player.ts`): কীবোর্ড শর্টকাট দিয়ে ভিডিও কন্ট্রোল (J ১০ সেকেন্ড পেছনে, K পজ, L ১০ সেকেন্ড সামনে)
+- **#137** (`media-learning/video/video-player.ts`): ভিডিও কোয়ালিটি ও প্লেব্যাক স্পিড কন্ট্রোল
+- **#138** (`media-learning/video/video-player.ts`): ভিডিওর নিচের স্ক্রিপ্টে কোনো শব্দে ক্লিক করলে ভিডিওর ঠিক ওই সেকেন্ডে যাওয়া (Transcript Keyword Jump)
+- **#139** (`media-learning/video/video-player.ts`): দুর্বল ইন্টারনেটে ভিডিওর ছবি বন্ধ রেখে শুধু অডিও চালানো (Audio-Only Stream Mode)
+- **#140** (`media-learning/video/video-player.ts`): গবেষণা ভিডিওর কোনো চার্ট বা স্লাইড এক ক্লিকে পরিষ্কার ছবি হিসেবে সেভ করা (Video Frame Screenshot)
+- **#141** (`media-learning/video/dual-subtitles.ts`): ভিডিও দেখার সময় নিচে একই সাথে দুটি ভাষায় (যেমন ইংরেজি ও বাংলা) সাবটাইটেল দেখা (Dual-Language Subtitles)
+- **#142** (`media-learning/video/knowledge-games.ts`): ইতিহাস, বিজ্ঞান, ভূগোল ও অর্থনীতির ওপর প্রতিদিন ৫টি পরিচ্ছন্ন সাধারণ জ্ঞান প্রশ্নোত্তর (Daily Knowledge Trivia)
+- **#143** (`media-learning/video/knowledge-games.ts`): অবসর সময়ে মস্তিষ্কের ব্যায়ামের জন্য ক্লাসিক শব্দ-ধাঁধা ও লজিক পাজল
+- **#144** (`media-learning/video/knowledge-games.ts`): মানব ইতিহাসের গুরুত্বপূর্ণ আবিষ্কার ও ঘটনাগুলো টাইমলাইনে ঘুরে দেখা (Historical Timeline Explorer)
+- **#145** (`media-learning/video/knowledge-games.ts`): ইন্টারনেট সংযোগ চলে গেলে অবসর কাটানোর জন্য হালকা ক্লাসিক অফলাইন মিনি-গেম
+- **#146** (`media-learning/video/video-script-architect.ts`): গবেষণা রিপোর্ট থেকে শিক্ষামূলক ভিডিও ও অডিও ব্রিফিংয়ের স্ক্রিপ্ট ও চ্যাপ্টার টাইমস্ট্যাম্প তৈরি করার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#147** (`media-learning/learning/study-tracks.ts`): নতুন থেকে বিশেষজ্ঞ পর্যায়ের পাঠকদের জন্য সাজানো ধারাবাহিক পাঠ্যক্রম (Curated Reading Tracks)
+- **#148** (`media-learning/learning/study-tracks.ts`): দীর্ঘ রিপোর্ট পড়ার পর মূল বিষয়গুলো মনে রাখার জন্য ঐচ্ছিক প্রশ্নোত্তর (Concept Self-Check)
+- **#149** (`media-learning/learning/study-tracks.ts`): নিয়মিত পাঠকদের দৈনিক পঠন অভ্যাস ও মাইলফলক ব্যাজ (Reading Streak Tracker)
+- **#150** (`media-learning/learning/study-tracks.ts`): পঠিত রিপোর্ট ও অর্জিত জ্ঞানের ব্যক্তিগত অগ্রগতি চার্ট
+- **#151** (`media-learning/learning/study-tracks.ts`): ইউজার প্রতি মিনিটে কত শব্দ পড়ছেন (WPM) তার ব্যক্তিগত পরিসংখ্যান ও উন্নতি ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#152** (`media-learning/knowledge-hub/help-glossary.ts`): প্ল্যাটফর্ম ব্যবহারের সব নির্দেশিকা এক জায়গায় সাজানো হেল্প সেন্টার (Help Center Hub)
+- **#153** (`media-learning/knowledge-hub/help-glossary.ts`): ক্রেডিট ওয়ালেট, সাবডোমেন ও অ্যাপ ইনস্টল সংক্রান্ত সাধারণ জিজ্ঞাসা (FAQ Accordion)
+- **#154** (`media-learning/knowledge-hub/help-glossary.ts`): রিপোর্টের যেকোনো কঠিন বা বিশেষায়িত শব্দে ডাবল-ক্লিক করলেই তার সহজ অর্থ দেখা (Built-in Glossary Dictionary)
+- **#155** (`media-learning/knowledge-hub/help-glossary.ts`): বিষয়ভিত্তিক সার্চযোগ্য গাইড ও টিউটোরিয়াল
+- **#156** (`media-learning/knowledge-hub/help-glossary.ts`): অপরিচিত অর্থনৈতিক, ঐতিহাসিক বা বৈজ্ঞানিক শব্দের সঠিক উচ্চারণ শুনে নেওয়া (Pronunciation Guide)
+- **#157** (`media-learning/knowledge-hub/help-glossary.ts`): একটি বড় রিপোর্টের মূল ধারণাগুলো কীভাবে একে অপরের সাথে যুক্ত তা ভিজ্যুয়াল ট্রি-ম্যাপে দেখা (Concept Map)
+- **#158** (`media-learning/knowledge-hub/socratic-dialogue-engine.ts`): কঠিন বিষয়গুলোকে প্রশ্নোত্তর ও যুক্তির মাধ্যমে সহজভাবে বুঝিয়ে দেওয়ার লার্নিং ও ডায়ালগ ইঞ্জিন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৪ │ src/content-data/ কাজ: আর্টিকেল, কোর্স, সার্ভিস ও টুলসের মূল ডেটা (ফ্রি ও পেইড জোন) মোট: ১২টি ফোল্ডার · ৪৯টি ফাইল (+১২টি index.ts) · ৪৯টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#159** (`content-data/articles/free-zone/aerospace-space-free.ts`): মহাকাশ গবেষণা ও অ্যারোস্পেস প্রযুক্তির ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#160** (`content-data/articles/free-zone/agriculture-free.ts`): আধুনিক কৃষি, খাদ্য নিরাপত্তা ও এগ্রি-টেকের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#161** (`content-data/articles/free-zone/astral-gate-pillars.ts`): বৈশ্বিক নেটওয়ার্কিং ও কৌশলগত জ্ঞানের ফ্রি পিলার ডেটা।
+- **#162** (`content-data/articles/free-zone/bio-neuro-tech-free.ts`): বায়োটেকনোলজি ও নিউরোসায়েন্সের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#163** (`content-data/articles/free-zone/citizen-hall.ts`): নাগরিক অধিকার, সমাজ ও বৈশ্বিক নীতিমালার ফ্রি জ্ঞান ডেটা।
+- **#164** (`content-data/articles/free-zone/education-research-free.ts`): উচ্চশিক্ষা ও গবেষণা পদ্ধতির ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#165** (`content-data/articles/free-zone/energy-power-free.ts`): নবায়নযোগ্য জ্বালানি ও বিদ্যুৎ খাতের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#166** (`content-data/articles/free-zone/finance-banking-free.ts`): বৈশ্বিক অর্থনীতি ও নৈতিক ব্যাংকিংয়ের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#167** (`content-data/articles/free-zone/future-lab-inventory.ts`): ভবিষ্যতের উদীয়মান প্রযুক্তি ও উদ্ভাবন নিয়ে ফ্রি গবেষণা ডেটা।
+- **#168** (`content-data/articles/free-zone/genesis-inventory.ts`): মৌলিক বিজ্ঞান ও সভ্যতার সূচনা বিষয়ক ফ্রি জ্ঞান ডেটা।
+- **#169** (`content-data/articles/free-zone/government-defense-free.ts`): জনপ্রশাসন ও বৈশ্বিক নিরাপত্তা নীতির ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#170** (`content-data/articles/free-zone/healthcare-free.ts`): জনস্বাস্থ্য ও আধুনিক চিকিৎসা ব্যবস্থার ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#171** (`content-data/articles/free-zone/it-ai-software-free.ts`): তথ্যপ্রযুক্তি, সফটওয়্যার ও কৃত্রিম বুদ্ধিমত্তার ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#172** (`content-data/articles/free-zone/legal-justice-free.ts`): আন্তর্জাতিক আইন ও বিচার ব্যবস্থার ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#173** (`content-data/articles/free-zone/manufacturing-heavy-free.ts`): ভারী শিল্প ও উৎপাদন খাতের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#174** (`content-data/articles/free-zone/media-arts-free.ts`): গণমাধ্যম, সংস্কৃতি ও সৃজনশীল শিল্পের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#175** (`content-data/articles/free-zone/pulse-inventory.ts`): সমসাময়িক বৈশ্বিক প্রবণতা ও বাজার বিশ্লেষণের ফ্রি ডেটা।
+- **#176** (`content-data/articles/free-zone/quantum-web4-free.ts`): কোয়ান্টাম কম্পিউটিং ও পরবর্তী প্রজন্মের ওয়েবের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#177** (`content-data/articles/free-zone/real-estate-free.ts`): আবাসন, নগর পরিকল্পনা ও অবকাঠামোর ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#178** (`content-data/articles/free-zone/synthetic-assets-free.ts`): ডিজিটাল সম্পদ ও আধুনিক আর্থিক উপকরণের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#179** (`content-data/articles/free-zone/transport-tourism-free.ts`): পরিবহন, লজিস্টিকস ও পর্যটন খাতের ফ্রি সেক্টর রিপোর্ট ডেটা।
+- **#180** (`content-data/articles/free-zone/truth-invader-pillars.ts`): তথ্য যাচাই ও অনুসন্ধানী গবেষণার ফ্রি পিলার ডেটা।
+- **#181** (`content-data/articles/free-zone/universe-pillars.ts`): জ্যোতির্বিজ্ঞান ও বিশ্বতত্ত্ব বিষয়ক ফ্রি জ্ঞান ডেটা।
+- **#182** (`content-data/articles/free-zone/wholesale-retail-free.ts`): পাইকারি, খুচরা বাণিজ্য ও সাপ্লাই চেইনের ফ্রি সেক্টর রিপোর্ট ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#183** (`content-data/articles/paid-zone/bio-neuro-tech-paid.ts`): বায়োটেক ও নিউরোসায়েন্সের প্রিমিয়াম এক্সিকিউটিভ গবেষণা রিপোর্ট ডেটা।
+- **#184** (`content-data/articles/paid-zone/education-research-paid.ts`): বৈশ্বিক শিক্ষা ও গবেষণা নীতির প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#185** (`content-data/articles/paid-zone/finance-banking-paid.ts`): ব্যাংকিং, বিনিয়োগ ও শরিয়াহ ফাইন্যান্সের প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#186** (`content-data/articles/paid-zone/healthcare-paid.ts`): স্বাস্থ্য খাত ও ফার্মাসিউটিক্যালস বিশ্লেষণের প্রিমিয়াম রিপোর্ট ডেটা।
+- **#187** (`content-data/articles/paid-zone/it-ai-software-paid.ts`): এন্টারপ্রাইজ এআই ও সফটওয়্যার ইন্ডাস্ট্রির প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#188** (`content-data/articles/paid-zone/legal-justice-paid.ts`): কর্পোরেট আইন ও আন্তর্জাতিক বাণিজ্য চুক্তির প্রিমিয়াম রিপোর্ট ডেটা।
+- **#189** (`content-data/articles/paid-zone/olympus-pillars.ts`): উচ্চপর্যায়ের নেতৃত্ব ও কৌশলগত ব্যবস্থাপনার পেইড পিলার ডেটা।
+- **#190** (`content-data/articles/paid-zone/omega-archive-pillars.ts`): গভীর ঐতিহাসিক ও বিরল গবেষণা আর্কাইভের পেইড পিলার ডেটা।
+- **#191** (`content-data/articles/paid-zone/quantum-web4-paid.ts`): কোয়ান্টাম প্রযুক্তি ও ভবিষ্যৎ ইন্টারনেটের প্রিমিয়াম এক্সিকিউটিভ রিপোর্ট ডেটা।
+- **#192** (`content-data/articles/paid-zone/real-estate-paid.ts`): বৈশ্বিক রিয়েল এস্টেট বিনিয়োগ ও বাজার বিশ্লেষণের প্রিমিয়াম রিপোর্ট ডেটা।
+- **#193** (`content-data/articles/paid-zone/royal-vault.ts`): সম্পদ ব্যবস্থাপনা ও প্রাতিষ্ঠানিক অর্থনীতির পেইড রিসার্চ ডেটা।
+- **#194** (`content-data/articles/paid-zone/sovereign-law-pillars.ts`): আন্তর্জাতিক নীতিমালা ও আইনি কাঠামোর পেইড পিলার ডেটা।
+- **#195** (`content-data/articles/paid-zone/synthetic-assets-paid.ts`): আধুনিক আর্থিক বাজার ও ডিজিটাল অ্যাসেটের প্রিমিয়াম রিপোর্ট ডেটা।
+- **#196** (`content-data/articles/paid-zone/veritas-inventory.ts`): বিশেষ অনুসন্ধানী ও ফ্যাক্ট-চেকড প্রিমিয়াম রিপোর্ট ডেটা।
+- **#197** (`content-data/articles/paid-zone/wholesale-retail-paid.ts`): গ্লোবাল রিটেইল ও ই-কমার্স স্ট্র্যাটেজির প্রিমিয়াম রিপোর্ট ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#198** (`content-data/courses/free-zone/academy-inventory.ts`): মৌলিক দক্ষতা ও একাডেমিক প্রশিক্ষণের ফ্রি কোর্স তালিকা ডেটা।
+- **#199** (`content-data/courses/free-zone/tech-skills-inventory.ts`): আধুনিক প্রযুক্তি ও সফটওয়্যার শেখার ফ্রি কোর্স তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#200** (`content-data/courses/paid-zone/vortex-inventory.ts`): অ্যাডভান্সড প্রফেশনাল ও বিশেষজ্ঞ প্রশিক্ষণের পেইড কোর্স তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#201** (`content-data/services/free-zone/ecoserve-inventory.ts`): পরিবেশ, টেকসই উন্নয়ন ও সামাজিক সেবার ফ্রি কনসালটেশন তালিকা ডেটা।
+- **#202** (`content-data/services/free-zone/networking-inventory.ts`): বিজনেস নেটওয়ার্কিং ও পার্টনারশিপ গড়ে তোলার ফ্রি সেবা তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#203** (`content-data/services/paid-zone/solvex-inventory.ts`): কর্পোরেট সমস্যা সমাধান ও বিশেষজ্ঞ কনসালটেশনের পেইড সার্ভিস তালিকা ডেটা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#204** (`content-data/tools/paid-zone/ai-agents-inventory.ts`): অটোমেটেড এআই এজেন্ট ও প্রোডাক্টিভিটি টুলসের পেইড ক্যাটালগ ডেটা।
+- **#205** (`content-data/tools/paid-zone/armory-inventory.ts`): সাইবার নিরাপত্তা ও ডিজিটাল সুরক্ষা টুলসের পেইড ক্যাটালগ ডেটা।
+- **#206** (`content-data/tools/paid-zone/dashboard-inventory.ts`): বিজনেস অ্যানালিটিক্স ও ড্যাশবোর্ড টুলসের পেইড ক্যাটালগ ডেটা।
+- **#207** (`content-data/tools/paid-zone/os-core-inventory.ts`): কোর সিস্টেম ইউটিলিটি ও ওয়ার্কফ্লো টুলসের পেইড ক্যাটালগ ডেটা। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর খ ▸ বাণিজ্য ও আয় ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৫ │ src/billing-wallet/ কাজ: ওয়ালেট, পেমেন্ট, বিলিং ও প্রমোশন মোট: ৫টি ফোল্ডার · ২০টি ফাইল (+৫টি index.ts) · ৪৭টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#208** (`billing-wallet/wallet/wallet-dashboard.ts`): ইউজারের সক্রিয় ক্রেডিট (Active Credits) ও মেয়াদোত্তীর্ণ জমা ক্রেডিট (Frozen Rollover Credits) দেখার ড্যাশবোর্ড
+- **#209** (`billing-wallet/wallet/wallet-dashboard.ts`): প্যাকেজের মেয়াদ শেষ হলে অব্যবহৃত ক্রেডিট মুছে না ফেলে আমানত ভল্টে নিরাপদে সংরক্ষণ (Amanah Rollover Freeze)
+- **#210** (`billing-wallet/wallet/wallet-dashboard.ts`): নতুন প্যাকেজ রিচার্জ করা মাত্রই পুরানো জমে থাকা ফ্রোজেন ক্রেডিট স্বয়ংক্রিয়ভাবে নতুন ব্যালেন্সের সাথে যোগ হওয়া
+- **#211** (`billing-wallet/wallet/wallet-dashboard.ts`): কখন, কোন তারিখে এবং কোন রিপোর্টে কয়টি ক্রেডিট খরচ হয়েছে তার স্বচ্ছ হিসাব ও রসিদ (Credit Audit Ledger)
+- **#212** (`billing-wallet/wallet/wallet-dashboard.ts`): আসল পেমেন্ট সফল না হওয়া পর্যন্ত কোনো অবস্থাতেই ভুল করে বা বাটন চাপে ক্রেডিট যোগ না হওয়ার সুরক্ষা (Strict Payment Lock)
+- **#213** (`billing-wallet/wallet/wallet-dashboard.ts`): ওয়ালেটে ক্রেডিট ২টির নিচে নেমে এলে সূক্ষ্ম রিমাইন্ডার দেখানো (Low-Balance Alert)
+- **#214** (`billing-wallet/wallet/wallet-dashboard.ts`): প্যাকেজের মেয়াদ শেষ হওয়ার পর রিনিউ করার জন্য অতিরিক্ত ৭ দিনের নমনীয় সময়সীমা (7-Day Grace Period)
+- **#215** (`billing-wallet/wallet/wallet-dashboard.ts`): প্রাতিষ্ঠানিক বা নিয়মিত ইউজারদের জন্য অনুমোদিত সীমায় অটো-রিচার্জ করার ঐচ্ছিক অপশন
+- **#216** (`billing-wallet/wallet/user-wallet-drawer.tsx`): ইউজারের সক্রিয় ক্রেডিট (Active Credits), জমে থাকা আমানত ক্রেডিট (Frozen Rollover Credits) এবং আনলক করা রিপোর্টগুলো দেখানোর ওয়ালেট ড্রয়ার UI।
+- **#217** (`billing-wallet/wallet/user-wallet-drawer.tsx`): এখান থেকেই ইউজার নতুন ক্রেডিট প্যাক রিচার্জ বা ব্যালেন্সের হিসাব দেখতে পারবেন।
+- **#218** (`billing-wallet/wallet/rollover-wallet-engine.ts`): আপনার Zero-Loss Amanah Wallet-এর মূল হিসাব ইঞ্জিন—মেয়াদ শেষ হলে অব্যবহৃত ক্রেডিট না কেটে ফ্রিজ করে রাখা এবং নতুন রিচার্জ করলে স্বয়ংক্রিয়ভাবে ব্যালেন্সের সাথে যোগ (Auto-Merge) করা।
+- **#219** (`billing-wallet/wallet/web3-wallet-connect.js`): আন্তর্জাতিক ইউজারদের জন্য ডিজিটাল ওয়ালেট সংযোগ ও ভেরিফিকেশন গেটওয়ে। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#220** (`billing-wallet/payments/verified-checkout.ts`): Stripe, SSLCommerz এবং ভেরিফায়েড পেমেন্ট গেটওয়ের মাধ্যমে নিরাপদ লেনদেন (Verified Checkout Gateway)
+- **#221** (`billing-wallet/payments/verified-checkout.ts`): ইউজারের সেভ করা কার্ড বা পেমেন্ট মাধ্যম নিরাপদে ব্যবস্থাপনা ও মুছে ফেলা (Saved Payment Methods)
+- **#222** (`billing-wallet/payments/verified-checkout.ts`): প্রতিটি সফল পেমেন্টের বিস্তারিত বিবরণ, তারিখ ও পিডিএফ রসিদ ডাউনলোড (PDF Invoice & Receipt)
+- **#223** (`billing-wallet/payments/verified-checkout.ts`): নেটওয়ার্ক স্লো থাকলেও একই পেমেন্ট থেকে দুবার টাকা না কাটার সুরক্ষা (Idempotency Double-Charge Guard)
+- **#224** (`billing-wallet/payments/verified-checkout.ts`): ইউজার যে দেশের মুদ্রায় (USD, BDT, EUR, SAR, GBP) দেখতে চায় সেই মুদ্রায় বিল প্রদর্শন
+- **#225** (`billing-wallet/payments/verified-checkout.ts`): মাসে একাধিক লেনদেন করলে সবগুলো মিলিয়ে একটি মাসিক পিডিএফ স্টেটমেন্ট ডাউনলোড
+- **#226** (`billing-wallet/payments/verified-checkout.ts`): বিশ্ববিদ্যালয় বা অলাভজনক প্রতিষ্ঠানের জন্য ভ্যাট-মুক্ত সার্টিফিকেট আপলোড
+- **#227** (`billing-wallet/payments/verified-checkout.ts`): প্রতিটি পেমেন্ট ইনভয়েসে একটি ইউনিক ভেরিফিকেশন QR Code থাকা, যা স্ক্যান করে রসিদের সত্যতা যাচাই করা যায়
+- **#228** (`billing-wallet/payments/refund-processor.ts`): কোনো পেমেন্ট রিফান্ড অনুমোদিত হলে বা ভুল লেনদেন হলে পেছন থেকে স্বয়ংক্রিয়ভাবে ইউজারের ক্রেডিট সমন্বয় করা এবং আপডেটকৃত রসিদ তৈরি করা।
+- **#229** (`billing-wallet/payments/hybrid-checkout-modal.tsx`): আন্তর্জাতিক কার্ড (Stripe) এবং আঞ্চলিক পেমেন্ট মাধ্যম নির্বাচন করে নিরাপদে চেকআউট করার মডাল স্ক্রিন।
+- **#230** (`billing-wallet/payments/stripe-payment-gateway.ts`): Stripe পেমেন্ট গেটওয়ের সাথে সার্ভার-সাইড সংযোগ, পেমেন্ট সেশন তৈরি এবং লেনদেন যাচাই করার ইঞ্জিন।
+- **#231** (`billing-wallet/payments/privacy-payment-gateway.js`): গোপনীয়তা-সুরক্ষিত বিকল্প পেমেন্ট প্রসেসিং গেটওয়ে মডিউল। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#232** (`billing-wallet/billing/plan-subscriptions.ts`): একক ক্রেডিট প্যাক, প্রফেশনাল স্যুট এবং এন্টারপ্রাইজ প্ল্যানের পরিষ্কার তুলনা (Plan Comparison Matrix)
+- **#233** (`billing-wallet/billing/plan-subscriptions.ts`): প্যাকেজের মেয়াদ শেষ হওয়ার ৭ দিন ও ২৪ ঘণ্টা আগে স্মার্ট রিমাইন্ডার (Expiry Reminder Alerts)
+- **#234** (`billing-wallet/billing/plan-subscriptions.ts`): ছোট প্যাকেজ থেকে বড় প্যাকেজে আপগ্রেড করার সুবিধা (Plan Upgrade & Tier Switcher)
+- **#235** (`billing-wallet/billing/finance-ledger.ts`): দেশভিত্তিক ভ্যাট বা ট্যাক্সের স্বচ্ছ হিসাব দেখানো (Tax & VAT Breakdown)
+- **#236** (`billing-wallet/billing/finance-ledger.ts`): দশমিকের গাণিতিক ভুল এড়াতে পূর্ণসংখ্যা সেন্টে নিখুঁত হিসাব (Integer-Cents Precision Engine)
+- **#237** (`billing-wallet/billing/finance-ledger.ts`): কোনো লেনদেনে সুদ, বিলম্ব ফি বা লুকানো চার্জ না থাকার স্বয়ংক্রিয় যাচাই (Zero-Riba Compliance Audit)
+- **#238** (`billing-wallet/billing/finance-ledger.ts`): অ্যাডমিন প্যানেলে দেশভিত্তিক আয়ের স্বচ্ছ হিসাব দেখা (Multi-Currency Revenue Summary)
+- **#239** (`billing-wallet/billing/finance-ledger.ts`): কোনো রিফান্ড অনুমোদিত হলে স্বয়ংক্রিয়ভাবে ক্রেডিট লেজার সমন্বয় করা (Automated Refund Credit Reversal)
+- **#240** (`billing-wallet/billing/finance-ledger.ts`): অফিসের খরচে রিপোর্ট কিনলে এক ক্লিকে অফিসের নাম ও ট্যাক্স আইডি বসিয়ে কর্পোরেট রসিদ তৈরি
+- **#241** (`billing-wallet/billing/pricing-catalog-config.ts`): প্ল্যাটফর্মের সব ক্রেডিট প্যাক, প্রফেশনাল স্যুট এবং প্রাতিষ্ঠানিক প্যাকেজের দাম, ক্রেডিট সংখ্যা ও মেয়াদের মূল তালিকা।
+- **#242** (`billing-wallet/billing/global-tax-calculator.js`): ইউজারের দেশ অনুযায়ী প্রযোজ্য ভ্যাট (VAT) ও ট্যাক্সের স্বচ্ছ হিসাব বের করার ক্যালকুলেটর।
+- **#243** (`billing-wallet/billing/shariah-banking-shield.ts`): সব আর্থিক লেনদেন ইসলামি শরিয়াহ ও নৈতিক ব্যাংকিং নীতিমালা মেনে চলছে কি না তা যাচাই করার সুরক্ষা শিল্ড।
+- **#244** (`billing-wallet/billing/decentralized-finance-audit.ts`): বিকেন্দ্রীভূত বা ডিজিটাল আর্থিক লেনদেনের স্বচ্ছতা ও নৈতিকতা যাচাই করার মডিউল।
+- **#245** (`billing-wallet/billing/fiat-inflation-tracker.ts`): বিভিন্ন দেশের মুদ্রার মান ও মুদ্রাস্ফীতি পরিবর্তন পর্যবেক্ষণ করে ন্যায্য মূল্য সমন্বয় করার ইঞ্জিন।
+- **#246** (`billing-wallet/billing/halal-trade-validator.ts`): প্ল্যাটফর্মে তালিকাভুক্ত কোনো পণ্য, সার্ভিস বা বিনিয়োগ হালাল ও বৈধ কি না তা যাচাই করার ভ্যালিডেটর।
+- **#247** (`billing-wallet/billing/riba-detector-engine.ts`): কোনো প্যাকেজ, কিস্তি বা লেনদেনে সুদ (Riba), বিলম্ব ফি বা অনৈতিক চার্জ আছে কি না তা স্বয়ংক্রিয়ভাবে ধরে ব্লক করার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#248** (`billing-wallet/promotions/pricing-coupons.ts`): ইউজারের দেশ ও সাবডোমেন অনুযায়ী স্বয়ংক্রিয়ভাবে ন্যায্য ডিসকাউন্ট দাম নির্ধারণ (Regional PPP Pricing)
+- **#249** (`billing-wallet/promotions/pricing-coupons.ts`): VPN ব্যবহার করে অন্য দেশের ডিসকাউন্ট নেওয়ার চেষ্টা শনাক্ত করে পূর্ণ মূল্য দেখানো (Anti-VPN Discount Guard)
+- **#250** (`billing-wallet/promotions/pricing-coupons.ts`): বিশেষ অফার বা উৎসবের কুপন কোড যাচাই ও ১-ক্লিকে ডিসকাউন্ট অ্যাপ্লাই (Promo & Coupon Applier)
+- **#251** (`billing-wallet/promotions/pricing-coupons.ts`): সীমিত সময়ের প্রোমোশনাল অফার ও ডিসকাউন্ট ঘোষণা বার (Flash Offer Banner)
+- **#252** (`billing-wallet/promotions/pricing-coupons.ts`): সিঙ্গেল রিপোর্টের বদলে ক্রেডিট প্যাক নিলে কত শতাংশ টাকা সাশ্রয় হচ্ছে তা দেখানো (Bundle Savings Calculator)
+- **#253** (`billing-wallet/promotions/pricing-coupons.ts`): ইউজার তার পছন্দের ৫টি রিপোর্ট বাছাই করলে কোন প্যাকেজটি নিলে সবচেয়ে কম খরচ হবে তা হিসাব করে দেখানো
+- **#254** (`billing-wallet/promotions/regional-price-controller.ts`): ইউজারের দেশ ও অর্থনৈতিক সক্ষমতা (PPP) অনুযায়ী স্বয়ংক্রিয়ভাবে ন্যায্য আঞ্চলিক দাম ও ডিসকাউন্ট নির্ধারণ করার ইঞ্জিন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৬ │ src/commerce-growth/ কাজ: স্টোরফ্রন্ট, মার্কেটপ্লেস, রিওয়ার্ড ও বিজ্ঞাপন মোট: ৫টি ফোল্ডার · ২২টি ফাইল (+৫টি index.ts) · ৪২টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#255** (`commerce-growth/storefront/shopping-cart.ts`): ভবিষ্যতে প্ল্যাটফর্মে যুক্ত হওয়া যেকোনো সফটওয়্যার, বই বা সার্ভিসের ক্যাটালগ গ্রিড
+- **#256** (`commerce-growth/storefront/shopping-cart.ts`): একাধিক প্রোডাক্ট বা ক্রেডিট প্যাক একসাথে কার্টে রেখে চেকআউট করার সুবিধা (Unified Shopping Cart)
+- **#257** (`commerce-growth/storefront/shopping-cart.ts`): ইউজারের সব অর্ডারের বর্তমান অবস্থা ও ডেলিভারি হিস্ট্রি (Order History Tracker)
+- **#258** (`commerce-growth/storefront/shopping-cart.ts`): সহকর্মী বা বন্ধুকে ইমেইলের মাধ্যমে ক্রেডিট প্যাক বা নির্দিষ্ট রিপোর্ট উপহার পাঠানো (Gift Purchase)
+- **#259** (`commerce-growth/storefront/shopping-cart.ts`): একসাথে ১০, ৫০ বা ১০০ জন সদস্যের জন্য প্রাতিষ্ঠানিক প্যাকেজ কেনা (Corporate Bulk Seat Checkout)
+- **#260** (`commerce-growth/storefront/digital-delivery.ts`): পেমেন্ট সফল হওয়ার সাথে সাথেই কেনা রিপোর্ট বা ফাইল লাইব্রেরিতে স্থায়ীভাবে আনলক করে দেওয়া (Instant Digital Delivery)
+- **#261** (`commerce-growth/storefront/digital-delivery.ts`): সীমিত আসনের কোনো লাইভ ওয়ার্কশপ বা সার্ভিসের কোটা নিয়ন্ত্রণ (Seat & Quota Guard)
+- **#262** (`commerce-growth/storefront/digital-gift-voucher.ts`): গিফট কার্ড বা প্রোমো কোড কিনে অন্য বন্ধুকে পাঠানোর এবং গিফট কোড রিডিম করে ক্রেডিট নেওয়ার স্ক্রিন UI।
+- **#263** (`commerce-growth/storefront/digital-license-issuer.ts`): পেইড সফটওয়্যার টুলস বা কোর্স কিনলে প্রতিটি ইউজারের জন্য ইউনিক লাইসেন্স কী (License Key) ও ইনভয়েস অ্যাক্সেস টোকেন তৈরি করা।
+- **#264** (`commerce-growth/storefront/abandoned-checkout-recovery.ts`): কোনো ইউজার চেকআউট পেজে গিয়েও পেমেন্ট শেষ না করে বেরিয়ে গেলে ২ ঘণ্টা পর তাকে একটি ভদ্র রিমাইন্ডার ইমেইল পাঠিয়ে বিক্রি নিশ্চিত করা।
+- **#265** (`commerce-growth/storefront/shipping-optimizer.js`): ভৌত পণ্য বা বই ডেলিভারির ক্ষেত্রে রুট ও খরচ অপ্টিমাইজ করার লজিস্টিকস মডিউল। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#266** (`commerce-growth/marketplace/vendor-services.ts`): অনুমোদিত গবেষক, পরামর্শক ও পার্টনারদের সার্ভিস তালিকা (Verified Vendors Directory)
+- **#267** (`commerce-growth/marketplace/vendor-services.ts`): বিশেষজ্ঞদের সাথে কনসালটেশন বা কাস্টম রিসার্চ অর্ডার করার ফর্ম (Service Booking Request)
+- **#268** (`commerce-growth/marketplace/vendor-services.ts`): অনুমোদিত ক্রেতাদের মাধ্যমে সার্ভিসের মান যাচাই ও রেটিং (Service Review & Rating)
+- **#269** (`commerce-growth/marketplace/partner-portals.ts`): বিশ্ববিদ্যালয়, থিংক-ট্যাংক ও কর্পোরেট পার্টনারদের যৌথ গবেষণা আবেদন পোর্টাল
+- **#270** (`commerce-growth/marketplace/partner-portals.ts`): বিশ্ববিদ্যালয়ের শিক্ষার্থী ও শিক্ষকদের জন্য ক্যাম্পাস-ওয়াইড অ্যাক্সেস পোর্টাল (Academic Library Licensing)
+- **#271** (`commerce-growth/marketplace/partner-portals.ts`): অনুমোদিত পার্টনারদের মাধ্যমে আসা সাবস্ক্রিপশনের স্বচ্ছ হিসাব (Affiliate Partner Dashboard)
+- **#272** (`commerce-growth/marketplace/dispute-refund-arbitrator.ts`): কোনো পেইড সার্ভিস বা কনসালটেশন নিয়ে ক্রেতা-বিক্রেতার মতবিরোধ হলে স্বচ্ছ সমাধান ও ক্রেডিট ফেরতের নিয়মাবলি।
+- **#273** (`commerce-growth/marketplace/supplier-blacklist.json`): অবিশ্বস্ত বা প্রতারক সাপ্লায়ার ও ভেন্ডরদের ব্লকলিস্ট ডেটাবেজ, যাতে ইউজাররা নিরাপদ থাকেন।
+- **#274** (`commerce-growth/marketplace/direct-sourcing-engine.js`): সরাসরি যাচাইকৃত উৎস থেকে সার্ভিস ও পণ্যের তথ্য সংগ্রহ করার মডিউল।
+- **#275** (`commerce-growth/marketplace/affiliate-funnel-tracker.ts`): অনুমোদিত অ্যাফিলিয়েট ও রেফারেল পার্টনারদের মাধ্যমে আসা ভিজিটর ও বিক্রির স্বচ্ছ হিসাব রাখার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#276** (`commerce-growth/rewards/referral-rewards.ts`): প্রতিটি ইউজারের নিজস্ব ইনভাইট লিংক ও কোড (Referral Invite Center)
+- **#277** (`commerce-growth/rewards/referral-rewards.ts`): বন্ধুদের সাইন-আপে পাওয়া বোনাস রিডিং ক্রেডিটের হিসাব (Referral Bonus Tracker)
+- **#278** (`commerce-growth/rewards/referral-rewards.ts`): নিয়মিত পাঠকদের জন্য সম্মাননা ও মাইলফলক ব্যাজ (Verified Member Badges)
+- **#279** (`commerce-growth/rewards/referral-rewards.ts`): প্রাইভেসি-সচেতন ইউজারদের জন্য ট্র্যাকিং প্যারামিটার ছাড়া ক্লিন ইনভাইট লিংক (Zero- Tracking Referral Link)
+- **#280** (`commerce-growth/rewards/embeddable-calculator-widget.ts`): যাকাত ক্যালকুলেটর, মুদ্রা কনভার্টার বা ROI টুলগুলোর জন্য ২ লাইনের <iframe> এম্বেড উইজেট স্ক্রিন, যা অন্য ব্লগে বসানো যাবে।
+- **#281** (`commerce-growth/rewards/unlock-by-share-gate.ts`): পেইড রিপোর্ট বা টুল আনলক করার পপ-আপ UI: "৩ জন বন্ধুকে রেফার করলে এই রিপোর্টটি ফ্রি আনলক হবে"। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#282** (`commerce-growth/ads/showcase-screen.ts`): ৩.৫ সেকেন্ডের স্মুথ অটো-লুপ সিনেমা স্ক্রিন (Digital Showcase Screen)
+- **#283** (`commerce-growth/ads/showcase-screen.ts`): শুধুমাত্র ওপরের ডান কোণার নির্দিষ্ট Explore ↗ বাটনে ক্লিক করলেই গন্তব্যে যাওয়ার ব্যবস্থা
+- **#284** (`commerce-growth/ads/showcase-screen.ts`): স্ক্রিনের মাঝখানে আঙুল বা মাউস লাগলে কোনো লিংক না খোলার সুরক্ষা (Zero-Accidental- Click Shield)
+- **#285** (`commerce-growth/ads/showcase-screen.ts`): ইউজার নিজেই স্লাইড বদলানো বা থামিয়ে রাখার ম্যানুয়াল কন্ট্রোল (< ⏸ >)
+- **#286** (`commerce-growth/ads/showcase-screen.ts`): ফ্রি পেজে ওপরে এবং পেইড রিপোর্টের শুধুমাত্র একদম শেষে স্ক্রিন দেখানোর কঠোর নিয়ম (Strict Placement Guard)
+- **#287** (`commerce-growth/ads/showcase-screen.ts`): শুধুমাত্র যাচাইকৃত ও নীতিসম্মত স্পন্সর বার্তা অনুমোদন করা (Ethical Sponsor Whitelist)
+- **#288** (`commerce-growth/ads/marketing-campaigns.ts`): নতুন অফার, কুপন কোড বা গুরুত্বপূর্ণ ঘোষণা সব ইউজারের স্ক্রিনের ওপরে দেখানো (Global Announcement Bar)
+- **#289** (`commerce-growth/ads/marketing-campaigns.ts`): বিশ্ববিদ্যালয় বা বিশেষ ইভেন্টের জন্য পরিচ্ছন্ন ল্যান্ডিং পেজ (Institutional Campaign Landing)
+- **#290** (`commerce-growth/ads/marketing-campaigns.ts`): কোন সোর্স বা ক্যাম্পেইন থেকে পাঠক আসছেন তার গোপনীয়তা-সুরক্ষিত পরিমাপ (UTM Attribution)
+- **#291** (`commerce-growth/ads/marketing-campaigns.ts`): সাংবাদিকদের জন্য অফিশিয়াল লোগো, ব্র্যান্ড গাইডলাইন ও প্রেস রিলিজ পেজ (Press & Media Kit)
+- **#292** (`commerce-growth/ads/digital-showcase-screen.tsx`): ৩.৫ সেকেন্ডের অটো-লুপ সিনেমা স্ক্রিন, যেখানে শুধু ওপরের ডান কোণার Explore ↗ বাটনে ক্লিক করলেই লিংক খুলবে (ভুল ক্লিক প্রতিরোধ শিল্ডসহ)।
+- **#293** (`commerce-growth/ads/ad-slot-optimizer.js`): স্পন্সর স্লাইড ও বিজ্ঞাপন স্লটগুলো যেন পাঠকের পড়ায় ব্যাঘাত না ঘটিয়ে নির্ধারিত জায়গায় প্রদর্শিত হয় তার কন্ট্রোলার।
+- **#294** (`commerce-growth/ads/campaign-funnel-architect.tsx`): বিশেষ ক্যাম্পেইন ও অফার ল্যান্ডিং পেজের কনভার্সন ফানেল তৈরি করার কম্পোনেন্ট।
+- **#295** (`commerce-growth/ads/privacy-campaign-tracker.tsx`): ইউজারের ব্যক্তিগত গোপনীয়তা লঙ্ঘন না করে ক্যাম্পেইন ট্রাফিক পরিমাপ করার ড্যাশবোর্ড।
+- **#296** (`commerce-growth/ads/announcement-signal-distributor.ts`): নতুন রিপোর্ট, অফার বা গুরুত্বপূর্ণ আপডেটের বার্তা বিভিন্ন চ্যানেলে পৌঁছে দেওয়ার ডিস্ট্রিবিউটর। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৭ │ src/seo-growth/ কাজ: গুগল ও এআই সার্চে র‍্যাংকিং মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#297** (`seo-growth/json-ld-schema.ts`): গুগল সার্চে আপনার আর্টিকেল, কোর্স, FAQ এবং রিভিউগুলোকে স্টার রেটিং ও প্রশ্নোত্তরসহ (Rich Snippets) আকর্ষণীয়ভাবে দেখানোর স্ট্রাকচার্ড ডেটা জেনারেটর।
+- **#298** (`seo-growth/ai-citation-optimizer.ts`): প্রতিটি আর্টিকেল ও টুলের শুরুতে সংক্ষিপ্ত "Direct Answer Block" সাজানো, যাতে ChatGPT, Perplexity ও Google AI Overview-তে আপনার সাইট ১ নম্বরে উদ্ধৃত (Cite) হয়।
+- **#299** (`seo-growth/indexnow-instant-ping.ts`): আপনার সাইটে নতুন কোনো আর্টিকেল বা টুল পাবলিশ হওয়ার সাথে সাথেই Microsoft Bing, Yandex এবং সার্চ ইঞ্জিনগুলোকে সরাসরি সিগন্যাল (IndexNow API) পাঠিয়ে ১ মিনিটের মধ্যে ইনডেক্স করানো।
+- **#300** (`seo-growth/llms-full.ts`): এআই সার্চ ইঞ্জিনগুলোর (ChatGPT, Claude, Perplexity) জন্য আপনার সাইটের সব কন্টেন্ট ও টুলসের পূর্ণাঙ্গ মেশিন-রিডেবল ইনডেক্স জেনারেটর। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর গ ▸ ব্যবহারকারী ও কমিউনিটি ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৮ │ src/user-workspace/ কাজ: অ্যাকাউন্ট, সেটিংস, অনবোর্ডিং ও অফলাইন মোট: ৫টি ফোল্ডার · ৭টি ফাইল (+৫টি index.ts) · ৩৬টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#301** (`user-workspace/account/user-profile.ts`): গুগল অ্যাকাউন্টের মতো প্রোফাইল ছবি আপলোড ও দৃশ্যমানতা কন্ট্রোল
+- **#302** (`user-workspace/account/user-profile.ts`): নাম, ডাকনাম এবং পেশা/সংক্ষিপ্ত পরিচয় (Bio) পরিবর্তন
+- **#303** (`user-workspace/account/user-profile.ts`): প্রাইমারি ইমেইল, রিকভারি ইমেইল এবং বিকল্প ইমেইল ম্যানেজমেন্ট
+- **#304** (`user-workspace/account/user-profile.ts`): ফোন নম্বর যোগ, পরিবর্তন এবং ভেরিফিকেশন
+- **#305** (`user-workspace/account/user-profile.ts`): প্রাতিষ্ঠানিক ইনভয়েসের জন্য অফিস বা বাড়ির ঠিকানা সেভ করা
+- **#306** (`user-workspace/account/user-profile.ts`): পাসওয়ার্ড পরিবর্তন এবং সর্বশেষ কবে পরিবর্তন করা হয়েছে তার তারিখ দেখা
+- **#307** (`user-workspace/account/user-profile.ts`): কমেন্ট বা পাবলিক ফোরামে নিজের কোন তথ্য দেখা যাবে তা নিয়ন্ত্রণ (Visibility Control)
+- **#308** (`user-workspace/account/user-profile.ts`): বিশ্ববিদ্যালয়ের ইমেইল দিয়ে সাইন-আপ করলে বিশেষ গবেষক ব্যাজ (Verified Academic .edu Badge)
+- **#309** (`user-workspace/account/account-sharing.ts`): চাইলে নিজের পছন্দের রিপোর্ট তালিকা একটি পরিচ্ছন্ন লিংকে শেয়ার করা (Public Reading List URL)
+- **#310** (`user-workspace/account/account-sharing.ts`): ভুল করে দুটি আলাদা ইমেইলে অ্যাকাউন্ট খুলে ফেললে দুটি অ্যাকাউন্টের কেনা রিপোর্ট ও ক্রেডিট একত্রিত করা (Account Merger)
+- **#311** (`user-workspace/account/membership-tier-logic.js`): ইউজার ফ্রি, প্রো নাকি এন্টারপ্রাইজ মেম্বার—তার মেম্বারশিপ স্তর ও সুবিধা যাচাই করার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#312** (`user-workspace/settings/settings-hub.ts`): গুগল-স্টাইল সব সেটিংস এক জায়গায় সাজানো ড্যাশবোর্ড (Unified Settings Hub)
+- **#313** (`user-workspace/settings/settings-hub.ts`): সেটিংসের ভেতরে নির্দিষ্ট অপশন খুঁজে বের করার সার্চ বার (Search Settings)
+- **#314** (`user-workspace/settings/settings-hub.ts`): অ্যাপ চালু হলে হোমপেজ নাকি আগের খোলা ট্যাবগুলো আসবে তার সেটিংস (On Startup)
+- **#315** (`user-workspace/settings/settings-hub.ts`): সব কাস্টম সেটিংস এক ক্লিকে ডিফল্ট অবস্থায় ফিরিয়ে আনা (Reset Settings)
+- **#316** (`user-workspace/settings/settings-hub.ts`): এক ডিভাইসের সেটিংস অন্য ডিভাইসে অটো-সিঙ্ক করা (Settings Sync)
+- **#317** (`user-workspace/settings/settings-hub.ts`): ফাইল বা PDF ডাউনলোডের আগে লোকেশন জিজ্ঞেস করার অপশন
+- **#318** (`user-workspace/settings/settings-hub.ts`): কুকি ও লোকাল স্টোরেজ ব্যবহারের বিস্তারিত নিয়ন্ত্রণ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#319** (`user-workspace/onboarding/welcome-tour.ts`): নতুন ইউজার প্রথমবার ঢুকলে ভাষা, থিম ও পছন্দের বিষয় বেছে নেওয়ার সংক্ষিপ্ত কার্ড
+- **#320** (`user-workspace/onboarding/welcome-tour.ts`): জটিল কোনো মেনু বা ৩-ডট অপশন সহজে চিনিয়ে দেওয়ার ১-মিনিটের গাইড
+- **#321** (`user-workspace/onboarding/welcome-tour.ts`): প্ল্যাটফর্মে নতুন কোনো ফিচার বা রিপোর্ট সেক্টর যোগ হলে তার সংক্ষিপ্ত তালিকা (What's New)
+- **#322** (`user-workspace/onboarding/welcome-tour.ts`): প্রথমবার আর্কাইভে ঢুকলে ফ্রি ও পেইড জোনের পার্থক্য বোঝানোর ছোট টুলটিপ
+- **#323** (`user-workspace/onboarding/welcome-tour.ts`): ওয়েলকাম গাইড যেকোনো সময় স্কিপ বা পুনরায় দেখার অপশন
+- **#324** (`user-workspace/onboarding/welcome-tour.ts`): বয়স্ক বা নতুন ইন্টারনেট ব্যবহারকারীদের জন্য বড় বাটন ও সহজ নির্দেশিকাসহ মোড (Large- UI Mode)
+- **#325** (`user-workspace/onboarding/welcome-tour.ts`): কীবোর্ডে ? চাপলেই সব শর্টকাট এক স্ক্রিনে দেখা (Shortcut Cheat-Sheet)
+- **#326** (`user-workspace/onboarding/welcome-tour.ts`): টাকা খরচ করার আগেই ডেমো ক্রেডিট দিয়ে কীভাবে রিপোর্ট আনলক ও নোট নিতে হয় তা হাতে-কলমে শেখার সুবিধা (Onboarding Sandbox) ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#327** (`user-workspace/offline/pwa-offline.ts`): Android, iOS, Windows, macOS ও Linux-এ এক ক্লিকে App Install (PWA) বাটন
+- **#328** (`user-workspace/offline/pwa-offline.ts`): ইন্টারনেট সংযোগ ছাড়া পড়ার জন্য সেভ করা রিপোর্ট (Offline Reading Storage)
+- **#329** (`user-workspace/offline/pwa-offline.ts`): নিষ্ক্রিয় ট্যাবের মেমোরি খালি করে অ্যাপ ফাস্ট রাখা (Memory Saver Mode)
+- **#330** (`user-workspace/offline/pwa-offline.ts`): ফোনের বা ল্যাপটপের চার্জ কমে গেলে অ্যানিমেশন কমিয়ে চার্জ বাঁচানো (Battery Saver)
+- **#331** (`user-workspace/offline/pwa-offline.ts`): স্লো ইন্টারনেটে ছবি বা স্লাইড বন্ধ রেখে শুধু লেখা দ্রুত লোড করা (Low-Data Mode)
+- **#332** (`user-workspace/offline/pwa-offline.ts`): লিংকে ক্লিক করার আগেই ব্যাকগ্রাউন্ডে পেজ লোড করে রাখা (Preload Pages)
+- **#333** (`user-workspace/offline/pwa-offline.ts`): ইন্টারনেট সংযোগ চলে গেলে বা ফিরে এলে ওপরে সতর্কবার্তা ব্যানার
+- **#334** (`user-workspace/offline/pwa-offline.ts`): অ্যাপের ভেতরে জমে থাকা অস্থায়ী ক্যাশ ফাইল পরিষ্কার করার বাটন
+- **#335** (`user-workspace/offline/offline-fallback.ts`): নতুন ফিচার যোগ হলে পেজ রিফ্রেশ করার জন্য সূক্ষ্ম বার্তা দেখানো (Zero-Downtime Update Toast)
+- **#336** (`user-workspace/offline/offline-fallback.ts`): ইন্টারনেট না থাকলে ওপেন না হওয়া পেজের বদলে সেভ করা অফলাইন রিপোর্টগুলো দেখানো (Offline Fallback Page) ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৯ │ src/community-tools/ কাজ: কমিউনিটি, মেসেজিং, নোটিফিকেশন, সাপোর্ট, প্রতিষ্ঠান, ইউটিলিটি ও অ্যাডমিন মোট: ৮টি ফোল্ডার · ২৪টি ফাইল (+৮টি index.ts) · ৯৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#337** (`community-tools/community/reader-comments.ts`): প্রতিটি রিপোর্টের নিচে পাঠকদের মতামত ও প্রশ্ন লেখার জায়গা (Moderated Comments)
+- **#338** (`community-tools/community/reader-comments.ts`): যারা পেইড রিপোর্ট কিনেছে তাদের কমেন্টের পাশে বিশেষ বিশ্বাসযোগ্যতার ব্যাজ (Verified Reader Badge)
+- **#339** (`community-tools/community/reader-comments.ts`): ইনস্ট্যান্ট রিঅ্যাকশন বাটন (Insightful, Well Researched, Helpful)
+- **#340** (`community-tools/community/reader-comments.ts`): পাঠকরা নতুন কোন বিষয়ে রিপোর্ট চায় তার রিকোয়েস্ট ও ভোট (Upvote) বোর্ড
+- **#341** (`community-tools/community/reader-comments.ts`): কমেন্টের নিচে পরিচ্ছন্ন আলোচনার থ্রেড (Nested Replies)
+- **#342** (`community-tools/community/reader-comments.ts`): কোনো প্রশ্নের সবচেয়ে নির্ভরযোগ্য উত্তরটি আলোচনার সবার ওপরে পিন করে রাখা
+- **#343** (`community-tools/community/reader-comments.ts`): বিশ্ববিদ্যালয়ের সহপাঠী বা সহকর্মীদের নিয়ে ছোট প্রাইভেট গ্রুপ তৈরি করে নির্দিষ্ট রিপোর্ট নিয়ে আলোচনা করা (Study Group Circles)
+- **#344** (`community-tools/community/research-network.ts`): পছন্দের ইন্ডাস্ট্রি সেক্টর ফলো (Follow Sector) করে রাখা
+- **#345** (`community-tools/community/research-network.ts`): রিপোর্ট প্রকাশক দলের সংক্ষিপ্ত পরিচয় ও প্রকাশিত কাজের তালিকা (Research Desk Card)
+- **#346** (`community-tools/community/research-network.ts`): সহকর্মী বা ফলো করা গবেষকদের তালিকা (Saved Contacts)
+- **#347** (`community-tools/community/research-network.ts`): কোনো গবেষক বা লেখকের রিপোর্ট কতজন পাঠক পড়েছেন এবং কতবার রেফারেন্স হিসেবে ব্যবহৃত হয়েছে তার স্বচ্ছ স্কোর ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#348** (`community-tools/messaging/direct-inbox.ts`): টিম মেম্বার বা সাপোর্ট এজেন্টদের সাথে সরাসরি বার্তা আদান-প্রদানের ইনবক্স (Direct Inbox Drawer)
+- **#349** (`community-tools/messaging/direct-inbox.ts`): নিরাপদে ডকুমেন্ট বা রিপোর্টের রেফারেন্স লিংক পাঠানো (Secure Reference Sharing)
+- **#350** (`community-tools/messaging/direct-inbox.ts`): সহকর্মী বা টিম মেম্বারকে নির্দিষ্ট দিন ও সময়ে কোনো রিপোর্ট বা বার্তা পাঠানোর শিডিউল
+- **#351** (`community-tools/messaging/live-briefings.ts`): বিশেষজ্ঞদের লাইভ আলোচনা বা ওয়েবিনারে অংশ নেওয়ার রুম (Live Briefing Room)
+- **#352** (`community-tools/messaging/live-briefings.ts`): লাইভ সেশনে স্লাইড শেয়ার এবং রিয়েল-টাইম সাবটাইটেল দেখানো
+- **#353** (`community-tools/messaging/live-briefings.ts`): নির্দিষ্ট কোনো বড় রিপোর্ট প্রকাশের পর পাঠক ও সম্পাদকদের সংক্ষিপ্ত লাইভ প্রশ্নোত্তর অডিও সেশন
+- **#354** (`community-tools/messaging/email-digests.ts`): প্রতি সপ্তাহে ইউজারের পছন্দের সেক্টরের সেরা রিপোর্টগুলোর ইমেইল সংকলন (Weekly Digest)
+- **#355** (`community-tools/messaging/email-digests.ts`): দৈনিক, সাপ্তাহিক নাকি মাসিক ইমেইল নেবেন তা বাছাই করার সুইচ (Digest Frequency)
+- **#356** (`community-tools/messaging/email-digests.ts`): পেমেন্ট সফল হলে, পাসওয়ার্ড বদলালে বা নতুন ডিভাইসে লগইন হলে স্বয়ংক্রিয় রসিদ ইমেইল
+- **#357** (`community-tools/messaging/email-digests.ts`): ইমেইলের নিচ থেকে বা সেটিংস থেকে যেকোনো নিউজলেটার এক ক্লিকে বন্ধ করা (One-Click Unsubscribe)
+- **#358** (`community-tools/messaging/email-digests.ts`): জিমেইলের মতো user+research@domain.com ফরম্যাট সাপোর্ট (Email Alias) ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#359** (`community-tools/notifications/alert-center.ts`): ওপরের বেল আইকনে ক্লিক করলে নতুন রিপোর্ট, অফার ও কমেন্ট রিপ্লাই দেখা (Notification Drawer)
+- **#360** (`community-tools/notifications/alert-center.ts`): ফোন বা কম্পিউটারের লক-স্ক্রিনে জরুরি আপডেট পাঠানোর অনুমতি নিয়ন্ত্রণ (Push Alerts)
+- **#361** (`community-tools/notifications/alert-center.ts`): কোন ধরনের নোটিফিকেশন চালু থাকবে আর কোনটি বন্ধ থাকবে তার সুইচ (Alert Preferences)
+- **#362** (`community-tools/notifications/alert-center.ts`): এক ক্লিকে সব পুরানো নোটিফিকেশন পরিষ্কার করা (Mark All as Read)
+- **#363** (`community-tools/notifications/alert-center.ts`): রাতের বেলা বা কাজের সময় সব নোটিফিকেশন নীরব রাখার সময়সূচি (Quiet Hours / Do Not Disturb)
+- **#364** (`community-tools/notifications/alert-center.ts`): নিউজলেটার সাবস্ক্রাইব করার আগেই নমুনা ইমেইল দেখে নেওয়া (Digest Preview)
+- **#365** (`community-tools/notifications/alert-center.ts`): কোনো অর্থনৈতিক সূচক বা মুদ্রার বিনিময় হার নির্দিষ্ট সীমায় পৌঁছালে তাৎক্ষণিক অ্যালার্ট পাঠানো
+- **#366** (`community-tools/notifications/whatsapp-telegram-digest.ts`): শুধু ইমেইলের ওপর নির্ভর না করে, ইউজার চাইলে তার হোয়াটসঅ্যাপ বা টেলিগ্রামে প্রতি শুক্রবার সেরা ১টি রিপোর্ট বা বাজারের আপডেট পাওয়ার অপশন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#367** (`community-tools/help-center/support-tickets.ts`): সরাসরি সাপোর্ট টিম বা প্রাতিষ্ঠানিক ডেস্কে বার্তা পাঠানোর ফর্ম (Support Form)
+- **#368** (`community-tools/help-center/support-tickets.ts`): পাঠানো সাপোর্ট অনুরোধের বর্তমান অবস্থা (Open, In Progress, Resolved) দেখা (Ticket Tracker)
+- **#369** (`community-tools/help-center/support-tickets.ts`): কোনো রিপোর্টে তথ্যের ভুল বা বানান চোখে পড়লে নির্দিষ্ট লাইন সিলেক্ট করে রিপোর্ট করা (Fact-Check Reporter)
+- **#370** (`community-tools/help-center/support-tickets.ts`): সমস্যার স্ক্রিনশট সরাসরি সাপোর্ট টিকিটে যুক্ত করে পাঠানো
+- **#371** (`community-tools/help-center/support-tickets.ts`): প্রাতিষ্ঠানিক ও টিম অ্যাকাউন্টের জন্য দ্রুত সাপোর্ট চ্যানেল (Priority Queue)
+- **#372** (`community-tools/help-center/support-tickets.ts`): সাপোর্ট টিকিট পাঠানোর সময় ইউজারের ব্রাউজার ও ডিভাইসের তথ্য যুক্ত হয়ে দ্রুত সমস্যার সমাধান
+- **#373** (`community-tools/help-center/public-changelog-feed.ts`): সাইটে প্রতি সপ্তাহে নতুন যেসব টুলস, কোর্স বা আর্টিকেল যোগ হচ্ছে, তার পরিচ্ছন্ন পাবলিক আপডেট পেজ (/changelog)।
+- **#374** (`community-tools/help-center/nps-feedback-survey.ts`): নিয়মিত পাঠকদের স্ক্রিনের কোণায় ১-ক্লিকের ছোট রেটিং (১ থেকে ১০) এবং মতামত নেওয়ার ভাসমান কার্ড। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#375** (`community-tools/organizations/team-workspace.ts`): কোম্পানি, বিশ্ববিদ্যালয় বা গবেষণা দলের জন্য আলাদা শেয়ার্ড ওয়ার্কস্পেস
+- **#376** (`community-tools/organizations/team-workspace.ts`): প্রতিষ্ঠানের সদস্যদের ইমেইল দিয়ে আমন্ত্রণ জানানো ও আসন সংখ্যা নিয়ন্ত্রণ (Team Seat Manager)
+- **#377** (`community-tools/organizations/team-workspace.ts`): সদস্যদের জন্য Admin, Editor, Researcher, বা Viewer রোল নির্ধারণ
+- **#378** (`community-tools/organizations/team-workspace.ts`): পুরো টিমের কেনা পেইড রিপোর্টগুলো একসাথে শেয়ার করে পড়ার লাইব্রেরি
+- **#379** (`community-tools/organizations/team-workspace.ts`): পুরো প্রতিষ্ঠানের ক্রেডিট ও ইনভয়েস একটি অ্যাকাউন্ট থেকে পরিচালনা (Centralized Billing)
+- **#380** (`community-tools/organizations/team-workspace.ts`): প্রতিষ্ঠানের নিজস্ব ইমেইল ডোমেইন (@company.com) যাচাই করে অটো-জয়েন চালু করা
+- **#381** (`community-tools/organizations/team-workspace.ts`): প্রতিষ্ঠানের অ্যাডমিন কর্তৃক প্রতিটি সদস্যের জন্য মাসিক ক্রেডিট সীমা নির্ধারণ
+- **#382** (`community-tools/organizations/team-workspace.ts`): এন্টারপ্রাইজ টিম ওয়ার্কস্পেসের ওপরে প্রতিষ্ঠানের নিজস্ব লোগো যুক্ত করা
+- **#383** (`community-tools/organizations/enterprise-domain.ts`): প্রতিষ্ঠানের কোন বিভাগে কোন বিষয়গুলো বেশি পড়া হচ্ছে তার সংক্ষিপ্ত পরিসংখ্যান
+- **#384** (`community-tools/organizations/enterprise-domain.ts`): বড় প্রতিষ্ঠানগুলো চাইলে তাদের নিজস্ব সাবডোমেনে (https://company.com) টিম ওয়ার্কস্পেস চালানো
+- **#385** (`community-tools/organizations/client-crm.ts`): বড় কোম্পানি বা বিশ্ববিদ্যালয়ের প্রাতিষ্ঠানিক সাবস্ক্রিপশন অনুরোধ ব্যবস্থাপনা (Inquiry Pipeline)
+- **#386** (`community-tools/organizations/client-crm.ts`): কর্পোরেট ক্লায়েন্টদের জন্য নির্দিষ্ট বিষয়ে বিশেষ গবেষণা রিপোর্টের অর্ডার ফর্ম
+- **#387** (`community-tools/organizations/client-crm.ts`): প্রাতিষ্ঠানিক ক্লায়েন্টদের চাহিদা ও যোগাযোগের ইতিহাস সংরক্ষণ
+- **#388** (`community-tools/organizations/client-crm.ts`): এন্টারপ্রাইজ ক্লায়েন্টদের জন্য নির্ধারিত প্রতিনিধির যোগাযোগ তথ্য (Account Manager Card)
+- **#389** (`community-tools/organizations/editorial-team.ts`): স্বাধীন গবেষক, অর্থনীতিবিদ ও বিশ্লেষকদের যুক্ত হওয়ার আবেদন ফর্ম
+- **#390** (`community-tools/organizations/editorial-team.ts`): প্রতিষ্ঠানের বিভাগভিত্তিক সম্পাদক ও গবেষণা প্যানেলের তালিকা (Editorial Roster)
+- **#391** (`community-tools/organizations/editorial-team.ts`): সম্পাদক ও তথ্য যাচাইকারীদের একাডেমিক ও পেশাগত যোগ্যতার বিবরণ
+- **#392** (`community-tools/organizations/editorial-team.ts`): অনুমোদিত গবেষকদের প্রকাশিত রিপোর্টের সম্মানী হিসাব (Royalty & Payout Tracker)
+- **#393** (`community-tools/organizations/research-projects.ts`): দলগত গবেষণার কাজগুলো ধাপ অনুযায়ী (Drafting, Fact-Checking, Peer Review, Published) সাজানো কানবান বোর্ড
+- **#394** (`community-tools/organizations/research-projects.ts`): নির্ধারিত সময়ের মধ্যে বড় রিপোর্ট বা প্রজেক্ট শেষ করার অগ্রগতি পরিমাপ
+- **#395** (`community-tools/organizations/research-projects.ts`): টিম মেম্বারদের জন্য প্রয়োজনীয় রিপোর্ট পড়ার চেকলিস্ট ও ডেডলাইন
+- **#396** (`community-tools/organizations/research-projects.ts`): প্রতিটি রিপোর্ট প্রকাশের আগে তথ্যসূত্র যাচাইয়ের বাধ্যতামূলক চেকলিস্ট
+- **#397** (`community-tools/organizations/events-calendar.ts`): আসন্ন লাইভ ওয়েবিনার, রিসার্চ রিলিজ ও ইভেন্টের সময়সূচি (Upcoming Briefings Calendar)
+- **#398** (`community-tools/organizations/events-calendar.ts`): যেকোনো ইভেন্ট সরাসরি Google Calendar, Apple Calendar বা Outlook-এ যোগ করা
+- **#399** (`community-tools/organizations/events-calendar.ts`): ইউজারের পছন্দের সময়ে দৈনিক পঠন রিমাইন্ডার সেট করা
+- **#400** (`community-tools/organizations/events-calendar.ts`): আন্তর্জাতিক ইভেন্টের সময় ইউজারের নিজস্ব শহরের সময়ে রূপান্তর করে দেখানো (Timezone Auto-Converter) ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#401** (`community-tools/utilities/daily-calculators.ts`): সার্চ বারে যেকোনো অঙ্ক লিখলেই তাৎক্ষণিক উত্তর দেখানো (Instant Search Calculator)
+- **#402** (`community-tools/utilities/daily-calculators.ts`): বিশ্বের ১৬০+ মুদ্রার বিনিময় হার হিসাব করার কনভার্টার (Live Currency Converter)
+- **#403** (`community-tools/utilities/daily-calculators.ts`): দৈর্ঘ্য, ওজন, তাপমাত্রা, ক্ষেত্রফল ও ডেটা স্টোরেজ (MB/GB/TB) রূপান্তর (Unit Converter)
+- **#404** (`community-tools/utilities/daily-calculators.ts`): নগদ অর্থ, স্বর্ণ, রৌপ্য ও ব্যবসার সম্পদ অনুযায়ী নিসাব ও যাকাত হিসাব করার নির্ভুল টুল (Zakat Calculator)
+- **#405** (`community-tools/utilities/daily-calculators.ts`): সুদমুক্ত কিস্তি ও মুনাফা বণ্টনের স্বচ্ছ হিসাব ক্যালকুলেটর (Murabaha Installment Calculator)
+- **#406** (`community-tools/utilities/daily-calculators.ts`): বিশ্বের প্রধান শহরগুলোর বর্তমান সময়, স্টপওয়াচ এবং কাজের ফোকাস টাইমার (World Clock & Timer)
+- **#407** (`community-tools/utilities/daily-calculators.ts`): ইংরেজি এবং হিজরি তারিখের মধ্যে রূপান্তর ও গুরুত্বপূর্ণ দিন (Hijri Date Converter)
+- **#408** (`community-tools/utilities/daily-calculators.ts`): যেকোনো লেখা পেস্ট করলে শব্দ সংখ্যা, অক্ষর এবং পড়তে কত মিনিট লাগবে তা বলে দেওয়া
+- **#409** (`community-tools/utilities/advanced-calculators.ts`): বিভিন্ন সালের মুদ্রাস্ফীতি ও ক্রয়ক্ষমতার পরিবর্তন হিসাব করার ক্যালকুলেটর (Inflation Tool)
+- **#410** (`community-tools/utilities/advanced-calculators.ts`): গবেষকদের জন্য গড়, স্ট্যান্ডার্ড ডেভিয়েশন ও পরিসংখ্যান হিসাব করার টুল (Statistical Calculator)
+- **#411** (`community-tools/utilities/advanced-calculators.ts`): ব্যবসার বিনিয়োগ ও লাভ-ক্ষতির হিসাব করার ক্যালকুলেটর (ROI & Break-Even Calculator)
+- **#412** (`community-tools/utilities/advanced-calculators.ts`): ঢাকা, লন্ডন, নিউ ইয়র্ক ও রিয়াদের অফিস সময়ের মিল খুঁজে বের করার টুল (Timezone Meeting Finder)
+- **#413** (`community-tools/utilities/advanced-calculators.ts`): স্বর্ণ, নগদ অর্থ ও ব্যবসার সম্পদের বাৎসরিক নিসাব পূর্ণ হওয়ার তারিখ মনে করিয়ে দেওয়ার ক্যালেন্ডার (Zakat Portfolio Tracker)
+- **#414** (`community-tools/utilities/eye-wellbeing.ts`): দীর্ঘক্ষণ স্ক্রিনে পড়ার পর ১ মিনিটের চোখের বিশ্রাম টাইমার ও শ্বাস-প্রশ্বাসের ব্যায়াম (20-20-20 Break Timer)
+- **#415** (`community-tools/utilities/eye-wellbeing.ts`): রাতের বেলা স্ক্রিনের নীল আলো কমিয়ে চোখের সুরক্ষা নিশ্চিত করা (Warm Night Filter)
+- **#416** (`community-tools/utilities/eye-wellbeing.ts`): ইউজার আজ কতক্ষণ পড়াশোনা করেছেন তার শান্ত ও সহায়ক পরিসংখ্যান (Screen-Time Summary)
+- **#417** (`community-tools/utilities/eye-wellbeing.ts`): নির্ধারিত ঘুমের সময় হলে স্বয়ংক্রিয়ভাবে ডার্ক মোড ও নীরব নোটিফিকেশন চালু করা (Bedtime Reading Mode)
+- **#418** (`community-tools/utilities/programmatic-converter-pages.ts`): একটি মাত্র কোড ফাইল দিয়ে হাজার হাজার নির্দিষ্ট সার্চ পেজ তৈরি করা (যেমন: "USD to BDT Today", "100 Gram Gold Zakat in Bangladesh", "SAR to BDT")।
+- **#419** (`community-tools/utilities/quantum-live-clock.tsx`): হেডার ও ড্যাশবোর্ডে ইউজারের স্থানীয় সময় ও তারিখ নিখুঁতভাবে দেখানোর লাইভ ঘড়ি উইজেট। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#420** (`community-tools/admin-console/admin-controls.ts`): ওয়েবসাইটের যেকোনো নতুন ফিচার বা সেকশন কোডে হাত না দিয়েই চালু বা বন্ধ করার সুইচ (Feature Toggle Console)
+- **#421** (`community-tools/admin-console/admin-controls.ts`): নতুন রিপোর্ট, ফাইল বা সেক্টর যুক্ত ও হালনাগাদ করার অ্যাডমিন ড্যাশবোর্ড (Catalog Manager)
+- **#422** (`community-tools/admin-console/admin-controls.ts`): শোকেস স্ক্রিনের স্লাইড, ছবি ও বাটন লিংক পরিবর্তন এবং সময়সূচি নির্ধারণ (Showcase Slide Manager)
+- **#423** (`community-tools/admin-console/admin-controls.ts`): উৎসব বা বিশেষ ক্যাম্পেইনের জন্য ডিসকাউন্ট কুপন কোড ও মেয়াদ তৈরি (Promo & Coupon Generator)
+- **#424** (`community-tools/admin-console/admin-controls.ts`): সব ইউজারের স্ক্রিনের ওপরে জরুরি নোটিশ বা অফার বার প্রকাশ করা (Announcement Publisher)
+- **#425** (`community-tools/admin-console/admin-controls.ts`): পুরো প্ল্যাটফর্মের কনফিগারেশন ও ক্যাটালগের নিরাপদ ব্যাকআপ নেওয়া (System Backup Exporter)
+- **#426** (`community-tools/admin-console/admin-controls.ts`): নতুন ফিচার প্রথমে ১০% ইউজার, পরে ১০০% ইউজারের জন্য চালু করার কন্ট্রোল (Gradual Rollout)
+- **#427** (`community-tools/admin-console/admin-controls.ts`): একসাথে অনেকগুলো রিপোর্ট বা মেটাডেটা আপলোড করার অ্যাডমিন টুল (Bulk CSV/JSON Importer)
+- **#428** (`community-tools/admin-console/maintenance-metrics.ts`): বিজ্ঞাপনদাতাদের জন্য গোপনীয়তা-সুরক্ষিত ভিউ ও ক্লিক রিপোর্ট (Sponsor Impression Counter)
+- **#429** (`community-tools/admin-console/maintenance-metrics.ts`): সার্ভার আপগ্রেডের ২৪ ঘণ্টা আগে ইউজারদের জানিয়ে দেওয়ার পরিচ্ছন্ন নোটিশ (Maintenance Countdown Banner)
+- **#430** (`community-tools/admin-console/revenue-payout-ledger.ts`): প্ল্যাটফর্মে যুক্ত হওয়া লেখক, গবেষক ও অ্যাফিলিয়েট পার্টনারদের প্রাপ্য টাকা স্বয়ংক্রিয়ভাবে হিসাব করে মাস শেষে পেমেন্ট পাঠানোর লেজার। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ঘ ▸ অ্যাপের কাঠামো ও ডিজাইন ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১০ │ src/ (রুট ফাইল) কাজ: src/-এর সরাসরি ফাইল মোট: ১টি ফোল্ডার · ১টি ফাইল · ১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#431** (`middleware.ts`): Next.js-এর মূল এজ রাউটিং, নিরাপত্তা ও সাবডোমেন গেটকিপার। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১১ │ src/app/ কাজ: Next.js-এর পেজ রুট, API রুট ও অ্যাপের মূল ফ্রেম মোট: ১৫টি ফোল্ডার · ১৯টি ফাইল · ২৬টি ফিচার/UI (এই ফোল্ডারে index.ts নেই) ⚠ কেন index.ts নেই: Next.js App Router নিজেই page.tsx ও route.ts দেখে রুট বানায়। এখানে index.ts রাখলে বিল্ডে কনফ্লিক্ট বা এরর হতে পারে — তাই এই ফোল্ডারের কোথাও index.ts বসবে না। ════════════════════════════════════════════════════════════════════════════════════════════════════ 🗺 ফোল্ডার-মানচিত্র (গঠন এক নজরে) src/app/ ├── 📄 app-shell · release-ledger · sitemap · robots · opengraph-image · manifest · layout · page (৮টি ফাইল) ├── 📂 about/ ................ page.tsx → /about ├── 📂 privacy-policy/ ....... page.tsx → /privacy-policy ├── 📂 terms/ ................ page.tsx → /terms ├── 📂 contact/ .............. page.tsx → /contact ├── 📂 trust-center/ ......... page.tsx → /trust-center └── 📂 api/ (নিজস্ব ফাইল নেই — শুধু রুট-গ্রুপ) ├── 📂 webhooks/ (নিজস্ব ফাইল নেই) │ ├── 📂 stripe/ ....... route.ts → POST /api/webhooks/stripe │ └── 📂 sslcommerz/ ... route.ts → POST /api/webhooks/sslcommerz ├── 📂 auth/ (নিজস্ব ফাইল নেই) │ └── 📂 [...nextauth]/ route.ts → /api/auth/* ├── 📂 health/ ........... route.ts → GET /api/health ├── 📂 cron/ ............. route.ts → /api/cron └── 📂 search/ ........... route.ts → /api/search ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#432** (`app/app-shell.ts`): মূল অ্যাপ ও ওয়েবসাইটের ইউনিফাইড লেআউট ফ্রেম
+- **#433** (`app/app-shell.ts`): সব ফোল্ডারের প্লাগ-অ্যান্ড-প্লে সংযোগ ব্যবস্থা (মূল কোডে হাত না দিয়ে নতুন ফিচার যোগ করা)
+- **#434** (`app/app-shell.ts`): গ্লোবাল ইউজার সেশন, থিম ও কারেন্সি স্টেট সিঙ্ক
+- **#435** (`app/app-shell.ts`): কোনো অংশে সাময়িক ত্রুটি হলে পুরো পেজ ক্র্যাশ না করে নিরাপদ রিকভারি স্ক্রিন (Error Boundary)
+- **#436** (`app/app-shell.ts`): প্রোগ্রামিং ফাইল যেন কখনোই বাটন বা শিরোনাম হিসেবে না দেখায় তার ডিসপ্লে সেফটি গার্ড
+- **#437** (`app/app-shell.ts`): পেজ লোডিংয়ের সময় স্মুথ স্কেলিটন শিমার (Skeleton Loader)
+- **#438** (`app/app-shell.ts`): মডাল ও ড্রপডাউন পপ-আপের কেন্দ্রীয় স্তর নিয়ন্ত্রণ (Z-Index Layer Manager)
+- **#439** (`app/app-shell.ts`): ভুল করে কোনো নোট মুছে ফেললে বা বুকমার্ক সরালে কীবোর্ডে Ctrl+Z বা Undo বাটনে চেপে আগের অবস্থায় ফেরা
+- **#440** (`app/release-ledger.ts`): ওয়েব, মোবাইল এবং ডেস্কটপ অ্যাপের সব আপডেটের সমন্বিত ভার্সন ইতিহাস (Cross-Platform Release Ledger)
+- **#441** (`app/sitemap.ts`): নতুন আর্টিকেল বা টুল যোগ হওয়া মাত্রই ২৬৪টি ভাষার লিংক স্বয়ংক্রিয়ভাবে গুগলকে দেওয়ার ডাইনামিক সাইটম্যাপ।
+- **#442** (`app/robots.ts`): গুগল ও বিং বটকে ফ্রি জোনের সব পেজ ইনডেক্স করার অনুমতি দেওয়া এবং পেইড/অ্যাডমিন পেজ গোপন রাখার গার্ড।
+- **#443** (`app/opengraph-image.tsx`): রিপোর্ট বা টুলের লিংক ফেসবুক বা হোয়াটসঅ্যাপে শেয়ার করলে স্বয়ংক্রিয়ভাবে সুন্দর প্রিভিউ কার্ড ছবি তৈরি করা।
+- **#444** (`app/manifest.ts`): মোবাইল ফোনে ওয়েবসাইটটি অ্যাপ আকারে ইনস্টল (PWA) করার অফিশিয়াল কনফিগারেশন।
+- **#445** (`app/layout.tsx`): পুরো ওয়েবসাইট ও অ্যাপের মূল রুট লেআউট, ফন্ট ও মেটাডেটা ফ্রেম।
+- **#446** (`app/page.tsx`): ওয়েবসাইটের মূল হোমপেজ প্রবেশদ্বার। ────────────────────────────────────────────────────────────────────────────────────────────
+- **#447** (`app/about/page.tsx`): প্রতিষ্ঠানের অফিশিয়াল পরিচয়, লক্ষ্য ও কার্যপদ্ধতি পেজ (/about)। ────────────────────────────────────────────────────────────────────────────────────────────
+- **#448** (`app/privacy-policy/page.tsx`): ইউজারের ব্যক্তিগত তথ্য ও গোপনীয়তা রক্ষার নীতিমালা পেজ (/privacy-policy)। ────────────────────────────────────────────────────────────────────────────────────────────
+- **#449** (`app/terms/page.tsx`): প্ল্যাটফর্ম ব্যবহারের শর্তাবলি এবং Zero-Loss ক্রেডিট সংরক্ষণ নীতিমালা পেজ (/terms)। ────────────────────────────────────────────────────────────────────────────────────────────
+- **#450** (`app/contact/page.tsx`): অফিশিয়াল যোগাযোগ, ঠিকানা এবং কাস্টমার সাপোর্ট ফর্ম পেজ (/contact)। ────────────────────────────────────────────────────────────────────────────────────────────
+- **#451** (`app/trust-center/page.tsx`): পাবলিক ট্রাস্ট পোর্টাল (/trust-center), যেখানে শরিয়াহ অডিট, ডেটা এনক্রিপশন ও প্রাইভেসি সার্টিফিকেট দেখা যাবে। ────────────────────────────────────────────────────────────────────────────────────────────
+- **#452** (`app/api/webhooks/stripe/route.ts`): আন্তর্জাতিক কার্ডে পেমেন্ট সফল হওয়া মাত্রই Stripe থেকে গোপন সিগন্যাল যাচাই করে ইউজারের ওয়ালেটে ক্রেডিট যোগ করার আসল দরজা। ────────────────────────────────────────────────────────────────────────────────────
+- **#453** (`app/api/webhooks/sslcommerz/route.ts`): বাংলাদেশি বিকাশ, নগদ ও কার্ড পেমেন্ট সফল হলে তাৎক্ষণিক ক্রেডিট আনলক করার ওয়েবহুক দরজা। ────────────────────────────────────────────────────────────────────────────────────────
+- **#454** (`app/api/auth/[...nextauth]/route.ts`): Google, Apple, Email OTP এবং Passkey লগইনের আসল অথেনটিকেশন সার্ভার রুট। ────────────────────────────────────────────────────────────────────────────────────────
+- **#455** (`app/api/health/route.ts`): মনিটরিং বট (UptimeRobot / Vercel) প্রতি মিনিটে এই দরজায় নক করে চেক করবে ডেটাবেজ, সার্চ ও পেমেন্ট ইঞ্জিন ১০০% সুস্থ আছে কি না। ────────────────────────────────────────────────────────────────────────────────────────
+- **#456** (`app/api/cron/route.ts`): নির্ধারিত সময়ে ব্যাকগ্রাউন্ড টাস্ক চালানোর সার্ভার রুট। ────────────────────────────────────────────────────────────────────────────────────────
+- **#457** (`app/api/search/route.ts`): সার্চ কুয়েরি প্রসেস করার সার্ভার API রুট। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১২ │ src/styles/ কাজ: থিম, কালার, কনট্রাস্ট ও ভিজ্যুয়াল স্টাইল মোট: ১টি ফোল্ডার · ৫টি ফাইল (+১টি index.ts) · ১৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#458** (`styles/theme-presets.ts`): Obsidian Dark Mode (ডিফল্ট প্রিমিয়াম #09090B ডার্ক ব্যাকগ্রাউন্ড ও রয়্যাল ইন্ডিগো অ্যাক্সেন্ট)
+- **#459** (`styles/theme-presets.ts`): Pure OLED Black Mode (AMOLED ফোনের ব্যাটারি বাঁচানোর পিওর কালো থিম)
+- **#460** (`styles/theme-presets.ts`): Daylight Clean Mode (দিনের আলোয় পড়ার জন্য সফট সিলভার ও পরিচ্ছন্ন সাদা থিম)
+- **#461** (`styles/theme-presets.ts`): Sepia Paper Mode (বইয়ের পাতার মতো চোখের আরামদায়ক উষ্ণ রিডিং থিম)
+- **#462** (`styles/theme-presets.ts`): ফোন বা কম্পিউটারের সিস্টেম থিমের সাথে অটোমেটিক পরিবর্তন (Auto OS Theme Sync)
+- **#463** (`styles/theme-presets.ts`): সূর্যাস্ত থেকে সূর্যোদয় পর্যন্ত স্বয়ংক্রিয় ডার্ক মোড শিডিউল (Sunset Schedule)
+- **#464** (`styles/theme-presets.ts`): কার্ড ও প্যানেলের স্বচ্ছতা বা গ্লাস-ব্লার (Glassmorphism) কমানো-বাড়ানোর সুইচ
+- **#465** (`styles/theme-presets.ts`): পছন্দসই অ্যাক্সেন্ট কালার বাছাই (রয়্যাল ইন্ডিগো, স্কাই সায়ান, এমারেল্ড, স্লেট সিলভার)
+- **#466** (`styles/display-contrast.ts`): রাতের অন্ধকারে স্ক্রিনের উজ্জ্বলতা আরও কমানোর সফট স্লাইডার (OLED Extra-Dim Slider)
+- **#467** (`styles/display-contrast.ts`): ইউজারের কম্পিউটার বা ফোনে ইনস্টল থাকা পছন্দের ফন্ট ব্যবহারের অপশন (Custom System Font Selector)
+- **#468** (`styles/display-contrast.ts`): দিনের আলো ও রাতের সময়ের সাথে মিলিয়ে ব্যাকগ্রাউন্ডের কনট্রাস্ট স্বয়ংক্রিয়ভাবে নরম রাখা
+- **#469** (`styles/globals.css`): পুরো প্রজেক্টের গ্লোবাল CSS স্টাইল ও কালার ভেরিয়েবল।
+- **#470** (`styles/holographic-engine.ts`): কার্ড ও প্যানেলের প্রিমিয়াম ভিজ্যুয়াল রিফ্লেকশন ইফেক্ট ইঞ্জিন।
+- **#471** (`styles/liquid-interface.js`): মসৃণ অ্যানিমেশন ও ইন্টারঅ্যাক্টিভ ট্রানজিশন ইফেক্ট। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৩ │ src/components/ কাজ: ডিভাইস-লেআউট, নেভিগেশন, অ্যাক্সেসিবিলিটি ও UI উইজেট মোট: ১টি ফোল্ডার · ১১টি ফাইল (+১টি index.ts) · ৪১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#472** (`components/device-layout.ts`): Android ও iOS ফোনের নিচের অংশে বৃদ্ধাঙ্গুলি (Thumb-Zone) দিয়ে চালানোর উপযোগী বাটন লেআউট
+- **#473** (`components/device-layout.ts`): Windows, macOS ও Linux বড় মনিটরে মাল্টি-কলাম ওয়াইড ভিউ
+- **#474** (`components/device-layout.ts`): ট্যাবলেট (iPad/Android Tab) ও ফোল্ডেবল ফোনে দুই পাশে ভাগ করা (Split-View) স্ক্রিন
+- **#475** (`components/device-layout.ts`): আইফোন ও অ্যান্ড্রয়েডের ক্যামেরা নচ ও নিচের নেভিগেশন বারের সাথে নিরাপদ দূরত্ব (Safe-Area Guard)
+- **#476** (`components/device-layout.ts`): মোবাইল অ্যাপে বাটনে চাপ দিলে হালকা ভাইব্রেশন অনুভূতি (Haptic Feedback)
+- **#477** (`components/device-layout.ts`): টাচ স্ক্রিনে ভুল করে ডাবল-ট্যাপ জুম আটকে রাখার গার্ড
+- **#478** (`components/device-layout.ts`): ল্যাপটপের ট্র্যাকপ্যাড ও মাউস হুইলের স্মুথ স্ক্রলিং ইঞ্জিন
+- **#479** (`components/device-layout.ts`): কীবোর্ড-অনলি ও মাউস-অনলি ইউজারদের জন্য আলাদা ফোকাস রিং
+- **#480** (`components/device-addons.ts`): ডেস্কটপ অ্যাপ ইনস্টল করলে টাস্কবার বা মেনুবার থেকে তাৎক্ষণিক সার্চ (Tray Quick Search)
+- **#481** (`components/device-addons.ts`): ট্যাবলেটে পেন্সিল বা স্টাইলাস দিয়ে রিপোর্টের পাশে হাতের লেখায় নোট নেওয়া
+- **#482** (`components/device-addons.ts`): মোবাইল অ্যাপ ইনস্টল করলে ফোনের হোমস্ক্রিনের জন্য ৩–৪টি অভিজাত অ্যাপ আইকন ডিজাইন বেছে নেওয়া
+- **#483** (`components/navigation-bars.ts`): পরিচ্ছন্ন Vextony লোগো ও ১-ক্লিক হোম রিসেট বাটন
+- **#484** (`components/navigation-bars.ts`): মিনিমাল Search... ইনপুট বার
+- **#485** (`components/navigation-bars.ts`): গুগল ও ক্রোম-স্টাইল থ্রি-ডট মেনু (⋮)
+- **#486** (`components/navigation-bars.ts`): এক ধাপ করে পেছনে ফেরার Step-by-Step Back বাটন
+- **#487** (`components/navigation-bars.ts`): মোবাইল ফোনের হার্ডওয়্যার ব্যাক বাটন ও সোয়াইপ-ব্যাক সাপোর্ট
+- **#488** (`components/navigation-bars.ts`): আর্টিকেল পড়ে ব্যাক করলে ঠিক যে বাটনে ছিল সেখানেই ফিরে আসা (Scroll Position Memory)
+- **#489** (`components/navigation-bars.ts`): ওপরে বর্তমান অবস্থান দেখানোর ব্রেডক্রাম্ব পথ (Breadcrumb Trail)
+- **#490** (`components/navigation-bars.ts`): Android ও iOS ফোনের নিচে ফিক্সড ৫-বাটন Mobile Bottom Dock
+- **#491** (`components/navigation-menus.ts`): ডেস্কটপ স্ক্রিনে নিচের মোবাইল বারটি লুকিয়ে ওপরে চলে যাওয়া
+- **#492** (`components/navigation-menus.ts`): স্ক্রল করে নিচে নামলে টপ হেডারটি স্মার্টভাবে সংকুচিত হওয়া
+- **#493** (`components/navigation-menus.ts`): বড় স্ক্রিনের ফোনে ওপরের বাটনগুলো এক টানে নিচে নামিয়ে আনার সুবিধা (Reachability Pull-Down)
+- **#494** (`components/navigation-menus.ts`): ডেস্কটপে কার্ডে রাইট-ক্লিক করলে Open in New Tab, Bookmark, Copy Link মেনু আসা
+- **#495** (`components/navigation-menus.ts`): সর্বশেষ ভিজিট করা ৩টি সেক্টরে ১-ক্লিকে ফিরে যাওয়ার শর্টকাট (Recent Sectors)
+- **#496** (`components/navigation-menus.ts`): রিপোর্ট বা লিংকে Shift + Click বা লং-প্রেস করলে ভাসমান ছোট উইন্ডোতে পুরো রিপোর্ট দেখে নেওয়া (Quick-Peek)
+- **#497** (`components/accessibility-core.ts`): দৃষ্টিপ্রতিবন্ধী বা কম আলোতে পড়ার জন্য High-Contrast Mode
+- **#498** (`components/accessibility-core.ts`): TalkBack ও VoiceOver স্ক্রিন রিডারের জন্য সম্পূর্ণ ARIA লেবেল সাপোর্ট
+- **#499** (`components/accessibility-core.ts`): অ্যানিমেশন বন্ধ করার সুইচ (Reduced Motion)
+- **#500** (`components/accessibility-core.ts`): ডিসলেক্সিয়া-বান্ধব স্পষ্ট অক্ষরের ফন্ট অপশন (Dyslexia-Friendly Font)
+- **#501** (`components/accessibility-core.ts`): টাইপিং ও রিডিংয়ের সময় টেক্সট কার্সার হাইলাইট
+- **#502** (`components/accessibility-core.ts`): লিংক ও বাটনের নিচে স্পষ্ট আন্ডারলাইন দেখানোর অপশন
+- **#503** (`components/accessibility-core.ts`): পেজ জুম লেভেল কন্ট্রোল (90% থেকে 150%)
+- **#504** (`components/accessibility-core.ts`): ছবির অল্টারনেটিভ টেক্সট বর্ণনা (Image Descriptions)
+- **#505** (`components/accessibility-audit.ts`): প্রতিটি থিমে লেখার স্পষ্টতা স্বয়ংক্রিয়ভাবে যাচাই করা (WCAG Contrast Audit)
+- **#506** (`components/accessibility-audit.ts`): বর্ণান্ধ (Color-Blind) পাঠকদের জন্য চার্ট ও গ্রাফে আলাদা প্যাটার্ন ও নিরাপদ রঙ ব্যবহার
+- **#507** (`components/accessibility-audit.ts`): শুধু Tab ও তীর চিহ্ন দিয়ে স্ক্রিনের যেকোনো কার্ডে দ্রুত লাফ দিয়ে যাওয়া (Spatial Navigation)
+- **#508** (`components/adaptive-navigation-shell.ts`): মোবাইলে নিচে Bottom Tab Bar, ট্যাবলেটে Side Rail, আর কম্পিউটারে Top Header + Desktop Menu স্বয়ংক্রিয়ভাবে পরিবর্তন করার ডিজাইন ফ্রেম।
+- **#509** (`components/device-detector.js`): ইউজারের ডিভাইস ও স্ক্রিন সাইজ শনাক্তকারী হেল্পার।
+- **#510** (`components/gpu-scaler.js`): ডিভাইসের ক্ষমতা অনুযায়ী অ্যানিমেশন ও গ্রাফিক্স অপ্টিমাইজ করার মডিউল।
+- **#511** (`components/space-telemetry-widget.tsx`): নাসার লাইভ স্যাটেলাইট, মহাকাশ ও বৈজ্ঞানিক তথ্য ড্যাশবোর্ডে সুন্দরভাবে দেখানোর UI উইজেট।
+- **#512** (`components/treasury-rate-widget.tsx`): ডলার, টাকা ও লাইভ মুদ্রার বিনিময় হার পেজ রিলোড ছাড়াই স্ক্রিনে ভাসমান অবস্থায় দেখানোর UI উইজেট। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৪ │ src/store/ কাজ: ওয়ার্কস্পেস ট্যাব ও গ্লোবাল স্টেট মোট: ১টি ফোল্ডার · ৫টি ফাইল (+১টি index.ts) · ১৫টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#513** (`store/workspace-tabs.ts`): ক্রোম ব্রাউজারের মতো একসাথে একাধিক রিপোর্ট আলাদা ট্যাবে খুলে রাখা
+- **#514** (`store/workspace-tabs.ts`): জরুরি রিপোর্ট ট্যাব বাম পাশে Pin Tab করে রাখা
+- **#515** (`store/workspace-tabs.ts`): বিষয়ভিত্তিক Tab Groups এবং রঙ দিয়ে চিহ্নিত করা
+- **#516** (`store/workspace-tabs.ts`): ভুল করে বন্ধ হয়ে যাওয়া ট্যাব ফিরিয়ে আনা (Reopen Closed Tab / Ctrl+Shift+T)
+- **#517** (`store/workspace-tabs.ts`): Ctrl+K / Cmd+K চাপলে ইনস্ট্যান্ট কমান্ড সার্চ ওপেন হওয়া
+- **#518** (`store/workspace-tabs.ts`): তীর চিহ্ন (↑ ↓ ← →) ও Esc দিয়ে মাউস ছাড়াই পুরো অ্যাপ চালানো
+- **#519** (`store/workspace-tabs.ts`): সরাসরি শর্টকাট কমান্ড (যেমন: wallet, library, note.new, dark)
+- **#520** (`store/workspace-tabs.ts`): সম্প্রতি ব্যবহৃত কমান্ডগুলোর কুইক হিস্ট্রি
+- **#521** (`store/workspace-profiles.ts`): কাজের ধরন অনুযায়ী (Morning Briefing, Deep Research) ট্যাব সেটআপ সেভ রাখা
+- **#522** (`store/workspace-profiles.ts`): সর্বশেষ খোলা দুটি রিপোর্টের মধ্যে ১-ক্লিকে অদলবদল করা (Ctrl + ~)
+- **#523** (`store/workspace-profiles.ts`): পাওয়ার ইউজারদের জন্য নিজের পছন্দমতো কীবোর্ড শর্টকাট পরিবর্তন (Shortcut Remapper)
+- **#524** (`store/workspace-profiles.ts`): ২৪ ঘণ্টা বা ৭ দিন ধরে যে রিপোর্ট ট্যাবগুলো পড়া হয়নি সেগুলো স্বয়ংক্রিয়ভাবে আর্কাইভ হয়ে ট্যাব বার পরিষ্কার রাখা
+- **#525** (`store/offline-conflict-resolver.ts`): ইউজার অফলাইনে থাকা অবস্থায় মোবাইল ও ল্যাপটপ দুই জায়গাতেই নোট লিখলে, ইন্টারনেট ফিরে এলে কোনো লেখা না হারিয়ে দুটোই একসাথে যুক্ত করার ইঞ্জিন।
+- **#526** (`store/global-state-hydrator.ts`): সার্ভার থেকে ক্লায়েন্টে ইউজারের ভাষা, থিম ও সেশন স্টেট সিঙ্ক করার ইঞ্জিন।
+- **#527** (`store/button-matrix.ts`): ড্যাশবোর্ডের বাটন ও ক্যাটাগরি ম্যাপিং রেজিস্ট্রি। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৫ │ src/hooks/ কাজ: কাস্টম রিঅ্যাক্ট হুক মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#528** (`hooks/use-platform-os.ts`): ইউজার এখন Web, Android, iOS, Windows, macOS নাকি Linux থেকে ঢুকেছেন তা তাৎক্ষণিক শনাক্ত করে সেই ডিভাইসের উপযোগী বাটন ও লেআউট দেখানোর হুক।
+- **#529** (`hooks/use-network-status.ts`): ইউজারের ইন্টারনেট সংযোগ চলে গেলে বা ফিরে এলে পুরো অ্যাপকে তাৎক্ষণিক জানানোর এবং অফলাইন মোড চালু করার হুক।
+- **#530** (`hooks/use-local-storage.ts`): ইউজারের পছন্দের থিম, ফন্ট সাইজ এবং অফলাইন নোট ব্রাউজারের লোকাল স্টোরেজে নিরাপদে সেভ রাখার হুক।
+- **#531** (`hooks/use-debounce.ts`): সার্চ বক্সে ইউজার দ্রুত টাইপ করার সময় প্রতি অক্ষরে সার্ভারের ওপর চাপ না ফেলে টাইপিং থামার পর স্মুথভাবে ফলাফল আনার হুক। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৬ │ src/config/ কাজ: ভাষা, সাবডোমেন ও কনফিগ হেল্পার মোট: ১টি ফোল্ডার · ৬টি ফাইল (+১টি index.ts) · ১৫টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#532** (`config/language-registry.ts`): ২৬৪টি ভাষা ও সাবডোমেন সিলেক্টর (en., bn., ar., es., fr., ja. ইত্যাদি)
+- **#533** (`config/language-registry.ts`): ভাষার নাম লিখে দ্রুত খুঁজে বের করার ইনস্ট্যান্ট সার্চ বক্স
+- **#534** (`config/language-registry.ts`): আরবি, উর্দু, ফার্সি ও হিব্রু ভাষার জন্য স্বয়ংক্রিয় ডান-থেকে-বামে (Auto-RTL) লেআউট
+- **#535** (`config/language-registry.ts`): ভিনদেশি ভাষার আর্টিকেল এক ক্লিকে নিজের ভাষায় অনুবাদ (In-Page Translate)
+- **#536** (`config/language-registry.ts`): মূল ভাষার পাশাপাশি বিকল্প পঠনযোগ্য ভাষা (Secondary Languages) নির্বাচন
+- **#537** (`config/language-registry.ts`): অন-স্ক্রিন বহুভাষিক ভার্চুয়াল কীবোর্ড (Input Tools)
+- **#538** (`config/language-registry.ts`): দেশভিত্তিক তারিখ, সংখ্যা ও স্থানীয় মুদ্রার ফরম্যাট পরিবর্তন
+- **#539** (`config/language-registry.ts`): ইউজারের ব্রাউজার ভাষা অনুযায়ী প্রথম ভিজিটে অটো-সাজেশন বার
+- **#540** (`config/bilingual-subdomain.ts`): সাবডোমেন পরিবর্তন করলেও ইউজারের লগইন ও ওয়ালেট ব্যালেন্স অক্ষুণ্ণ রাখা
+- **#541** (`config/bilingual-subdomain.ts`): ভিনদেশি রিপোর্ট পড়ার সময় মূল ভাষা ও অনুবাদ পাশাপাশি কলামে দেখা (Bilingual Dual- Column View)
+- **#542** (`config/bilingual-subdomain.ts`): প্রতিবার ভিজিট করলে স্বয়ংক্রিয়ভাবে ইউজারের পছন্দের সাবডোমেনে (bn. বা en.) যাওয়া
+- **#543** (`config/formatters.ts`): তারিখ, সময়, টাকা ($10.00 / ৳১,২০০) এবং বড় সংখ্যা (1.2K) সুন্দরভাবে ফরম্যাট করার কমন হেল্পার ফাংশন।
+- **#544** (`config/feature-flag-evaluator.ts`): কোনো নতুন ফিচার কোড বদলানো ছাড়াই নির্দিষ্ট দেশের বা নির্দিষ্ট ইউজারদের জন্য চালু বা বন্ধ করার রিমোট সুইচ।
+- **#545** (`config/live-language-manager.js`): রিয়েল-টাইম ভাষা পরিবর্তন ও টেক্সট অনুবাদ ম্যানেজার।
+- **#546** (`config/localization-brain.ts`): সাবডোমেন ও দেশভিত্তিক ভাষা রাউটিং লজিক। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৭ │ src/types/ কাজ: TypeScript টাইপ ঘোষণা মোট: ১টি ফোল্ডার · ২টি ফাইল (+১টি index.ts) · ২টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#547** (`types/content-library.ts`): কন্টেন্ট, ক্যাটালগ ও ভল্টের TypeScript ডেটা টাইপ।
+- **#548** (`types/env.d.ts`): এনভায়রনমেন্ট ভেরিয়েবল ও API Key-এর TypeScript টাইপ ঘোষণা। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ঙ ▸ সব ডিভাইসের অ্যাপ ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৮ │ src/native-apps/ কাজ: Android/iOS (Capacitor), ডেস্কটপ (Tauri) ও সব ডিভাইসের কমন ব্রিজ মোট: ৪টি ফোল্ডার · ৯টি ফাইল (+৪টি index.ts) · ৯টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#549** (`native-apps/capacitor.config.ts`): Google Play Store ও Apple App Store-এ অ্যাপ পাবলিশ করার জন্য অফিশিয়াল প্যাকেজ আইডি (com.vextony.app), অ্যাপ নাম, স্প্ল্যাশ স্ক্রিন ও স্ট্যাটাস বার কনফিগারেশন।
+- **#550** (`native-apps/tauri.conf.json`): Windows (.exe), macOS (.dmg) এবং Linux (.AppImage)-এর জন্য ডেস্কটপ সফটওয়্যারের উইন্ডো সাইজ, সিস্টেম ট্রে আইকন ও অটো-আপডেট কনফিগারেশন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#551** (`native-apps/mobile-capacitor/native-biometric-auth.ts`): অ্যান্ড্রয়েড ফোনের ফিঙ্গারপ্রিন্ট সেন্সর এবং আইফোনের Face ID দিয়ে পাসওয়ার্ড ছাড়াই সরাসরি অ্যাপ আনলক করার নেটিভ হার্ডওয়্যার ব্রিজ।
+- **#552** (`native-apps/mobile-capacitor/in-app-purchase-bridge.ts`): মোবাইল অ্যাপের ভেতর থেকে Apple App Store ও Google Play Billing-এর অফিশিয়াল পেমেন্ট সিস্টেমের মাধ্যমে ক্রেডিট প্যাক কেনার গেটওয়ে।
+- **#553** (`native-apps/mobile-capacitor/native-share-and-haptics.ts`): মোবাইলের নেটিভ শেয়ার মেনু (WhatsApp, Telegram, AirDrop) ওপেন করা এবং বাটনে চাপ দিলে হালকা ভাইব্রেশন (Haptic Engine) অনুভূতি দেওয়ার ফাইল। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#554** (`native-apps/desktop-tauri/desktop-tray-and-shortcuts.ts`): কম্পিউটারের টাস্কবার বা মেনুবারে অ্যাপটি মিনিমাইজ হয়ে থাকা এবং যেকোনো সফটওয়্যারে কাজ করার সময় গ্লোবাল শর্টকাট (Alt+Space) চেপে অ্যাপ খোলার ফাইল।
+- **#555** (`native-apps/desktop-tauri/local-filesystem-vault.ts`): ডেস্কটপ অ্যাপ ব্যবহারকারীদের কেনা রিপোর্ট ও নোটগুলো সরাসরি তাদের কম্পিউটারের হার্ডড্রাইভে এনক্রিপ্টেড ফোল্ডারে নিরাপদে সেভ করার ফাইল। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#556** (`native-apps/universal-bridge/deep-link-universal-router.ts`): হোয়াটসঅ্যাপ, ফেসবুক বা ইমেইলের কোনো লিংকে ক্লিক করলে ফোনে অ্যাপ ইনস্টল থাকলে ব্রাউজারের বদলে সরাসরি অ্যাপের নির্দিষ্ট আর্টিকেলটি ওপেন হওয়া (Universal Links)।
+- **#557** (`native-apps/universal-bridge/push-token-registry.ts`): ইউজারের অ্যান্ড্রয়েড, আইফোন এবং ব্রাউজারের পুশ নোটিফিকেশন টোকেন (FCM / APNs) নিরাপদে সংরক্ষণ ও ম্যানেজ করার সিস্টেম। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর চ ▸ ইঞ্জিন, এআই ও ইন্টিগ্রেশন ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৯ │ src/engines/ কাজ: অ্যানালিটিক্স ও এআই ইঞ্জিন মোট: ১টি ফোল্ডার · ৬টি ফাইল (+১টি index.ts) · ১০টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#558** (`engines/readership-analytics.ts`): ইউজারের ব্যক্তিগত গোপনীয়তা বজায় রেখে কোন রিপোর্ট সবচেয়ে বেশি পড়া হচ্ছে তা গণনা করা (Privacy-Safe Telemetry)
+- **#559** (`engines/readership-analytics.ts`): ইউজার নিজে গত মাসে কয়টি রিপোর্ট পড়েছেন এবং কোন বিষয়ে বেশি আগ্রহী তার চার্ট (Personal Reading Insights)
+- **#560** (`engines/readership-analytics.ts`): সম্পাদকদের জন্য দেশ ও ভাষাভিত্তিক পাঠক সংখ্যার পরিসংখ্যান (Regional Readership Map)
+- **#561** (`engines/readership-analytics.ts`): পাঠকরা কী লিখে সার্চ করছেন কিন্তু এখনো রিপোর্ট নেই, তার তালিকা (Search Query Gap Report)
+- **#562** (`engines/readership-analytics.ts`): সব ডিভাইসে পেজ লোডিং স্পিড ও পারফরম্যান্স পর্যবেক্ষণ (Core Web Vitals Monitor)
+- **#563** (`engines/llm-fallback-router.ts`): Gemini সার্ভার ডাউন হলে বা লিমিট শেষ হলে ১ মিলিসেকেন্ডে স্বয়ংক্রিয়ভাবে রিকোয়েস্টটি Groq বা OpenAI-তে ঘুরিয়ে দেওয়া যেন সাইট কখনো বন্ধ না হয়।
+- **#564** (`engines/ai-token-cost-watchdog.ts`): প্রতি ঘণ্টায় কত টোকেন ও কত ডলার API খরচ হচ্ছে তা লাইভ হিসাব রাখা এবং দৈনিক বাজেট সীমা পার হলে অটো-লক করে বিল বিস্ফোরণ ঠেকানো।
+- **#565** (`engines/hallucination-citation-verifier.ts`): এআই কোনো আর্টিকেল বা তথ্য লিখলে, ভেতরের সূত্র বা লিংকগুলো আসলেই বাস্তব কি না তা পাবলিশ করার আগে যাচাই করা।
+- **#566** (`engines/conversion-funnel-tracker.ts`): কতজন ভিজিটর হোমপেজে এল → কতজন আর্টিকেল পড়ল → কতজন ওয়ালেটে গেল → কতজন পেমেন্ট করল, তার ধাপে ধাপে হিসাব রাখা।
+- **#567** (`engines/neural-pulse-reader.ts`): ইউজারের পাঠাভ্যাস ও ইন্টারঅ্যাকশন বিশ্লেষণকারী অ্যানালিটিক্স ইঞ্জিন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২০ │ src/ai-missions/ কাজ: এআই-চালিত ব্যাকএন্ড মিশন (লোকালাইজেশন, ডেটা ফিড, SEO, নিরাপত্তা) মোট: ৫টি ফোল্ডার · ২৭টি ফাইল (+৫টি index.ts) · ২৭টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#568** (`ai-missions/mission-scheduler.ts`): সবগুলো ২৬টি API চাবিকে আলাদা আলাদা কাজের নির্দেশ দেওয়া এবং প্রতিটির ওপর src/compliance/sovereign-constitution.ts (ফাইল #৩০২)-এর ৬০-লেয়ারের সুদমুক্ত ও নৈতিক নীতিমালা প্রয়োগ করার কেন্দ্রীয় শিডিউলার। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#569** (`ai-missions/content-localization/01-content-writer.ts`): content-data ফোল্ডারের টপিক অনুযায়ী গভীর, ফ্যাক্ট-চেকড ও প্রাঞ্জল মূল সলিউশন আর্টিকেল লেখার এআই ইঞ্জিন।
+- **#570** (`ai-missions/content-localization/03-cultural-localizer.ts`): ইংরেজি আর্টিকেলগুলোকে ২৬৪টি আন্তর্জাতিক ভাষায় স্থানীয় সংস্কৃতি ও সম্মানিত টোনে রূপান্তর করার অনুবাদ ইঞ্জিন।
+- **#571** (`ai-missions/content-localization/04-grammar-refractor.ts`): অনুবাদ করা লেখায় যেন কোনো যান্ত্রিক বা রোবোটিক ভাব না থাকে, সেজন্য ব্যাকরণ ও প্রবাদ-বাগধারা নিখুঁত করার সেকেন্ড-পাস ফিল্টার।
+- **#572** (`ai-missions/content-localization/07-thumbnail-artist.ts`): প্রতিটি আর্টিকেলের শিরোনাম ও বিষয়বস্তু পড়ে রয়্যাল ইন্ডিগো ও ডার্ক থিমের প্রিমিয়াম ফিচার্ড থাম্বনেইল ছবি তৈরি করার ইঞ্জিন।
+- **#573** (`ai-missions/content-localization/17-ui-button-localizer.ts`): অ্যাপের সব বাটন, মেনু ও ক্যাটাগরির নাম ২৬৪টি সাবডোমেনের স্থানীয় ভাষায় নির্ভুলভাবে অনুবাদ ও ক্যাশ করে রাখা।
+- **#574** (`ai-missions/content-localization/23-dialect-humanizer.ts`): অনূদিত লেখাকে স্থানীয় ভাষার স্বাভাবিক বাগধারা ও প্রাঞ্জল শব্দচয়নে মানুষের লেখার মতো সুন্দর করে তোলা। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#575** (`ai-missions/data-media-feeds/05-lightspeed-feed-engine.ts`): অতি দ্রুতগতিতে ড্যাশবোর্ডে লাইভ রেজাল্ট পাঠানো এবং গবেষণা রিপোর্ট থেকে ভিডিও স্ক্রিপ্ট তৈরি করার ইঞ্জিন।
+- **#576** (`ai-missions/data-media-feeds/08-space-telemetry-node.ts`): নাসার পাবলিক ডেটাবেজ থেকে লাইভ মহাকাশ, স্যাটেলাইট ও জ্যোতির্বিজ্ঞানের তথ্য সংগ্রহ করে বিজ্ঞান সেকশনে পাঠানোর ইঞ্জিন।
+- **#577** (`ai-missions/data-media-feeds/09-math-science-shield.ts`): গণিত, পদার্থবিজ্ঞান এবং আন্তর্জাতিক ট্যাক্সের সমীকরণগুলো ব্যাকগ্রাউন্ডে যাচাই করে তথ্যের ১০০% নির্ভুলতা নিশ্চিত করার বর্ম।
+- **#578** (`ai-missions/data-media-feeds/10-treasury-rate-node.ts`): বিশ্বের ১৬০+ মুদ্রা, ডলার, টাকা ও লাইভ বাজারদরের বিনিময় হার রিয়েল-টাইমে আপডেট রাখার ডেটা ইঞ্জিন।
+- **#579** (`ai-missions/data-media-feeds/11-global-news-scout.ts`): বিশ্বের শীর্ষ ৪০টি নির্ভরযোগ্য সংবাদমাধ্যম থেকে বৈধ ব্রেকিং নিউজ ও অর্থনৈতিক আপডেট সংগ্রহ করার স্কাউট। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#580** (`ai-missions/seo-growth-support/12-social-trend-monitor.ts`): বৈশ্বিক আলোচিত বিষয় ও গবেষণার ট্রেন্ডিং কি-ওয়ার্ড পর্যবেক্ষণ করে সম্পাদকীয় প্যানেলকে জানানোর ইঞ্জিন।
+- **#581** (`ai-missions/seo-growth-support/13-automated-postman.ts`): তৈরি করা ভিডিও স্ক্রিপ্ট, সাপ্তাহিক ডাইজেস্ট এবং গুরুত্বপূর্ণ নোটিশ আপনার জিমেইলে স্বয়ংক্রিয়ভাবে পাঠানোর ইঞ্জিন।
+- **#582** (`ai-missions/seo-growth-support/15-sitemap-seo-indexer.ts`): নতুন আর্টিকেল বা টুল পাবলিশ হওয়া মাত্রই ডাইনামিক সাইটম্যাপ আপডেট করে Google ও Bing সার্চ কনসোলে ইনডেক্সিং সিগন্যাল পাঠানো।
+- **#583** (`ai-missions/seo-growth-support/16-vector-embeddings-core.ts`): প্রতিটি আর্টিকেলের গাণিতিক অর্থ (Semantic Vector) বিশ্লেষণ করে প্রাসঙ্গিক রিপোর্টগুলোর মধ্যে স্মার্ট সম্পর্ক তৈরি করা।
+- **#584** (`ai-missions/seo-growth-support/18-search-meta-optimizer.ts`): প্রতিটি পেজের জন্য সার্চ-বান্ধব ক্যানোনিকাল ট্যাগ, মেটা ডেসক্রিপশন এবং সোশ্যাল মিডিয়া প্রিভিউ অপ্টিমাইজ করা।
+- **#585** (`ai-missions/seo-growth-support/20-ai-support-responder.ts`): গ্রাহকদের পাঠানো সাধারণ প্রশ্নের উত্তর আপনার নীতিমালা অনুযায়ী গ্রাহকের নিজস্ব ভাষায় ড্রাফট ও রিপ্লাই দেওয়ার ইঞ্জিন।
+- **#586** (`ai-missions/seo-growth-support/22-internal-spider-web.ts`): নতুন আর্টিকেলের ভেতরে প্রাসঙ্গিক ৩টি ইন্টারনাল রিপোর্ট বা টুলের লিংক স্বয়ংক্রিয়ভাবে যুক্ত করে SEO শক্তি বাড়ানো।
+- **#587** (`ai-missions/seo-growth-support/25-monthly-expansion-advisor.ts`): প্রতি মাসের ১ তারিখে সাইটের সার্চ ও বাটন ট্রাফিক বিশ্লেষণ করে নতুন কোন টুল বা সেক্টর যোগ করলে লাভ বাড়বে তার পরামর্শ দেওয়া।
+- **#588** (`ai-missions/seo-growth-support/26-executive-mail-reporter.ts`): মাসিক আয়, নতুন ইউজার, ট্রাফিক এবং সম্প্রসারণ পরিকল্পনার অফিশিয়াল রিপোর্ট চিঠি আকারে আপনার জিমেইলে পাঠানো। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#589** (`ai-missions/security-compliance-ops/02-input-security-guard.ts`): সার্চ বক্স, ফর্ম এবং ক্যালকুলেটর কিপ্যাডে ইউজারদের ইনপুট ডেটা ২৪ ঘণ্টা লাইভ ফিল্টার করে ক্ষতিকর কোড ঠেকানোর এআই গার্ড।
+- **#590** (`ai-missions/security-compliance-ops/06-code-health-auditor.ts`): প্রজেক্টের বিল্ড স্ট্যাটাস, সিনট্যাক্স ত্রুটি এবং ডিপ্লয়মেন্ট স্বাস্থ্য পর্যবেক্ষণ করে রিপোর্ট তৈরি করার অডিটর।
+- **#591** (`ai-missions/security-compliance-ops/14-revenue-shariah-guard.ts`): ১০০+ দেশের পেমেন্ট কালেকশন যাচাই এবং প্রতিটি লেনদেন সুদমুক্ত ও বৈধ কি না তা নিশ্চিত করার শরিয়াহ গার্ড।
+- **#592** (`ai-missions/security-compliance-ops/19-db-janitor-backup.ts`): প্রতি ২৪ ঘণ্টা পর পর ডেটাবেজের অপ্রয়োজনীয় অস্থায়ী ক্যাশ পরিষ্কার করা এবং এনক্রিপ্টেড ব্যাকআপ ক্লাউডে সংরক্ষণ করা।
+- **#593** (`ai-missions/security-compliance-ops/21-global-tax-compliance.ts`): দেশভিত্তিক ভ্যাট, ট্যাক্স আইন এবং মুদ্রা বিনিময় হারের হিসাব মিলিয়ে ফিন্যান্সিয়াল লেজারে রেকর্ড রাখা।
+- **#594** (`ai-missions/security-compliance-ops/24-fraud-chargeback-shield.ts`): সন্দেহজনক আইপি, চোরাই কার্ড বা ভুয়া পেমেন্ট চেষ্টা শনাক্ত করে তাৎক্ষণিক লেনদেন ব্লক করার নিরাপত্তা শিল্ড। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২১ │ src/integrations/ কাজ: পাবলিক API, থার্ড-পার্টি সিঙ্ক, ইমেইল ও পডকাস্ট সংযোগ মোট: ১টি ফোল্ডার · ৮টি ফাইল (+১টি index.ts) · ২৮টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#595** (`integrations/public-api.ts`): প্রাতিষ্ঠানিক পার্টনার ও ডেভেলপারদের জন্য নিরাপদ API Key তৈরি ও বাতিল করা
+- **#596** (`integrations/public-api.ts`): অন্য ওয়েবসাইট বা ব্লগে রিপোর্টের সারসংক্ষেপ ও রেফারেন্স কার্ড এম্বেড করার কোড
+- **#597** (`integrations/public-api.ts`): সংবাদমাধ্যম ও গবেষকদের জন্য স্বয়ংক্রিয় RSS এবং JSON ফিড তৈরি
+- **#598** (`integrations/public-api.ts`): নতুন রিপোর্ট প্রকাশিত হলে পার্টনার সার্ভারে তাৎক্ষণিক নোটিফিকেশন পাঠানো (Webhook Subscriptions)
+- **#599** (`integrations/public-api.ts`): ডেভেলপারদের জন্য পরিষ্কার এপিআই ব্যবহারের নির্দেশিকা (Interactive API Docs)
+- **#600** (`integrations/public-api.ts`): অন্য ওয়েবসাইট বা গবেষণাপত্রে তোর সাইটের চার্ট সূত্রসহ এম্বেড করা (Live Chart Widget)
+- **#601** (`integrations/public-api.ts`): ডেভেলপার ড্যাশবোর্ডে এপিআই ব্যবহারের লাইভ হিসাব দেখা (API Quota Meter)
+- **#602** (`integrations/public-api.ts`): ব্যর্থ হওয়া ওয়েবহুক রিকোয়েস্ট পুনরায় পাঠানোর কন্ট্রোল (Webhook Retry Inspector)
+- **#603** (`integrations/api-playground.ts`): ডেভেলপারদের জন্য ব্রাউজারের ভেতরেই এপিআই কোয়েরি পরীক্ষা করে দেখার লাইভ টুল (API Sandbox Playground)
+- **#604** (`integrations/third-party-sync.ts`): ইউজারের সেভ করা হাইলাইট ও নোটগুলোকে Notion, Obsidian বা Google Drive-এ সিঙ্ক করা
+- **#605** (`integrations/third-party-sync.ts`): গবেষকদের রেফারেন্স ম্যানেজারে (Zotero / Mendeley) এক ক্লিকে সাইটেশন পাঠানো
+- **#606** (`integrations/third-party-sync.ts`): অন্য রিডিং অ্যাপের (Pocket / Instapaper) সাথে বুকমার্ক যুক্ত করা
+- **#607** (`integrations/third-party-sync.ts`): প্রতিষ্ঠানের Slack ও Microsoft Teams চ্যানেলে নতুন রিপোর্টের আপডেট পাঠানো
+- **#608** (`integrations/third-party-sync.ts`): একাডেমিক গবেষকদের জন্য সরাসরি BibTeX ও EndNote ফাইল ডাউনলোড
+- **#609** (`integrations/third-party-sync.ts`): ক্রোম বা এজ ব্রাউজারে অন্য ওয়েবসাইট পড়ার সময় জরুরি তথ্য এক ক্লিকে নোটস ভল্টে সেভ করা (Web Clipper)
+- **#610** (`integrations/regional-markets.ts`): দেশ বা অঞ্চল অনুযায়ী অর্থনৈতিক তথ্য, বাণিজ্য ও আঞ্চলিক রিপোর্ট খুঁজে দেখা (Regional Market Explorer)
+- **#611** (`integrations/regional-markets.ts`): যেকোনো দেশে ক্লিক করলে ওই দেশের অর্থনীতি, জনসংখ্যা ও বাজারের সারসংক্ষেপ দেখা (Country Data View)
+- **#612** (`integrations/regional-markets.ts`): ইউজারের শহরের সময়সূচি এবং আঞ্চলিক সরকারি ছুটির দিন স্বয়ংক্রিয়ভাবে দেখানো
+- **#613** (`integrations/regional-markets.ts`): বিশ্বের প্রধান শহরগুলোর জীবনযাত্রার ব্যয় ও অর্থনৈতিক সূচক তুলনা করা (City Cost-of- Living)
+- **#614** (`integrations/regional-markets.ts`): বৈশ্বিক অর্থনীতি বা বাণিজ্যে বড় কোনো পরিবর্তন এলে সংক্ষিপ্ত ফ্যাক্ট-চেকড অ্যালার্ট
+- **#615** (`integrations/device-sync.ts`): কম্পিউটারে পড়া অবস্থায় থাকা কোনো রিপোর্ট এক ক্লিকে মোবাইল ফোনে পাঠিয়ে পড়া চালিয়ে যাওয়া (Cross-Screen Handoff)
+- **#616** (`integrations/device-sync.ts`): Kindle বা ই-ইঙ্ক রিডার ডিভাইসের জন্য হাই-কনট্রাস্ট সাদাকালো রিডিং মোড (E-Ink Reader Mode)
+- **#617** (`integrations/device-sync.ts`): দীর্ঘ রিপোর্টকে ই-বুক (EPUB) ফরম্যাটে রূপান্তর করে ই-রিডারে পাঠানো (Send-to- Kindle)
+- **#618** (`integrations/device-sync.ts`): কম্পিউটার স্ক্রিনের QR Code ফোনের ক্যামেরা দিয়ে স্ক্যান করে নিরাপদে লগইন করা
+- **#619** (`integrations/device-sync.ts`): ইন্টারনেট সংযোগ ছাড়াই একই রুমে থাকা দুটি ডিভাইসের মধ্যে অফলাইন রিপোর্ট সিঙ্ক করা (P2P Local Sync)
+- **#620** (`integrations/email-bounce-suppression.ts`): ভুল ইমেইল বা বাউন্স হওয়া ঠিকানায় বারবার মেইল না পাঠিয়ে ডোমেইনের রেপুটেশন ১০০% নিরাপদ রাখা।
+- **#621** (`integrations/transactional-template-engine.ts`): পেমেন্ট রসিদ, OTP কোড এবং সাপ্তাহিক ডাইজেস্টের জন্য মোবাইল-বান্ধব প্রফেশনাল ইমেইল টেমপ্লেট (React Email)।
+- **#622** (`integrations/podcast-rss-publisher.ts`): আপনার অডিও ব্রিফিং ও টেক্সট-টু-স্পিচ অডিওগুলোকে স্বয়ংক্রিয়ভাবে Apple Podcasts ও Spotify-এর উপযোগী পডকাস্ট ফিডে প্রকাশ করার ইঞ্জিন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২২ │ src/workers/ কাজ: ব্যাকগ্রাউন্ড জব ও এক্সপেরিমেন্ট মোট: ১টি ফোল্ডার · ৬টি ফাইল (+১টি index.ts) · ১২টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#623** (`workers/scheduled-tasks.ts`): প্রতি সপ্তাহে স্বয়ংক্রিয়ভাবে সেরা রিপোর্টগুলোর সংকলন তৈরি ও পাঠানো (Scheduled Digest Trigger)
+- **#624** (`workers/scheduled-tasks.ts`): নির্দিষ্ট সময় পর পুরানো অস্থায়ী নোটিফিকেশন বা ড্রাফট স্বয়ংক্রিয়ভাবে আর্কাইভ করা (Auto-Archive Engine)
+- **#625** (`workers/scheduled-tasks.ts`): মেয়াদ শেষ হওয়া প্যাকেজের অব্যবহৃত ক্রেডিট স্বয়ংক্রিয়ভাবে ফ্রোজেন আমানত ভল্টে স্থানান্তর (Credit Expiry Rollover Cron)
+- **#626** (`workers/scheduled-tasks.ts`): রিপোর্টের ভেতরের রেফারেন্স লিংকগুলো সচল আছে কি না তা নিয়মিত যাচাই করা (Broken Link Checker)
+- **#627** (`workers/feature-experiments.ts`): আগ্রহী ইউজারদের জন্য নতুন রিডিং মোড বা টুলস সবার আগে পরীক্ষা করার সুযোগ (Early Access Lab)
+- **#628** (`workers/feature-experiments.ts`): ভবিষ্যতে কোন ফিচারটি আগে বানানো উচিত সে বিষয়ে ইউজারদের ভোট নেওয়া (Feature Voting Board)
+- **#629** (`workers/feature-experiments.ts`): কোনো পেজ বা মেনু ব্যবহার করতে সহজ লাগছে কি না তা জানানোর সংক্ষিপ্ত ১-ক্লিক বাটন (Usability Feedback)
+- **#630** (`workers/feature-experiments.ts`): আগামী মাসে কোন বিষয়ের ওপর গভীর গবেষণা হওয়া উচিত তা নিয়ে পাঠকদের উন্মুক্ত ভোট (Reader Editorial Priorities)
+- **#631** (`workers/automated-db-snapshot.ts`): প্রতিদিন রাত ৩টায় আপনার পুরো ডেটাবেজের একটি এনক্রিপ্টেড ব্যাকআপ কপি আলাদা ক্লাউড স্টোরেজে (AWS S3 / Cloudflare R2) পাঠিয়ে রাখা।
+- **#632** (`workers/ab-testing-engine.ts`): ওয়েবসাইটের দুটি আলাদা বাটন রঙ বা প্যাকেজ প্রাইস ৫০%-৫০% ইউজারকে দেখিয়ে কোনটিতে বিক্রি বেশি হচ্ছে তা বৈজ্ঞানিকভাবে পরীক্ষা করা।
+- **#633** (`workers/automation-logic.ts`): ব্যাকগ্রাউন্ডে স্বয়ংক্রিয়ভাবে চলা শিডিউলড টাস্ক ইঞ্জিন।
+- **#634** (`workers/agent-constructor.tsx`): অটোমেটেড ওয়ার্কফ্লো ও এজেন্ট তৈরির মডিউল। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ছ ▸ নিরাপত্তা, আইন ও অবকাঠামো ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৩ │ src/security/ কাজ: লগইন, 2FA, অ্যাক্সেস কন্ট্রোল, এনক্রিপশন ও আক্রমণ প্রতিরোধ মোট: ১টি ফোল্ডার · ৪২টি ফাইল (+১টি index.ts) · ৮১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#635** (`security/login-auth.ts`): ইমেইল ও পাসওয়ার্ড দিয়ে পরিচ্ছন্ন লগইন ও সাইন-আপ ফর্ম
+- **#636** (`security/login-auth.ts`): Google অ্যাকাউন্ট দিয়ে ১-ক্লিকে নিরাপদ সাইন-ইন
+- **#637** (`security/login-auth.ts`): Apple ID দিয়ে ১-ক্লিকে নিরাপদ সাইন-ইন
+- **#638** (`security/login-auth.ts`): ফোনের ফিঙ্গারপ্রিন্ট বা ফেস-আইডি (Passkeys) দিয়ে পাসওয়ার্ড ছাড়া লগইন
+- **#639** (`security/login-auth.ts`): পাসওয়ার্ড ভুলে গেলে রিকভারি ইমেইল বা ফোনের মাধ্যমে রিসেট করা
+- **#640** (`security/login-auth.ts`): নতুন অ্যাকাউন্ট খোলার সময় ইমেইল ভেরিফিকেশন ওটিপি (OTP)
+- **#641** (`security/login-auth.ts`): লগইন ফর্মে বট ও স্প্যাম আক্রমণ ঠেকানোর সিকিউরিটি চেক
+- **#642** (`security/login-auth.ts`): ব্রাউজারের বিল্ট-ইন পাসওয়ার্ড ম্যানেজার অটো-ফিল সাপোর্ট
+- **#643** (`security/multi-account-keys.ts`): ব্যক্তিগত ও প্রাতিষ্ঠানিক অ্যাকাউন্টের মধ্যে লগআউট না করেই পরিবর্তন (Multi-Account Switcher)
+- **#644** (`security/multi-account-keys.ts`): নিজের ব্যক্তিগত ডিভাইসে ৩০ দিন বারবার 2FA কোড না চাওয়ার নিরাপদ সুবিধা (Trusted Device)
+- **#645** (`security/multi-account-keys.ts`): ফিজিক্যাল ইউএসবি সিকিউরিটি কী (YubiKey / FIDO2) দিয়ে লগইন করার এন্টারপ্রাইজ সুবিধা
+- **#646** (`security/two-factor-devices.ts`): ২-ধাপ ভেরিফিকেশন (2FA) অন/অফ সুইচ
+- **#647** (`security/two-factor-devices.ts`): Google Authenticator বা যেকোনো অথেনটিকেটর অ্যাপ কোড সেটআপ
+- **#648** (`security/two-factor-devices.ts`): জরুরি অবস্থায় লগইনের জন্য ১০টি ওয়ান-টাইম ব্যাকআপ কোড (Backup Codes)
+- **#649** (`security/two-factor-devices.ts`): ফোনে নোটিফিকেশন পাঠিয়ে লগইন অ্যাপ্রুভাল (Login Prompt)
+- **#650** (`security/two-factor-devices.ts`): কোন কোন ফোন বা কম্পিউটারে অ্যাকাউন্ট লগইন আছে তা দেখা ও দূর থেকে লগআউট করা (Your Devices)
+- **#651** (`security/two-factor-devices.ts`): গত ২৮ দিনের লগইন, পাসওয়ার্ড পরিবর্তন ও নতুন ডিভাইস অ্যালার্ট লগ (Security Activity)
+- **#652** (`security/two-factor-devices.ts`): ক্ষতিকর ও ফিশিং লিংক থেকে বাড়তি সুরক্ষা (Enhanced Safe Browsing)
+- **#653** (`security/two-factor-devices.ts`): অ্যাকাউন্ট লক হয়ে গেলে ফেরত আনার প্রিন্টযোগ্য অফলাইন রিকভারি শিট
+- **#654** (`security/login-protection.ts`): কোন কোন এক্সটার্নাল অ্যাপ অ্যাকাউন্টের সাথে যুক্ত আছে তা দেখা ও বাতিল করা (Connected Apps Revoker)
+- **#655** (`security/login-protection.ts`): অচেনা কোনো দেশ থেকে লগইনের চেষ্টা হলে তাৎক্ষণিক ব্লক ও অ্যালার্ট (Country Login Blocker)
+- **#656** (`security/login-protection.ts`): কোনো API Key বা ব্যাকআপ কোড কপি করলে ৬০ সেকেন্ড পর ক্লিপবোর্ড থেকে তা স্বয়ংক্রিয়ভাবে মুছে যাওয়া
+- **#657** (`security/login-protection.ts`): অসম্ভব ভ্রমণ গতি (যেমন ১০ মিনিটে ঢাকা থেকে লন্ডন) শনাক্ত করে অ্যাকাউন্ট সুরক্ষিত রাখা (Geo-Velocity Alert)
+- **#658** (`security/privacy-controls.ts`): সার্চ ও পড়ার হিস্ট্রি অন/অফ রাখার নিয়ন্ত্রণ (Activity Controls)
+- **#659** (`security/privacy-controls.ts`): ৩ মাস বা ১৮ মাস পরপর পুরানো হিস্ট্রি স্বয়ংক্রিয়ভাবে মুছে যাওয়ার নিয়ম (Auto-Delete History)
+- **#660** (`security/privacy-controls.ts`): নিজের সব বুকমার্ক, নোট, কমেন্ট ও ওয়ালেট তথ্য এক ক্লিকে JSON/ZIP আকারে ডাউনলোড (Data Takeout)
+- **#661** (`security/privacy-controls.ts`): নির্দিষ্ট ডেটা বিভাগ বেছে নিয়ে ডাউনলোড করার চেকলিস্ট (Selective Data Export)
+- **#662** (`security/privacy-controls.ts`): ডিজিটাল শোকেস স্ক্রিনে কোন ধরনের স্পন্সর অফার দেখবেন তা নিয়ন্ত্রণ (Sponsor Preferences)
+- **#663** (`security/privacy-controls.ts`): দীর্ঘদিন অ্যাকাউন্ট বন্ধ থাকলে ডেটা কাকে হস্তান্তর বা মুছে ফেলা হবে তার সেটিংস (Inactive Account Manager)
+- **#664** (`security/privacy-controls.ts`): অ্যাকাউন্ট সাময়িক নিষ্ক্রিয় (Deactivate Account) করার অপশন
+- **#665** (`security/privacy-controls.ts`): স্থায়ীভাবে অ্যাকাউন্ট ও সব ব্যক্তিগত তথ্য মুছে ফেলার (Delete Account) নিরাপদ অপশন
+- **#666** (`security/zero-log-privacy.ts`): ব্রাউজারে কোনো কুকি জমা না রেখেই সাধারণ রিপোর্ট পড়া (Zero-Cookie Guest Mode)
+- **#667** (`security/zero-log-privacy.ts`): প্রতি ৬ মাস পরপর নিজের সব নোট ও বুকমার্ক ডাউনলোড করার রিমাইন্ডার
+- **#668** (`security/zero-log-privacy.ts`): ইউজার চাইলে যেকোনো ধরনের রিডিং অ্যানালিটিক্স সম্পূর্ণ বন্ধ রাখা (Telemetry Opt- Out)
+- **#669** (`security/zero-log-privacy.ts`): নিউজলেটার বা পার্টনার সার্ভিসে সাইন-আপ করার সময় আসল ইমেইল লুকিয়ে ছদ্ম ইমেইল তৈরি (Masked Email Relay)
+- **#670** (`security/zero-log-privacy.ts`): সার্চ বক্সে সংবেদনশীল কিছু খোঁজার সময় সার্ভারে কোনো সার্চ লগ না রাখার আলাদা মোড (Zero-Log Search)
+- **#671** (`security/access-permissions.ts`): সাধারণ ভিজিটর, রেজিস্টার্ড মেম্বার এবং টিম অ্যাডমিনের কাজের সীমা নির্ধারণ (RBAC)
+- **#672** (`security/access-permissions.ts`): ইউজার কোনো পেইড রিপোর্ট কিনেছে কি না তা যাচাই করে তাৎক্ষণিক অ্যাক্সেস দেওয়া (Entitlement Guard)
+- **#673** (`security/access-permissions.ts`): প্রতিটি পেজ ও এপিআই রিকোয়েস্টে ইউজারের সেশন নিরাপদ কি না তা পরীক্ষা করা (Session Validator)
+- **#674** (`security/access-permissions.ts`): ফ্রি ও পেইড জোনের মধ্যে স্পষ্ট অ্যাক্সেস বাউন্ডারি
+- **#675** (`security/access-permissions.ts`): নির্দিষ্ট সময় পর নিষ্ক্রিয় সেশন অটো-লক হওয়ার নিরাপত্তা (Idle Session Timeout)
+- **#676** (`security/bot-moderation.ts`): ফেক অ্যাকাউন্ট ও স্বয়ংক্রিয় স্প্যাম রিকোয়েস্ট আটকে দেওয়া (Rate Limiter & Bot Shield)
+- **#677** (`security/bot-moderation.ts`): পাঠকদের কমেন্টে অশালীন ভাষা বা ক্ষতিকর লিংক অটো-ফিল্টার করা (Comment Moderation)
+- **#678** (`security/bot-moderation.ts`): অবাঞ্ছিত ইউজারদের ব্লক ও আনব্লক করার তালিকা (Blocked Users List)
+- **#679** (`security/bot-moderation.ts`): সন্দেহজনক লগইন বা পেমেন্ট আচরণ শনাক্তকরণ (Fraud Detection)
+- **#680** (`security/bot-moderation.ts`): স্প্যাম লিংক বা ক্ষতিকর ফাইল আপলোড ব্লকিং
+- **#681** (`security/bot-moderation.ts`): রিপোর্ট করা কমেন্ট বা ইউজারের রিভিউ কিউ
+- **#682** (`security/google-one-tap-login.ts`): ওয়েবসাইটে ঢোকার ২ সেকেন্ডের মধ্যে ওপরের ডান কোণায় গুগলের ছোট পপ-আপ এনে কোনো ফর্ম ছাড়াই ১ ক্লিকে ইউজার লগইন করানোর UI ফিচার।
+- **#683** (`security/session-provider.tsx`): পুরো ওয়েবসাইটে ইউজার লগইন আছে কি না এবং তার বর্তমান ক্রেডিট ব্যালেন্স কত তা নিরাপদে সরবরাহ করার প্রোভাইডার।
+- **#684** (`security/enterprise-sso-saml.ts`): বড় কোম্পানি বা বিশ্ববিদ্যালয় তাদের নিজস্ব অফিসিয়াল লগইন (SSO / SAML 2.0) দিয়ে আপনার সাইটে ঢোকার এন্টারপ্রাইজ সুবিধা।
+- **#685** (`security/account-recovery-guardian.ts`): ইউজার পাসওয়ার্ড, ফোন ও ব্যাকআপ কোড সব হারিয়ে ফেললেও আইডি কার্ড বা ট্রাস্টেড কন্টাক্টের মাধ্যমে নিরাপদে অ্যাকাউন্ট ফেরত পাওয়ার সিস্টেম।
+- **#686** (`security/admin-guard.ts`): সাধারণ কোনো ইউজার যেন URL টাইপ করেও /admin বা পেইড জোনের ভেতরে ঢুকতে না পারে তার সার্ভার-সাইড গার্ড।
+- **#687** (`security/audit-trail-logger.ts`): অ্যাডমিন প্যানেলে কেউ কোনো সেটিংস, ক্রেডিট বা দাম বদলালে কে, কখন, কোন আইপি থেকে বদলেছে তার অপরিবর্তনীয় রেকর্ড রাখা।
+- **#688** (`security/prompt-injection-sanitizer.ts`): ইউজার বা হ্যাকাররা সার্চ বক্সে গোপন কমান্ড লিখে আপনার এআই-কে বিভ্রান্ত (Prompt Injection) করার চেষ্টা করলে তা ধরে ব্লক করা।
+- **#689** (`security/webhook-replay-guard.ts`): হ্যাকাররা যেন পুরনো পেমেন্ট সিগন্যাল নকল করে বারবার পাঠিয়ে ফ্রি ক্রেডিট নিতে না পারে, তার টাইমস্ট্যাম্প ভেরিফিকেশন গার্ড।
+- **#690** (`security/hybrid-auth-router.ts`): ফ্রি ও পেইড টায়ার অনুযায়ী ইউজার রাউটিং নিয়ন্ত্রক।
+- **#691** (`security/session-auth-store.ts`): লগইন সেশন ও টোকেন অবস্থা সংরক্ষণকারী মডিউল।
+- **#692** (`security/vault-access-guard.ts`): পেইড কন্টেন্ট ভল্টে অননুমোদিত প্রবেশ প্রতিরোধক গার্ড।
+- **#693** (`security/jwt-shield.ts`): ক্রিপ্টোগ্রাফিক JWT টোকেন সুরক্ষা ও যাচাইকারী শিল্ড।
+- **#694** (`security/vault-lock.ts`): সংবেদনশীল ডেটা ব্লক সুরক্ষা লক।
+- **#695** (`security/zero-trust-sentinel.ts`): প্রতিটি রিকোয়েস্ট যাচাইকারী জিরো-ট্রাস্ট নিরাপত্তা নীতি।
+- **#696** (`security/zkp-identity-core.ts`): গোপনীয়তা-সুরক্ষিত আইডেন্টিটি ভেরিফিকেশন ইঞ্জিন।
+- **#697** (`security/brute-force-lock.ts`): বারবার ভুল পাসওয়ার্ড দিলে অ্যাকাউন্ট সাময়িক লক করার সুরক্ষা।
+- **#698** (`security/digital-identity-shield.ts`): ইউজার প্রোফাইল ও পরিচয় চুরি প্রতিরোধক শিল্ড।
+- **#699** (`security/intrusion-alert-system.js`): সন্দেহজনক অনুপ্রবেশের চেষ্টা হলে তাৎক্ষণিক অ্যালার্ট লগ।
+- **#700** (`security/emergency-kill-switch.js`): জরুরি সাইবার আক্রমণের সময় সিস্টেম আইসোলেট করার সুইচ।
+- **#701** (`security/advanced-encryption.ts`): উচ্চস্তরের ডেটা এনক্রিপশন মডিউল।
+- **#702** (`security/encryption-core.ts`): পাসওয়ার্ড ও সংবেদনশীল তথ্যের মূল এনক্রিপশন লাইব্রেরি।
+- **#703** (`security/commit-integrity-check.ts`): কোড ও ডেটা পরিবর্তনের অখণ্ডতা যাচাইকারী।
+- **#704** (`security/payload-deep-scan.ts`): ইনপুট ডেটায় ক্ষতিকর কোড স্ক্যানার।
+- **#705** (`security/interlock-trigger.ts`): নিরাপত্তা লঙ্ঘন হলে স্বয়ংক্রিয় লক ট্রিগার।
+- **#706** (`security/volatile-session-timer.ts`): মেয়াদোত্তীর্ণ অস্থায়ী সেশন স্বয়ংক্রিয়ভাবে মুছে ফেলার টাইমার।
+- **#707** (`security/rate-limiter-interceptor.ts`): অতিরিক্ত রিকোয়েস্ট ও স্প্যাম ট্রাফিক নিয়ন্ত্রক।
+- **#708** (`security/ddos-mitigator.ts`): একসাথে আসা ভুয়া ট্রাফিক আক্রমণ প্রতিরোধক ফিল্টার।
+- **#709** (`security/spam-immunity-guard.ts`): সার্চ ও ফর্ম সাবমিশনে স্প্যাম প্রতিরোধক।
+- **#710** (`security/defense-firewall.ts`): ওয়েব অ্যাপ্লিকেশন ফায়ারওয়াল রুলস ইঞ্জিন।
+- **#711** (`security/threat-analyzer.ts`): সন্দেহজনক ট্রাফিক আচরণ বিশ্লেষণকারী।
+- **#712** (`security/payment-security-shield.ts`): পেমেন্ট লেনদেনে জালিয়াতি প্রতিরোধক শিল্ড।
+- **#713** (`security/honeypot-bot-trap.ts`): ক্ষতিকর বট শনাক্ত করে ব্লক করার ফাঁদ।
+- **#714** (`security/malicious-payload-parser.ts`): ক্ষতিকর পেলোড স্যানিটাইজার।
+- **#715** (`security/deception-detector.ts`): ভুয়া তথ্য ও প্রতারণামূলক ইনপুট শনাক্তকারী। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৪ │ src/compliance/ কাজ: আইন, নীতিমালা, গোপনীয়তা ও নৈতিক নিয়ম মোট: ১টি ফোল্ডার · ১৩টি ফাইল (+১টি index.ts) · ৩১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#716** (`compliance/ethical-compliance.ts`): কোনো লেনদেনে সুদ, বিলম্ব ফি বা লুকানো চার্জ না থাকার স্বয়ংক্রিয় যাচাই (Ethical Finance Guard)
+- **#717** (`compliance/ethical-compliance.ts`): ইউরোপ (GDPR) ও আন্তর্জাতিক ডেটা সুরক্ষা আইন অনুযায়ী কুকি ও সম্মতি ব্যবস্থাপনা (Consent Manager)
+- **#718** (`compliance/ethical-compliance.ts`): সংবেদনশীল ও অনুপযুক্ত বিষয়বস্তু থেকে নিরাপদ ফিল্টারিং (Content Safety Filter)
+- **#719** (`compliance/ethical-compliance.ts`): কপিরাইট ও মেধাস্বত্ব সুরক্ষা যাচাই (Intellectual Property Guard)
+- **#720** (`compliance/ethical-compliance.ts`): বয়স ও আঞ্চলিক নীতিমালা অনুযায়ী কন্টেন্ট সীমাবদ্ধতা নিয়ন্ত্রণ
+- **#721** (`compliance/legal-policies.ts`): About Vextony: স্বাধীন গবেষণা প্রতিষ্ঠান হিসেবে পরিচয়, লক্ষ্য ও কার্যপদ্ধতি
+- **#722** (`compliance/legal-policies.ts`): Editorial & Verification Standards: কীভাবে তথ্য যাচাই, সম্পাদনা ও প্রাইমারি সূত্র সংযুক্ত করা হয় তার বিবরণ
+- **#723** (`compliance/legal-policies.ts`): Ethical Finance & Zero-Riba Policy: সুদমুক্ত, স্বচ্ছ ও নৈতিক ব্যবসার মূলনীতি
+- **#724** (`compliance/legal-policies.ts`): Terms of Service: প্ল্যাটফর্ম ব্যবহারের পূর্ণাঙ্গ শর্তাবলি
+- **#725** (`compliance/legal-policies.ts`): Privacy Policy: ইউজারের ব্যক্তিগত তথ্য ও গোপনীয়তা রক্ষার নীতিমালা
+- **#726** (`compliance/legal-policies.ts`): Cookie & Local Storage Policy: ব্রাউজার কুকি ও লোকাল স্টোরেজ ব্যবহারের স্বচ্ছ তালিকা
+- **#727** (`compliance/legal-policies.ts`): Zero-Loss Credit & Refund Policy: আমানত ক্রেডিট সংরক্ষণ, রোলওভার এবং রিফান্ডের নিয়মাবলি
+- **#728** (`compliance/legal-policies.ts`): Corporate Footer Navigation: সব পেজের নিচে পরিচ্ছন্ন, গোছানো ও সহজলভ্য লিগ্যাল লিংক
+- **#729** (`compliance/consumer-rights.ts`): প্রতিটি দেশের ভোক্তা অধিকার আইন অনুযায়ী স্বচ্ছ শর্তাবলি প্রদর্শন (Cross-Border Consumer Rights)
+- **#730** (`compliance/consumer-rights.ts`): বিশেষ চাহিদাসম্পন্ন পাঠকদের জন্য প্ল্যাটফর্মের সুবিধাসমূহের ঘোষণাপত্র (Accessibility Statement)
+- **#731** (`compliance/consumer-rights.ts`): জটিল আইনি শর্তাবলির পাশে সাধারণ মানুষের বোঝার জন্য ৩ লাইনের সহজ সারসংক্ষেপ (Plain- Language Summary)
+- **#732** (`compliance/editorial-governance.ts`): কোনো বাণিজ্যিক বা রাজনৈতিক প্রভাব ছাড়াই নিরপেক্ষ গবেষণা প্রকাশের অঙ্গীকার (Editorial Independence Charter)
+- **#733** (`compliance/editorial-governance.ts`): প্রতিটি পরিসংখ্যান ও দাবির পেছনে একাধিক নির্ভরযোগ্য সূত্র থাকার বাধ্যবাধকতা (Multi-Source Fact Verification)
+- **#734** (`compliance/editorial-governance.ts`): প্রকাশিত কোনো রিপোর্টে তথ্য হালনাগাদ বা সংশোধন করা হলে তা স্পষ্টভাবে উল্লেখ করা (Public Correction Log)
+- **#735** (`compliance/editorial-governance.ts`): সাধারণ গবেষণা রিপোর্ট থেকে স্পন্সর বার্তা সম্পূর্ণ আলাদা রাখার আইন (Sponsored Separation Rule)
+- **#736** (`compliance/editorial-governance.ts`): প্রতি বছর প্ল্যাটফর্মের নীতিমালা ও তথ্য সুরক্ষার সারসংক্ষেপ প্রকাশ (Annual Transparency Summary)
+- **#737** (`compliance/editorial-governance.ts`): মূল ওয়েবসাইট বন্ধ হয়ে গেলেও রেফারেন্সের আর্কাইভ কপি সংরক্ষণ করে রাখা (Broken Citation Archiver)
+- **#738** (`compliance/zakat-nisab-live-oracle.ts`): যাকাত ক্যালকুলেটরের জন্য প্রতিদিনের আন্তর্জাতিক স্বর্ণ ও রৌপ্যের লাইভ বাজারদর অনুযায়ী স্বয়ংক্রিয়ভাবে নিসাব সীমা আপডেট রাখা।
+- **#739** (`compliance/gdpr-right-to-erasure.ts`): ইউরোপ ও আন্তর্জাতিক আইন অনুযায়ী ইউজার "Delete My Data" চাপলে ডেটাবেজ, লগ এবং ব্যাকআপ থেকে তার সব তথ্য স্থায়ীভাবে মুছে ফেলা।
+- **#740** (`compliance/dmca-watermark-guard.ts`): পেইড রিপোর্ট বা PDF ডাউনলোড করলে প্রতিটি পাতায় সূক্ষ্মভাবে ক্রেতার ইউজার আইডি ও টাইমস্ট্যাম্প (Dynamic Watermark) বসিয়ে পাইরেসি ঠেকানো।
+- **#741** (`compliance/cookie-consent-ledger.ts`): কোন ইউজার কবে এবং কোন দেশে বসে কুকি ও প্রাইভেসি নীতিমালায় সম্মতি (Consent) দিয়েছেন, তার আইনগত প্রমাণ সংরক্ষণ করা।
+- **#742** (`compliance/legal-trust-charter.ts`): প্রতিষ্ঠানের আইনি নীতিমালা, নৈতিকতা ও শরিয়াহ ট্রাস্ট চার্টার।
+- **#743** (`compliance/trade-regulations.ts`): আন্তর্জাতিক বাণিজ্য আইন ও ডিজিটাল কমপ্লায়েন্স চেকার।
+- **#744** (`compliance/propaganda-detector.ts`): বিভ্রান্তিকর তথ্য ও পক্ষপাতদুষ্ট লেখা শনাক্তকারী ফিল্টার।
+- **#745** (`compliance/mental-shield.ts`): ক্ষতিকর ও অনৈতিক কনটেন্ট থেকে ইউজার সুরক্ষা ফিল্টার।
+- **#746** (`compliance/Sovereign_Master_Constitution_Brain.ts`): আপনার সুদমুক্ত, নৈতিক ও হালাল নীতিমালার মূল সংবিধান ফাইল—যা সব এআই ও পেমেন্ট ইঞ্জিন মেনে চলবে। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৫ │ src/networking/ কাজ: সাবডোমেন, গেটওয়ে, রাউটার ও নেটওয়ার্ক সুরক্ষা মোট: ১টি ফোল্ডার · ১৪টি ফাইল (+১টি index.ts) · ১৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#747** (`networking/subdomain-router.ts`): ২৬৪টি ভাষা ও এন্টারপ্রাইজ সাবডোমেন রাউটার।
+- **#748** (`networking/local-gateway-router.js`): আঞ্চলিক পেমেন্ট ও ট্রাফিক গেটওয়ে রাউটার।
+- **#749** (`networking/emergency-relocation.js`): সার্ভার অঞ্চলে সমস্যা হলে বিকল্প নোডে ট্রাফিক সরানোর রাউটার।
+- **#750** (`networking/api-rotator.js`): থার্ড-পার্টি এপিআই রিকোয়েস্ট রোটেশন মডিউল।
+- **#751** (`networking/api-router-cache.ts`): এপিআই রেসপন্স ক্যাশিং ইঞ্জিন।
+- **#752** (`networking/ip-masker.ts`): ইউজারের আইপি গোপনীয়তা রক্ষাকারী মডিউল।
+- **#753** (`networking/proxy-balancer.ts`): ইনবাউন্ড ট্রাফিক লোড ব্যালেন্সার।
+- **#754** (`networking/proxy-rotator.ts`): নেটওয়ার্ক প্রক্সি রোটেশন ম্যানেজার।
+- **#755** (`networking/anon-node-router.ts`): নিরাপদ প্রাইভেসি নোড রাউটার।
+- **#756** (`networking/shadow-ingress.ts`): ব্যাকএন্ড ইনগ্রেস গেটওয়ে ফিল্টার।
+- **#757** (`networking/omega-sub-gateway.ts`): সাব-সিস্টেম কমিউনিকেশন গেটওয়ে।
+- **#758** (`networking/vercel-gatekeeper.ts`): এজ নেটওয়ার্ক ফায়ারওয়াল গেটকিপার।
+- **#759** (`networking/vortex-gatekeeper.ts`): ইনবাউন্ড ট্রাফিক ইন্টারসেপ্টর।
+- **#760** (`networking/ghost-vpn-logic.js`): এনক্রিপ্টেড টানেলিং ও নেটওয়ার্ক রাউটিং ইউটিলিটি। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৬ │ src/infrastructure/ কাজ: মনিটরিং, ক্যাশ, স্টোরেজ, লগ ও সার্ভার সহনশীলতা মোট: ১টি ফোল্ডার · ১৮টি ফাইল (+১টি index.ts) · ৩০টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#761** (`infrastructure/system-monitoring.ts`): ওয়েবসাইটের সব সার্ভার, সার্চ ইঞ্জিন ও পেমেন্ট গেটওয়ে সচল থাকার লাইভ স্ট্যাটাস বোর্ড (System Status Page)
+- **#762** (`infrastructure/system-monitoring.ts`): অ্যাডমিন ও সিস্টেমের গুরুত্বপূর্ণ পরিবর্তনের অপরিবর্তনীয় অডিট লগ (Immutable Audit Log)
+- **#763** (`infrastructure/system-monitoring.ts`): কোনো ইউজারের ব্রাউজারে ত্রুটি দেখা দিলে তা স্বয়ংক্রিয়ভাবে শনাক্ত করে লগ রাখা (Client Error Reporter)
+- **#764** (`infrastructure/system-monitoring.ts`): পেমেন্ট গেটওয়ে থেকে আসা প্রতিটি নিশ্চিতকরণ বার্তার নির্ভুল রেকর্ড (Payment Webhook Log)
+- **#765** (`infrastructure/system-monitoring.ts`): অ্যাপের বর্তমান ভার্সন নম্বর ও সর্বশেষ আপডেটের তারিখ দেখা (Release Version & Build Info)
+- **#766** (`infrastructure/system-monitoring.ts`): ইউজাররা যেসব বিষয়ে সার্চ করে ফলাফল পাচ্ছে না তা অ্যাডমিনকে জানানো (Search Zero- Result Alert)
+- **#767** (`infrastructure/system-monitoring.ts`): সার্ভারের ডেটাবেজ সংযোগের গতি ও সুস্থতা পরীক্ষা করা (Database Health Check)
+- **#768** (`infrastructure/system-monitoring.ts`): পুরো প্ল্যাটফর্মের সামগ্রিক কার্যকারিতা ও নির্ভরযোগ্যতার লাইভ ব্যাজ (Ecosystem Health Badge)
+- **#769** (`infrastructure/edge-failover.ts`): কোনো একটি সার্ভার অঞ্চলে সমস্যা হলে স্বয়ংক্রিয়ভাবে নিকটতম অন্য সার্ভার থেকে ১ সেকেন্ডের কম সময়ে সাইট চালু রাখা (Multi-Region Edge Failover)
+- **#770** (`infrastructure/storage-cache.ts`): প্রোফাইল ছবি সুন্দরভাবে ক্রপ ও কম্প্রেস করে নিরাপদে আপলোড করা (User Avatar Uploader)
+- **#771** (`infrastructure/storage-cache.ts`): ইউজারের সেভ করা অফলাইন রিপোর্ট, নোট ও ফাইল কতটুকু জায়গা নিয়েছে তার হিসাব (Storage Quota Meter)
+- **#772** (`infrastructure/storage-cache.ts`): শুধু পুরানো ছবি নাকি অফলাইন আর্টিকেল মুছবেন তা বেছে পরিষ্কার করার টুল (Selective Cache Cleanup)
+- **#773** (`infrastructure/storage-cache.ts`): ইন্টারনেট ফিরে এলে অফলাইনে লেখা নোট ও বুকমার্ক ক্লাউডে সিঙ্ক করা (Multi-Device Cloud Sync Queue)
+- **#774** (`infrastructure/storage-cache.ts`): ডেস্কটপ অ্যাপে ইউজারের সব নোট ও হাইলাইট স্বয়ংক্রিয়ভাবে কম্পিউটারের লোকাল ফোল্ডারে সেভ হওয়া (Local Markdown Auto-Backup)
+- **#775** (`infrastructure/storage-cache.ts`): কোন রিপোর্ট বা অডিও ফাইল ব্রাউজারে কত মেগাবাইট জায়গা নিয়েছে তা আলাদাভাবে দেখে ডিলিট করা (Storage Cache Inspector)
+- **#776** (`infrastructure/redis-rate-cache.ts`): হঠাৎ হাজার হাজার ভিজিটর এলে যেন সার্ভার স্লো না হয়, সেজন্য বারবার চাওয়া ডেটাগুলো মিলিসেকেন্ডে ক্যাশ থেকে দেখানো (Upstash Redis)।
+- **#777** (`infrastructure/realtime-event-stream.ts`): কোনো নতুন আর্টিকেল পাবলিশ হলে বা ওয়ালেটে ক্রেডিট যোগ হলে ইউজারকে পেজ রিফ্রেশ না করিয়েই সাথে সাথে স্ক্রিনে লাইভ আপডেট দেখানো।
+- **#778** (`infrastructure/graceful-shutdown-handler.ts`): সার্ভার রিস্টার্ট বা আপডেট হওয়ার সময় চলমান পেমেন্ট বা ডেটাবেজ লেখা শেষ না হওয়া পর্যন্ত নিরাপদে অপেক্ষা করা।
+- **#779** (`infrastructure/custom-domain-ssl-provisioner.ts`): এন্টারপ্রাইজ ক্লায়েন্টরা তাদের নিজস্ব ডোমেইন (https://company.com) যুক্ত করলে স্বয়ংক্রিয়ভাবে ফ্রি SSL সার্টিফিকেট চালু করা।
+- **#780** (`infrastructure/file-uploader.ts`): ইউজারের প্রোফাইল ছবি, সার্টিফিকেট এবং PDF ফাইল ক্লাউডে (Cloudflare R2 / AWS S3) নিরাপদে আপলোড ও ডাউনলোড করা।
+- **#781** (`infrastructure/image-cdn-optimizer.ts`): সব ছবি ও থাম্বনেইল স্বয়ংক্রিয়ভাবে আধুনিক WebP / AVIF ফরম্যাটে ছোট করে লোড করা, যাতে স্লো ইন্টারনেটেও পেজ ১ সেকেন্ডে খোলে।
+- **#782** (`infrastructure/distributed-tracing.ts`): ওয়েবসাইটের কোন বাটন বা API রিকোয়েস্ট কত মিলিসেকেন্ড সময় নিচ্ছে তা রিয়েল-টাইমে মেপে স্লো অংশ খুঁজে বের করা (OpenTelemetry)।
+- **#783** (`infrastructure/dead-letter-queue.ts`): নেটওয়ার্ক সমস্যার কারণে কোনো ইমেইল, ওয়েবহুক বা ক্রেডিট আপডেট আটকে গেলে সেটি হারিয়ে না ফেলে আলাদা নিরাপদ কিউতে রেখে পুনরায় সম্পন্ন করা।
+- **#784** (`infrastructure/multi-tenant-db.ts`): মাল্টি-টেন্যান্ট ডেটাবেজ কানেকশন ও ডেটা আইসোলেশন ম্যানেজার।
+- **#785** (`infrastructure/immutable-ledger.ts`): অপরিবর্তনীয় লেনদেন ও অডিট খাতা।
+- **#786** (`infrastructure/payload-buffer.ts`): বিভিন্ন চ্যানেলের ডেটা বাফারিং ও কিউ ম্যানেজার।
+- **#787** (`infrastructure/quota-manager.ts`): এপিআই ও রিসোর্স ব্যবহারের কোটা নিয়ন্ত্রক।
+- **#788** (`infrastructure/system-logs.ts`): সিস্টেমের কার্যক্রম ও এরর লগ সংরক্ষণকারী।
+- **#789** (`infrastructure/node-validator.ts`): সার্ভার নোড ও ইনবাউন্ড ডেটা টাইপ ভ্যালিডেটর ।
+- **#790** (`infrastructure/proxy-image-cache.ts`): AI দিয়ে তৈরি করা থাম্বনেইল ছবিগুলোর লিংক ও ফাইল ক্যাশ করে রাখা, যাতে ইউজারদের স্ক্রিনে ছবিগুলো দ্রুত লোড হয়। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৭ │ src/database/ কাজ: ডেটাবেজ স্কিমা, সিড, মাইগ্রেশন ও কানেকশন পুল মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৫টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#791** (`database/schema.ts`): ইউজার অ্যাকাউন্ট, ওয়ালেট ক্রেডিট, ফ্রোজেন রোলওভার ব্যালেন্স, কেনা রিপোর্ট, বুকমার্ক এবং লেনদেনের আসল ডেটাবেজ টেবিল নকশা (Prisma বা Drizzle স্কিমা)।
+- **#792** (`database/schema.ts`): এটি ছাড়া ইউজার পেজ রিফ্রেশ করলে বা অন্য ডিভাইস থেকে লগইন করলে তার কেনা ক্রেডিট ও নোট স্থায়ীভাবে সেভ থাকবে না।
+- **#793** (`database/seed.ts`): প্রথমবার সার্ভার বা নতুন ডেটাবেজ চালু হলে আপনার src/content-data/ ফোল্ডারের ৪৯টি ফাইলের শিরোনাম, ক্যাটাগরি ও মেটাডেটা স্বয়ংক্রিয়ভাবে ডেটাবেজে লোড করার প্রাথমিক স্ক্রিপ্ট।
+- **#794** (`database/migrations.ts`): ভবিষ্যতে নতুন কোনো ফিচারের জন্য ডেটাবেজে নতুন টেবিল বা কলাম যোগ করলে, পুরনো ইউজারদের কোনো ডেটা নষ্ট না করে নিরাপদে ডেটাবেজ আপডেট করার সিস্টেম।
+- **#795** (`database/query-connection-pooler.ts`): একসাথে ১০,০০০ বা তার বেশি ইউজার ওয়েবসাইটে ঢুকলেও যেন ডেটাবেজ হ্যাং বা ক্র্যাশ না করে, সেজন্য সংযোগগুলোকে লাইনে সাজিয়ে দ্রুত প্রসেস করার কানেকশন পুলিং ইঞ্জিন। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর জ ▸ প্রজেক্ট-রুট ও সহায়ক ফাইল ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৮ │ public/ কাজ: পাবলিক স্ট্যাটিক ফাইল (প্রজেক্টের রুটে) মোট: ১টি ফোল্ডার · ১টি ফাইল · ১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#801** (`_unassigned/arbitrage-weapons.ts`): অমীমাংসিত টুল ডেটা ফাইল ।
+- **#802** (`_unassigned/ambient-audio-engine.js`): ব্যাকগ্রাউন্ড অ্যাম্বিয়েন্ট সাউন্ড ইঞ্জিন।
+- **#803** (`_unassigned/brainwave-sync.ts`): অডিও ফ্রিকোয়েন্সি ও পালস সিনক্রোনাইজার।
+- **#804** (`_unassigned/crypto-signal-ai.py`): পাইথন ক্রিপ্টো মার্কেট বিশ্লেষণ স্ক্রিপ্ট।
+- **#805** (`_unassigned/engagement-ghost.ts`): পুরনো অটো-এনগেজমেন্ট স্ক্রিপ্ট।
+- **#806** (`_unassigned/fleet-commander.ts`): সার্ভার কন্টেইনার অর্কেস্ট্রেটর।
+- **#807** (`_unassigned/influence-grid.json`): পুরনো ডেমোগ্রাফিক গ্রিড ডেটা।
+- **#808** (`_unassigned/mass-psychology-hack.ts`): পুরনো ট্রেন্ড সেন্টিমেন্ট স্ক্রিপ্ট।
+- **#809** (`_unassigned/meditation-matrix.tsx`): রিল্যাক্সিং অ্যানিমেশন ক্যানভাস।
+- **#810** (`_unassigned/offshore-setup-logic.ts`): পুরনো কর্পোরেট স্ট্রাকচার লজিক।
+- **#811** (`_unassigned/omega-point-logic.js`): পুরনো থ্রেড কোঅর্ডিনেটর স্ক্রিপ্ট।
+- **#812** (`_unassigned/ops-payload.ts`): পুরনো অপারেশনাল পেলোড ডেটা।
+- **#813** (`_unassigned/persuading-logic.ts`): পুরনো কন্টেন্ট অপ্টিমাইজেশন স্ক্রিপ্ট।
+- **#814** (`_unassigned/saas-builder-core.ts`): পুরনো SaaS বিল্ডার লজিক।
+- **#815** (`_unassigned/shadow-crawl-parasite.js`): পুরনো ওয়েব স্ক্র্যাপার ।
+- **#816** (`_unassigned/shadow-influencer-network.ts`): পুরনো সোশ্যাল নেটওয়ার্ক স্ক্রিপ্ট।
+- **#817** (`_unassigned/solomon-architect.js`): পুরনো ডিসিশন ট্রি লজিক।
+- **#818** (`_unassigned/stealth-post-bot.ts`): পুরনো অটো-পোস্টিং স্ক্রিপ্ট।
+- **#819** (`_unassigned/truth-verifier-v3.js`): পুরনো ফ্যাক্ট-চেকিং স্ক্রিপ্ট।
+- **#820** (`_unassigned/vextony-final-command.js`): পুরনো সিস্টেম ক্লিনআপ স্ক্রিপ্ট । ████████████████████████████████████████████████████████████████████████████████████████████████████ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ████████████████████████████████████████████████████████████████████████████████████████████████████

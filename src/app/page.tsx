@@ -1,6 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
-import DynamicButtonGrid from "../features/app-shell/components/main-grid";
+import DynamicButtonGrid from "../content-hub/catalog/dynamic-button-grid";
 
 // ============================================================================
 // VEXTONY SOVEREIGN ROOT VIEW (HOMEPAGE ENTRY)

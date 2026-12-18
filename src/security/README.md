@@ -1,0 +1,136 @@
+# `src/security/`
+
+## Responsibility
+
+- English: Authentication, permissions, privacy, and protective controls.
+- বাংলা: প্রমাণীকরণ, অনুমতি, গোপনীয়তা ও সুরক্ষা নিয়ন্ত্রণ।
+
+## Planned files
+
+- `src/security/access-permissions.ts` — implemented source present; #671, #672, #673, #674, #675
+- `src/security/account-recovery-guardian.ts` — planned; implementation not created; #685
+- `src/security/admin-guard.ts` — planned; implementation not created; #686
+- `src/security/advanced-encryption.ts` — implemented source present; #701
+- `src/security/audit-trail-logger.ts` — planned; implementation not created; #687
+- `src/security/bot-moderation.ts` — planned; implementation not created; #676, #677, #678, #679, #680, #681
+- `src/security/brute-force-lock.ts` — implemented source present; #697
+- `src/security/commit-integrity-check.ts` — implemented source present; #703
+- `src/security/ddos-mitigator.ts` — implemented source present; #708
+- `src/security/deception-detector.ts` — implemented source present; #715
+- `src/security/defense-firewall.ts` — implemented source present; #710
+- `src/security/digital-identity-shield.ts` — implemented source present; #698
+- `src/security/emergency-kill-switch.js` — implemented source present; #700
+- `src/security/encryption-core.ts` — implemented source present; #702
+- `src/security/enterprise-sso-saml.ts` — planned; implementation not created; #684
+- `src/security/google-one-tap-login.ts` — planned; implementation not created; #682
+- `src/security/honeypot-bot-trap.ts` — implemented source present; #713
+- `src/security/hybrid-auth-router.ts` — implemented source present; #690
+- `src/security/index.ts` — planned; implementation not created
+- `src/security/interlock-trigger.ts` — implemented source present; #705
+- `src/security/intrusion-alert-system.js` — implemented source present; #699
+- `src/security/jwt-shield.ts` — implemented source present; #693
+- `src/security/login-auth.ts` — implemented source present at `src/security/login-auth.js`; #635, #636, #637, #638, #639, #640, #641, #642
+- `src/security/login-protection.ts` — planned; implementation not created; #654, #655, #656, #657
+- `src/security/malicious-payload-parser.ts` — implemented source present; #714
+- `src/security/multi-account-keys.ts` — planned; implementation not created; #643, #644, #645
+- `src/security/payload-deep-scan.ts` — implemented source present; #704
+- `src/security/payment-security-shield.ts` — implemented source present; #712
+- `src/security/privacy-controls.ts` — planned; implementation not created; #658, #659, #660, #661, #662, #663, #664, #665
+- `src/security/prompt-injection-sanitizer.ts` — planned; implementation not created; #688
+- `src/security/rate-limiter-interceptor.ts` — implemented source present; #707
+- `src/security/session-auth-store.ts` — planned; implementation not created; #691
+- `src/security/session-provider.tsx` — planned; implementation not created; #683
+- `src/security/spam-immunity-guard.ts` — implemented source present; #709
+- `src/security/threat-analyzer.ts` — implemented source present; #711
+- `src/security/two-factor-devices.ts` — planned; implementation not created; #646, #647, #648, #649, #650, #651, #652, #653
+- `src/security/vault-access-guard.ts` — implemented source present; #692
+- `src/security/vault-lock.ts` — implemented source present; #694
+- `src/security/volatile-session-timer.ts` — implemented source present; #706
+- `src/security/webhook-replay-guard.ts` — planned; implementation not created; #689
+- `src/security/zero-log-privacy.ts` — planned; implementation not created; #666, #667, #668, #669, #670
+- `src/security/zero-trust-sentinel.ts` — implemented source present; #695
+- `src/security/zkp-identity-core.ts` — implemented source present; #696
+
+## Blueprint features
+
+- **#635** (`login-auth.ts`): ইমেইল ও পাসওয়ার্ড দিয়ে পরিচ্ছন্ন লগইন ও সাইন-আপ ফর্ম
+- **#636** (`login-auth.ts`): Google অ্যাকাউন্ট দিয়ে ১-ক্লিকে নিরাপদ সাইন-ইন
+- **#637** (`login-auth.ts`): Apple ID দিয়ে ১-ক্লিকে নিরাপদ সাইন-ইন
+- **#638** (`login-auth.ts`): ফোনের ফিঙ্গারপ্রিন্ট বা ফেস-আইডি (Passkeys) দিয়ে পাসওয়ার্ড ছাড়া লগইন
+- **#639** (`login-auth.ts`): পাসওয়ার্ড ভুলে গেলে রিকভারি ইমেইল বা ফোনের মাধ্যমে রিসেট করা
+- **#640** (`login-auth.ts`): নতুন অ্যাকাউন্ট খোলার সময় ইমেইল ভেরিফিকেশন ওটিপি (OTP)
+- **#641** (`login-auth.ts`): লগইন ফর্মে বট ও স্প্যাম আক্রমণ ঠেকানোর সিকিউরিটি চেক
+- **#642** (`login-auth.ts`): ব্রাউজারের বিল্ট-ইন পাসওয়ার্ড ম্যানেজার অটো-ফিল সাপোর্ট
+- **#643** (`multi-account-keys.ts`): ব্যক্তিগত ও প্রাতিষ্ঠানিক অ্যাকাউন্টের মধ্যে লগআউট না করেই পরিবর্তন (Multi-Account Switcher)
+- **#644** (`multi-account-keys.ts`): নিজের ব্যক্তিগত ডিভাইসে ৩০ দিন বারবার 2FA কোড না চাওয়ার নিরাপদ সুবিধা (Trusted Device)
+- **#645** (`multi-account-keys.ts`): ফিজিক্যাল ইউএসবি সিকিউরিটি কী (YubiKey / FIDO2) দিয়ে লগইন করার এন্টারপ্রাইজ সুবিধা
+- **#646** (`two-factor-devices.ts`): ২-ধাপ ভেরিফিকেশন (2FA) অন/অফ সুইচ
+- **#647** (`two-factor-devices.ts`): Google Authenticator বা যেকোনো অথেনটিকেটর অ্যাপ কোড সেটআপ
+- **#648** (`two-factor-devices.ts`): জরুরি অবস্থায় লগইনের জন্য ১০টি ওয়ান-টাইম ব্যাকআপ কোড (Backup Codes)
+- **#649** (`two-factor-devices.ts`): ফোনে নোটিফিকেশন পাঠিয়ে লগইন অ্যাপ্রুভাল (Login Prompt)
+- **#650** (`two-factor-devices.ts`): কোন কোন ফোন বা কম্পিউটারে অ্যাকাউন্ট লগইন আছে তা দেখা ও দূর থেকে লগআউট করা (Your Devices)
+- **#651** (`two-factor-devices.ts`): গত ২৮ দিনের লগইন, পাসওয়ার্ড পরিবর্তন ও নতুন ডিভাইস অ্যালার্ট লগ (Security Activity)
+- **#652** (`two-factor-devices.ts`): ক্ষতিকর ও ফিশিং লিংক থেকে বাড়তি সুরক্ষা (Enhanced Safe Browsing)
+- **#653** (`two-factor-devices.ts`): অ্যাকাউন্ট লক হয়ে গেলে ফেরত আনার প্রিন্টযোগ্য অফলাইন রিকভারি শিট
+- **#654** (`login-protection.ts`): কোন কোন এক্সটার্নাল অ্যাপ অ্যাকাউন্টের সাথে যুক্ত আছে তা দেখা ও বাতিল করা (Connected Apps Revoker)
+- **#655** (`login-protection.ts`): অচেনা কোনো দেশ থেকে লগইনের চেষ্টা হলে তাৎক্ষণিক ব্লক ও অ্যালার্ট (Country Login Blocker)
+- **#656** (`login-protection.ts`): কোনো API Key বা ব্যাকআপ কোড কপি করলে ৬০ সেকেন্ড পর ক্লিপবোর্ড থেকে তা স্বয়ংক্রিয়ভাবে মুছে যাওয়া
+- **#657** (`login-protection.ts`): অসম্ভব ভ্রমণ গতি (যেমন ১০ মিনিটে ঢাকা থেকে লন্ডন) শনাক্ত করে অ্যাকাউন্ট সুরক্ষিত রাখা (Geo-Velocity Alert)
+- **#658** (`privacy-controls.ts`): সার্চ ও পড়ার হিস্ট্রি অন/অফ রাখার নিয়ন্ত্রণ (Activity Controls)
+- **#659** (`privacy-controls.ts`): ৩ মাস বা ১৮ মাস পরপর পুরানো হিস্ট্রি স্বয়ংক্রিয়ভাবে মুছে যাওয়ার নিয়ম (Auto-Delete History)
+- **#660** (`privacy-controls.ts`): নিজের সব বুকমার্ক, নোট, কমেন্ট ও ওয়ালেট তথ্য এক ক্লিকে JSON/ZIP আকারে ডাউনলোড (Data Takeout)
+- **#661** (`privacy-controls.ts`): নির্দিষ্ট ডেটা বিভাগ বেছে নিয়ে ডাউনলোড করার চেকলিস্ট (Selective Data Export)
+- **#662** (`privacy-controls.ts`): ডিজিটাল শোকেস স্ক্রিনে কোন ধরনের স্পন্সর অফার দেখবেন তা নিয়ন্ত্রণ (Sponsor Preferences)
+- **#663** (`privacy-controls.ts`): দীর্ঘদিন অ্যাকাউন্ট বন্ধ থাকলে ডেটা কাকে হস্তান্তর বা মুছে ফেলা হবে তার সেটিংস (Inactive Account Manager)
+- **#664** (`privacy-controls.ts`): অ্যাকাউন্ট সাময়িক নিষ্ক্রিয় (Deactivate Account) করার অপশন
+- **#665** (`privacy-controls.ts`): স্থায়ীভাবে অ্যাকাউন্ট ও সব ব্যক্তিগত তথ্য মুছে ফেলার (Delete Account) নিরাপদ অপশন
+- **#666** (`zero-log-privacy.ts`): ব্রাউজারে কোনো কুকি জমা না রেখেই সাধারণ রিপোর্ট পড়া (Zero-Cookie Guest Mode)
+- **#667** (`zero-log-privacy.ts`): প্রতি ৬ মাস পরপর নিজের সব নোট ও বুকমার্ক ডাউনলোড করার রিমাইন্ডার
+- **#668** (`zero-log-privacy.ts`): ইউজার চাইলে যেকোনো ধরনের রিডিং অ্যানালিটিক্স সম্পূর্ণ বন্ধ রাখা (Telemetry Opt- Out)
+- **#669** (`zero-log-privacy.ts`): নিউজলেটার বা পার্টনার সার্ভিসে সাইন-আপ করার সময় আসল ইমেইল লুকিয়ে ছদ্ম ইমেইল তৈরি (Masked Email Relay)
+- **#670** (`zero-log-privacy.ts`): সার্চ বক্সে সংবেদনশীল কিছু খোঁজার সময় সার্ভারে কোনো সার্চ লগ না রাখার আলাদা মোড (Zero-Log Search)
+- **#671** (`access-permissions.ts`): সাধারণ ভিজিটর, রেজিস্টার্ড মেম্বার এবং টিম অ্যাডমিনের কাজের সীমা নির্ধারণ (RBAC)
+- **#672** (`access-permissions.ts`): ইউজার কোনো পেইড রিপোর্ট কিনেছে কি না তা যাচাই করে তাৎক্ষণিক অ্যাক্সেস দেওয়া (Entitlement Guard)
+- **#673** (`access-permissions.ts`): প্রতিটি পেজ ও এপিআই রিকোয়েস্টে ইউজারের সেশন নিরাপদ কি না তা পরীক্ষা করা (Session Validator)
+- **#674** (`access-permissions.ts`): ফ্রি ও পেইড জোনের মধ্যে স্পষ্ট অ্যাক্সেস বাউন্ডারি
+- **#675** (`access-permissions.ts`): নির্দিষ্ট সময় পর নিষ্ক্রিয় সেশন অটো-লক হওয়ার নিরাপত্তা (Idle Session Timeout)
+- **#676** (`bot-moderation.ts`): ফেক অ্যাকাউন্ট ও স্বয়ংক্রিয় স্প্যাম রিকোয়েস্ট আটকে দেওয়া (Rate Limiter & Bot Shield)
+- **#677** (`bot-moderation.ts`): পাঠকদের কমেন্টে অশালীন ভাষা বা ক্ষতিকর লিংক অটো-ফিল্টার করা (Comment Moderation)
+- **#678** (`bot-moderation.ts`): অবাঞ্ছিত ইউজারদের ব্লক ও আনব্লক করার তালিকা (Blocked Users List)
+- **#679** (`bot-moderation.ts`): সন্দেহজনক লগইন বা পেমেন্ট আচরণ শনাক্তকরণ (Fraud Detection)
+- **#680** (`bot-moderation.ts`): স্প্যাম লিংক বা ক্ষতিকর ফাইল আপলোড ব্লকিং
+- **#681** (`bot-moderation.ts`): রিপোর্ট করা কমেন্ট বা ইউজারের রিভিউ কিউ
+- **#682** (`google-one-tap-login.ts`): ওয়েবসাইটে ঢোকার ২ সেকেন্ডের মধ্যে ওপরের ডান কোণায় গুগলের ছোট পপ-আপ এনে কোনো ফর্ম ছাড়াই ১ ক্লিকে ইউজার লগইন করানোর UI ফিচার।
+- **#683** (`session-provider.tsx`): পুরো ওয়েবসাইটে ইউজার লগইন আছে কি না এবং তার বর্তমান ক্রেডিট ব্যালেন্স কত তা নিরাপদে সরবরাহ করার প্রোভাইডার।
+- **#684** (`enterprise-sso-saml.ts`): বড় কোম্পানি বা বিশ্ববিদ্যালয় তাদের নিজস্ব অফিসিয়াল লগইন (SSO / SAML 2.0) দিয়ে আপনার সাইটে ঢোকার এন্টারপ্রাইজ সুবিধা।
+- **#685** (`account-recovery-guardian.ts`): ইউজার পাসওয়ার্ড, ফোন ও ব্যাকআপ কোড সব হারিয়ে ফেললেও আইডি কার্ড বা ট্রাস্টেড কন্টাক্টের মাধ্যমে নিরাপদে অ্যাকাউন্ট ফেরত পাওয়ার সিস্টেম।
+- **#686** (`admin-guard.ts`): সাধারণ কোনো ইউজার যেন URL টাইপ করেও /admin বা পেইড জোনের ভেতরে ঢুকতে না পারে তার সার্ভার-সাইড গার্ড।
+- **#687** (`audit-trail-logger.ts`): অ্যাডমিন প্যানেলে কেউ কোনো সেটিংস, ক্রেডিট বা দাম বদলালে কে, কখন, কোন আইপি থেকে বদলেছে তার অপরিবর্তনীয় রেকর্ড রাখা।
+- **#688** (`prompt-injection-sanitizer.ts`): ইউজার বা হ্যাকাররা সার্চ বক্সে গোপন কমান্ড লিখে আপনার এআই-কে বিভ্রান্ত (Prompt Injection) করার চেষ্টা করলে তা ধরে ব্লক করা।
+- **#689** (`webhook-replay-guard.ts`): হ্যাকাররা যেন পুরনো পেমেন্ট সিগন্যাল নকল করে বারবার পাঠিয়ে ফ্রি ক্রেডিট নিতে না পারে, তার টাইমস্ট্যাম্প ভেরিফিকেশন গার্ড।
+- **#690** (`hybrid-auth-router.ts`): ফ্রি ও পেইড টায়ার অনুযায়ী ইউজার রাউটিং নিয়ন্ত্রক।
+- **#691** (`session-auth-store.ts`): লগইন সেশন ও টোকেন অবস্থা সংরক্ষণকারী মডিউল।
+- **#692** (`vault-access-guard.ts`): পেইড কন্টেন্ট ভল্টে অননুমোদিত প্রবেশ প্রতিরোধক গার্ড।
+- **#693** (`jwt-shield.ts`): ক্রিপ্টোগ্রাফিক JWT টোকেন সুরক্ষা ও যাচাইকারী শিল্ড।
+- **#694** (`vault-lock.ts`): সংবেদনশীল ডেটা ব্লক সুরক্ষা লক।
+- **#695** (`zero-trust-sentinel.ts`): প্রতিটি রিকোয়েস্ট যাচাইকারী জিরো-ট্রাস্ট নিরাপত্তা নীতি।
+- **#696** (`zkp-identity-core.ts`): গোপনীয়তা-সুরক্ষিত আইডেন্টিটি ভেরিফিকেশন ইঞ্জিন।
+- **#697** (`brute-force-lock.ts`): বারবার ভুল পাসওয়ার্ড দিলে অ্যাকাউন্ট সাময়িক লক করার সুরক্ষা।
+- **#698** (`digital-identity-shield.ts`): ইউজার প্রোফাইল ও পরিচয় চুরি প্রতিরোধক শিল্ড।
+- **#699** (`intrusion-alert-system.js`): সন্দেহজনক অনুপ্রবেশের চেষ্টা হলে তাৎক্ষণিক অ্যালার্ট লগ।
+- **#700** (`emergency-kill-switch.js`): জরুরি সাইবার আক্রমণের সময় সিস্টেম আইসোলেট করার সুইচ।
+- **#701** (`advanced-encryption.ts`): উচ্চস্তরের ডেটা এনক্রিপশন মডিউল।
+- **#702** (`encryption-core.ts`): পাসওয়ার্ড ও সংবেদনশীল তথ্যের মূল এনক্রিপশন লাইব্রেরি।
+- **#703** (`commit-integrity-check.ts`): কোড ও ডেটা পরিবর্তনের অখণ্ডতা যাচাইকারী।
+- **#704** (`payload-deep-scan.ts`): ইনপুট ডেটায় ক্ষতিকর কোড স্ক্যানার।
+- **#705** (`interlock-trigger.ts`): নিরাপত্তা লঙ্ঘন হলে স্বয়ংক্রিয় লক ট্রিগার।
+- **#706** (`volatile-session-timer.ts`): মেয়াদোত্তীর্ণ অস্থায়ী সেশন স্বয়ংক্রিয়ভাবে মুছে ফেলার টাইমার।
+- **#707** (`rate-limiter-interceptor.ts`): অতিরিক্ত রিকোয়েস্ট ও স্প্যাম ট্রাফিক নিয়ন্ত্রক।
+- **#708** (`ddos-mitigator.ts`): একসাথে আসা ভুয়া ট্রাফিক আক্রমণ প্রতিরোধক ফিল্টার।
+- **#709** (`spam-immunity-guard.ts`): সার্চ ও ফর্ম সাবমিশনে স্প্যাম প্রতিরোধক।
+- **#710** (`defense-firewall.ts`): ওয়েব অ্যাপ্লিকেশন ফায়ারওয়াল রুলস ইঞ্জিন।
+- **#711** (`threat-analyzer.ts`): সন্দেহজনক ট্রাফিক আচরণ বিশ্লেষণকারী।
+- **#712** (`payment-security-shield.ts`): পেমেন্ট লেনদেনে জালিয়াতি প্রতিরোধক শিল্ড।
+- **#713** (`honeypot-bot-trap.ts`): ক্ষতিকর বট শনাক্ত করে ব্লক করার ফাঁদ।
+- **#714** (`malicious-payload-parser.ts`): ক্ষতিকর পেলোড স্যানিটাইজার।
+- **#715** (`deception-detector.ts`): ভুয়া তথ্য ও প্রতারণামূলক ইনপুট শনাক্তকারী। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৪ │ src/compliance/ কাজ: আইন, নীতিমালা, গোপনীয়তা ও নৈতিক নিয়ম মোট: ১টি ফোল্ডার · ১৩টি ফাইল (+১টি index.ts) · ৩১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────

@@ -8,9 +8,9 @@
 
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { GlobalSearchMagnet } from "@/features/search/services/search-engine";
-import { GlobalSearchBrain } from "@/features/search/services/query-engine";
-import { GlobalQuotaManager } from "@/infrastructure/api/quota-meter";
+import { GlobalSearchMagnet } from "@/content-hub/search/instant-search-client";
+import { GlobalSearchBrain } from "@/content-hub/search/instant-search";
+import { GlobalQuotaManager } from "@/infrastructure/quota-manager";
 
 export const runtime = "edge"; // Enforce strict Vercel Edge Runtime validation natively
 

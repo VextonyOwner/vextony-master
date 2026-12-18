@@ -1,0 +1,138 @@
+# `src/community-tools/`
+
+## Responsibility
+
+- English: Community, communications, support, organizations, and administration.
+- বাংলা: কমিউনিটি, যোগাযোগ, সহায়তা, প্রতিষ্ঠান ও প্রশাসনিক টুল।
+
+## Planned files
+
+- `src/community-tools/admin-console/admin-controls.ts` — planned; implementation not created; #420, #421, #422, #423, #424, #425, #426, #427
+- `src/community-tools/admin-console/index.ts` — planned; implementation not created
+- `src/community-tools/admin-console/maintenance-metrics.ts` — planned; implementation not created; #428, #429
+- `src/community-tools/admin-console/revenue-payout-ledger.ts` — planned; implementation not created; #430
+- `src/community-tools/community/index.ts` — planned; implementation not created
+- `src/community-tools/community/reader-comments.ts` — planned; implementation not created; #337, #338, #339, #340, #341, #342, #343
+- `src/community-tools/community/research-network.ts` — planned; implementation not created; #344, #345, #346, #347
+- `src/community-tools/help-center/index.ts` — planned; implementation not created
+- `src/community-tools/help-center/nps-feedback-survey.ts` — planned; implementation not created; #374
+- `src/community-tools/help-center/public-changelog-feed.ts` — planned; implementation not created; #373
+- `src/community-tools/help-center/support-tickets.ts` — planned; implementation not created; #367, #368, #369, #370, #371, #372
+- `src/community-tools/index.ts` — planned; implementation not created
+- `src/community-tools/messaging/direct-inbox.ts` — planned; implementation not created; #348, #349, #350
+- `src/community-tools/messaging/email-digests.ts` — planned; implementation not created; #354, #355, #356, #357, #358
+- `src/community-tools/messaging/index.ts` — planned; implementation not created
+- `src/community-tools/messaging/live-briefings.ts` — planned; implementation not created; #351, #352, #353
+- `src/community-tools/notifications/alert-center.ts` — planned; implementation not created; #359, #360, #361, #362, #363, #364, #365
+- `src/community-tools/notifications/index.ts` — planned; implementation not created
+- `src/community-tools/notifications/whatsapp-telegram-digest.ts` — planned; implementation not created; #366
+- `src/community-tools/organizations/client-crm.ts` — planned; implementation not created; #385, #386, #387, #388
+- `src/community-tools/organizations/editorial-team.ts` — planned; implementation not created; #389, #390, #391, #392
+- `src/community-tools/organizations/enterprise-domain.ts` — planned; implementation not created; #383, #384
+- `src/community-tools/organizations/events-calendar.ts` — planned; implementation not created; #397, #398, #399, #400
+- `src/community-tools/organizations/index.ts` — planned; implementation not created
+- `src/community-tools/organizations/research-projects.ts` — planned; implementation not created; #393, #394, #395, #396
+- `src/community-tools/organizations/team-workspace.ts` — planned; implementation not created; #375, #376, #377, #378, #379, #380, #381, #382
+- `src/community-tools/utilities/advanced-calculators.ts` — planned; implementation not created; #409, #410, #411, #412, #413
+- `src/community-tools/utilities/daily-calculators.ts` — planned; implementation not created; #401, #402, #403, #404, #405, #406, #407, #408
+- `src/community-tools/utilities/eye-wellbeing.ts` — planned; implementation not created; #414, #415, #416, #417
+- `src/community-tools/utilities/index.ts` — planned; implementation not created
+- `src/community-tools/utilities/programmatic-converter-pages.ts` — planned; implementation not created; #418
+- `src/community-tools/utilities/quantum-live-clock.tsx` — implemented source present; #419
+
+## Blueprint features
+
+- **#337** (`community/reader-comments.ts`): প্রতিটি রিপোর্টের নিচে পাঠকদের মতামত ও প্রশ্ন লেখার জায়গা (Moderated Comments)
+- **#338** (`community/reader-comments.ts`): যারা পেইড রিপোর্ট কিনেছে তাদের কমেন্টের পাশে বিশেষ বিশ্বাসযোগ্যতার ব্যাজ (Verified Reader Badge)
+- **#339** (`community/reader-comments.ts`): ইনস্ট্যান্ট রিঅ্যাকশন বাটন (Insightful, Well Researched, Helpful)
+- **#340** (`community/reader-comments.ts`): পাঠকরা নতুন কোন বিষয়ে রিপোর্ট চায় তার রিকোয়েস্ট ও ভোট (Upvote) বোর্ড
+- **#341** (`community/reader-comments.ts`): কমেন্টের নিচে পরিচ্ছন্ন আলোচনার থ্রেড (Nested Replies)
+- **#342** (`community/reader-comments.ts`): কোনো প্রশ্নের সবচেয়ে নির্ভরযোগ্য উত্তরটি আলোচনার সবার ওপরে পিন করে রাখা
+- **#343** (`community/reader-comments.ts`): বিশ্ববিদ্যালয়ের সহপাঠী বা সহকর্মীদের নিয়ে ছোট প্রাইভেট গ্রুপ তৈরি করে নির্দিষ্ট রিপোর্ট নিয়ে আলোচনা করা (Study Group Circles)
+- **#344** (`community/research-network.ts`): পছন্দের ইন্ডাস্ট্রি সেক্টর ফলো (Follow Sector) করে রাখা
+- **#345** (`community/research-network.ts`): রিপোর্ট প্রকাশক দলের সংক্ষিপ্ত পরিচয় ও প্রকাশিত কাজের তালিকা (Research Desk Card)
+- **#346** (`community/research-network.ts`): সহকর্মী বা ফলো করা গবেষকদের তালিকা (Saved Contacts)
+- **#347** (`community/research-network.ts`): কোনো গবেষক বা লেখকের রিপোর্ট কতজন পাঠক পড়েছেন এবং কতবার রেফারেন্স হিসেবে ব্যবহৃত হয়েছে তার স্বচ্ছ স্কোর ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#348** (`messaging/direct-inbox.ts`): টিম মেম্বার বা সাপোর্ট এজেন্টদের সাথে সরাসরি বার্তা আদান-প্রদানের ইনবক্স (Direct Inbox Drawer)
+- **#349** (`messaging/direct-inbox.ts`): নিরাপদে ডকুমেন্ট বা রিপোর্টের রেফারেন্স লিংক পাঠানো (Secure Reference Sharing)
+- **#350** (`messaging/direct-inbox.ts`): সহকর্মী বা টিম মেম্বারকে নির্দিষ্ট দিন ও সময়ে কোনো রিপোর্ট বা বার্তা পাঠানোর শিডিউল
+- **#351** (`messaging/live-briefings.ts`): বিশেষজ্ঞদের লাইভ আলোচনা বা ওয়েবিনারে অংশ নেওয়ার রুম (Live Briefing Room)
+- **#352** (`messaging/live-briefings.ts`): লাইভ সেশনে স্লাইড শেয়ার এবং রিয়েল-টাইম সাবটাইটেল দেখানো
+- **#353** (`messaging/live-briefings.ts`): নির্দিষ্ট কোনো বড় রিপোর্ট প্রকাশের পর পাঠক ও সম্পাদকদের সংক্ষিপ্ত লাইভ প্রশ্নোত্তর অডিও সেশন
+- **#354** (`messaging/email-digests.ts`): প্রতি সপ্তাহে ইউজারের পছন্দের সেক্টরের সেরা রিপোর্টগুলোর ইমেইল সংকলন (Weekly Digest)
+- **#355** (`messaging/email-digests.ts`): দৈনিক, সাপ্তাহিক নাকি মাসিক ইমেইল নেবেন তা বাছাই করার সুইচ (Digest Frequency)
+- **#356** (`messaging/email-digests.ts`): পেমেন্ট সফল হলে, পাসওয়ার্ড বদলালে বা নতুন ডিভাইসে লগইন হলে স্বয়ংক্রিয় রসিদ ইমেইল
+- **#357** (`messaging/email-digests.ts`): ইমেইলের নিচ থেকে বা সেটিংস থেকে যেকোনো নিউজলেটার এক ক্লিকে বন্ধ করা (One-Click Unsubscribe)
+- **#358** (`messaging/email-digests.ts`): জিমেইলের মতো user+research@domain.com ফরম্যাট সাপোর্ট (Email Alias) ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#359** (`notifications/alert-center.ts`): ওপরের বেল আইকনে ক্লিক করলে নতুন রিপোর্ট, অফার ও কমেন্ট রিপ্লাই দেখা (Notification Drawer)
+- **#360** (`notifications/alert-center.ts`): ফোন বা কম্পিউটারের লক-স্ক্রিনে জরুরি আপডেট পাঠানোর অনুমতি নিয়ন্ত্রণ (Push Alerts)
+- **#361** (`notifications/alert-center.ts`): কোন ধরনের নোটিফিকেশন চালু থাকবে আর কোনটি বন্ধ থাকবে তার সুইচ (Alert Preferences)
+- **#362** (`notifications/alert-center.ts`): এক ক্লিকে সব পুরানো নোটিফিকেশন পরিষ্কার করা (Mark All as Read)
+- **#363** (`notifications/alert-center.ts`): রাতের বেলা বা কাজের সময় সব নোটিফিকেশন নীরব রাখার সময়সূচি (Quiet Hours / Do Not Disturb)
+- **#364** (`notifications/alert-center.ts`): নিউজলেটার সাবস্ক্রাইব করার আগেই নমুনা ইমেইল দেখে নেওয়া (Digest Preview)
+- **#365** (`notifications/alert-center.ts`): কোনো অর্থনৈতিক সূচক বা মুদ্রার বিনিময় হার নির্দিষ্ট সীমায় পৌঁছালে তাৎক্ষণিক অ্যালার্ট পাঠানো
+- **#366** (`notifications/whatsapp-telegram-digest.ts`): শুধু ইমেইলের ওপর নির্ভর না করে, ইউজার চাইলে তার হোয়াটসঅ্যাপ বা টেলিগ্রামে প্রতি শুক্রবার সেরা ১টি রিপোর্ট বা বাজারের আপডেট পাওয়ার অপশন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#367** (`help-center/support-tickets.ts`): সরাসরি সাপোর্ট টিম বা প্রাতিষ্ঠানিক ডেস্কে বার্তা পাঠানোর ফর্ম (Support Form)
+- **#368** (`help-center/support-tickets.ts`): পাঠানো সাপোর্ট অনুরোধের বর্তমান অবস্থা (Open, In Progress, Resolved) দেখা (Ticket Tracker)
+- **#369** (`help-center/support-tickets.ts`): কোনো রিপোর্টে তথ্যের ভুল বা বানান চোখে পড়লে নির্দিষ্ট লাইন সিলেক্ট করে রিপোর্ট করা (Fact-Check Reporter)
+- **#370** (`help-center/support-tickets.ts`): সমস্যার স্ক্রিনশট সরাসরি সাপোর্ট টিকিটে যুক্ত করে পাঠানো
+- **#371** (`help-center/support-tickets.ts`): প্রাতিষ্ঠানিক ও টিম অ্যাকাউন্টের জন্য দ্রুত সাপোর্ট চ্যানেল (Priority Queue)
+- **#372** (`help-center/support-tickets.ts`): সাপোর্ট টিকিট পাঠানোর সময় ইউজারের ব্রাউজার ও ডিভাইসের তথ্য যুক্ত হয়ে দ্রুত সমস্যার সমাধান
+- **#373** (`help-center/public-changelog-feed.ts`): সাইটে প্রতি সপ্তাহে নতুন যেসব টুলস, কোর্স বা আর্টিকেল যোগ হচ্ছে, তার পরিচ্ছন্ন পাবলিক আপডেট পেজ (/changelog)।
+- **#374** (`help-center/nps-feedback-survey.ts`): নিয়মিত পাঠকদের স্ক্রিনের কোণায় ১-ক্লিকের ছোট রেটিং (১ থেকে ১০) এবং মতামত নেওয়ার ভাসমান কার্ড। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#375** (`organizations/team-workspace.ts`): কোম্পানি, বিশ্ববিদ্যালয় বা গবেষণা দলের জন্য আলাদা শেয়ার্ড ওয়ার্কস্পেস
+- **#376** (`organizations/team-workspace.ts`): প্রতিষ্ঠানের সদস্যদের ইমেইল দিয়ে আমন্ত্রণ জানানো ও আসন সংখ্যা নিয়ন্ত্রণ (Team Seat Manager)
+- **#377** (`organizations/team-workspace.ts`): সদস্যদের জন্য Admin, Editor, Researcher, বা Viewer রোল নির্ধারণ
+- **#378** (`organizations/team-workspace.ts`): পুরো টিমের কেনা পেইড রিপোর্টগুলো একসাথে শেয়ার করে পড়ার লাইব্রেরি
+- **#379** (`organizations/team-workspace.ts`): পুরো প্রতিষ্ঠানের ক্রেডিট ও ইনভয়েস একটি অ্যাকাউন্ট থেকে পরিচালনা (Centralized Billing)
+- **#380** (`organizations/team-workspace.ts`): প্রতিষ্ঠানের নিজস্ব ইমেইল ডোমেইন (@company.com) যাচাই করে অটো-জয়েন চালু করা
+- **#381** (`organizations/team-workspace.ts`): প্রতিষ্ঠানের অ্যাডমিন কর্তৃক প্রতিটি সদস্যের জন্য মাসিক ক্রেডিট সীমা নির্ধারণ
+- **#382** (`organizations/team-workspace.ts`): এন্টারপ্রাইজ টিম ওয়ার্কস্পেসের ওপরে প্রতিষ্ঠানের নিজস্ব লোগো যুক্ত করা
+- **#383** (`organizations/enterprise-domain.ts`): প্রতিষ্ঠানের কোন বিভাগে কোন বিষয়গুলো বেশি পড়া হচ্ছে তার সংক্ষিপ্ত পরিসংখ্যান
+- **#384** (`organizations/enterprise-domain.ts`): বড় প্রতিষ্ঠানগুলো চাইলে তাদের নিজস্ব সাবডোমেনে (https://company.com) টিম ওয়ার্কস্পেস চালানো
+- **#385** (`organizations/client-crm.ts`): বড় কোম্পানি বা বিশ্ববিদ্যালয়ের প্রাতিষ্ঠানিক সাবস্ক্রিপশন অনুরোধ ব্যবস্থাপনা (Inquiry Pipeline)
+- **#386** (`organizations/client-crm.ts`): কর্পোরেট ক্লায়েন্টদের জন্য নির্দিষ্ট বিষয়ে বিশেষ গবেষণা রিপোর্টের অর্ডার ফর্ম
+- **#387** (`organizations/client-crm.ts`): প্রাতিষ্ঠানিক ক্লায়েন্টদের চাহিদা ও যোগাযোগের ইতিহাস সংরক্ষণ
+- **#388** (`organizations/client-crm.ts`): এন্টারপ্রাইজ ক্লায়েন্টদের জন্য নির্ধারিত প্রতিনিধির যোগাযোগ তথ্য (Account Manager Card)
+- **#389** (`organizations/editorial-team.ts`): স্বাধীন গবেষক, অর্থনীতিবিদ ও বিশ্লেষকদের যুক্ত হওয়ার আবেদন ফর্ম
+- **#390** (`organizations/editorial-team.ts`): প্রতিষ্ঠানের বিভাগভিত্তিক সম্পাদক ও গবেষণা প্যানেলের তালিকা (Editorial Roster)
+- **#391** (`organizations/editorial-team.ts`): সম্পাদক ও তথ্য যাচাইকারীদের একাডেমিক ও পেশাগত যোগ্যতার বিবরণ
+- **#392** (`organizations/editorial-team.ts`): অনুমোদিত গবেষকদের প্রকাশিত রিপোর্টের সম্মানী হিসাব (Royalty & Payout Tracker)
+- **#393** (`organizations/research-projects.ts`): দলগত গবেষণার কাজগুলো ধাপ অনুযায়ী (Drafting, Fact-Checking, Peer Review, Published) সাজানো কানবান বোর্ড
+- **#394** (`organizations/research-projects.ts`): নির্ধারিত সময়ের মধ্যে বড় রিপোর্ট বা প্রজেক্ট শেষ করার অগ্রগতি পরিমাপ
+- **#395** (`organizations/research-projects.ts`): টিম মেম্বারদের জন্য প্রয়োজনীয় রিপোর্ট পড়ার চেকলিস্ট ও ডেডলাইন
+- **#396** (`organizations/research-projects.ts`): প্রতিটি রিপোর্ট প্রকাশের আগে তথ্যসূত্র যাচাইয়ের বাধ্যতামূলক চেকলিস্ট
+- **#397** (`organizations/events-calendar.ts`): আসন্ন লাইভ ওয়েবিনার, রিসার্চ রিলিজ ও ইভেন্টের সময়সূচি (Upcoming Briefings Calendar)
+- **#398** (`organizations/events-calendar.ts`): যেকোনো ইভেন্ট সরাসরি Google Calendar, Apple Calendar বা Outlook-এ যোগ করা
+- **#399** (`organizations/events-calendar.ts`): ইউজারের পছন্দের সময়ে দৈনিক পঠন রিমাইন্ডার সেট করা
+- **#400** (`organizations/events-calendar.ts`): আন্তর্জাতিক ইভেন্টের সময় ইউজারের নিজস্ব শহরের সময়ে রূপান্তর করে দেখানো (Timezone Auto-Converter) ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#401** (`utilities/daily-calculators.ts`): সার্চ বারে যেকোনো অঙ্ক লিখলেই তাৎক্ষণিক উত্তর দেখানো (Instant Search Calculator)
+- **#402** (`utilities/daily-calculators.ts`): বিশ্বের ১৬০+ মুদ্রার বিনিময় হার হিসাব করার কনভার্টার (Live Currency Converter)
+- **#403** (`utilities/daily-calculators.ts`): দৈর্ঘ্য, ওজন, তাপমাত্রা, ক্ষেত্রফল ও ডেটা স্টোরেজ (MB/GB/TB) রূপান্তর (Unit Converter)
+- **#404** (`utilities/daily-calculators.ts`): নগদ অর্থ, স্বর্ণ, রৌপ্য ও ব্যবসার সম্পদ অনুযায়ী নিসাব ও যাকাত হিসাব করার নির্ভুল টুল (Zakat Calculator)
+- **#405** (`utilities/daily-calculators.ts`): সুদমুক্ত কিস্তি ও মুনাফা বণ্টনের স্বচ্ছ হিসাব ক্যালকুলেটর (Murabaha Installment Calculator)
+- **#406** (`utilities/daily-calculators.ts`): বিশ্বের প্রধান শহরগুলোর বর্তমান সময়, স্টপওয়াচ এবং কাজের ফোকাস টাইমার (World Clock & Timer)
+- **#407** (`utilities/daily-calculators.ts`): ইংরেজি এবং হিজরি তারিখের মধ্যে রূপান্তর ও গুরুত্বপূর্ণ দিন (Hijri Date Converter)
+- **#408** (`utilities/daily-calculators.ts`): যেকোনো লেখা পেস্ট করলে শব্দ সংখ্যা, অক্ষর এবং পড়তে কত মিনিট লাগবে তা বলে দেওয়া
+- **#409** (`utilities/advanced-calculators.ts`): বিভিন্ন সালের মুদ্রাস্ফীতি ও ক্রয়ক্ষমতার পরিবর্তন হিসাব করার ক্যালকুলেটর (Inflation Tool)
+- **#410** (`utilities/advanced-calculators.ts`): গবেষকদের জন্য গড়, স্ট্যান্ডার্ড ডেভিয়েশন ও পরিসংখ্যান হিসাব করার টুল (Statistical Calculator)
+- **#411** (`utilities/advanced-calculators.ts`): ব্যবসার বিনিয়োগ ও লাভ-ক্ষতির হিসাব করার ক্যালকুলেটর (ROI & Break-Even Calculator)
+- **#412** (`utilities/advanced-calculators.ts`): ঢাকা, লন্ডন, নিউ ইয়র্ক ও রিয়াদের অফিস সময়ের মিল খুঁজে বের করার টুল (Timezone Meeting Finder)
+- **#413** (`utilities/advanced-calculators.ts`): স্বর্ণ, নগদ অর্থ ও ব্যবসার সম্পদের বাৎসরিক নিসাব পূর্ণ হওয়ার তারিখ মনে করিয়ে দেওয়ার ক্যালেন্ডার (Zakat Portfolio Tracker)
+- **#414** (`utilities/eye-wellbeing.ts`): দীর্ঘক্ষণ স্ক্রিনে পড়ার পর ১ মিনিটের চোখের বিশ্রাম টাইমার ও শ্বাস-প্রশ্বাসের ব্যায়াম (20-20-20 Break Timer)
+- **#415** (`utilities/eye-wellbeing.ts`): রাতের বেলা স্ক্রিনের নীল আলো কমিয়ে চোখের সুরক্ষা নিশ্চিত করা (Warm Night Filter)
+- **#416** (`utilities/eye-wellbeing.ts`): ইউজার আজ কতক্ষণ পড়াশোনা করেছেন তার শান্ত ও সহায়ক পরিসংখ্যান (Screen-Time Summary)
+- **#417** (`utilities/eye-wellbeing.ts`): নির্ধারিত ঘুমের সময় হলে স্বয়ংক্রিয়ভাবে ডার্ক মোড ও নীরব নোটিফিকেশন চালু করা (Bedtime Reading Mode)
+- **#418** (`utilities/programmatic-converter-pages.ts`): একটি মাত্র কোড ফাইল দিয়ে হাজার হাজার নির্দিষ্ট সার্চ পেজ তৈরি করা (যেমন: "USD to BDT Today", "100 Gram Gold Zakat in Bangladesh", "SAR to BDT")।
+- **#419** (`utilities/quantum-live-clock.tsx`): হেডার ও ড্যাশবোর্ডে ইউজারের স্থানীয় সময় ও তারিখ নিখুঁতভাবে দেখানোর লাইভ ঘড়ি উইজেট। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#420** (`admin-console/admin-controls.ts`): ওয়েবসাইটের যেকোনো নতুন ফিচার বা সেকশন কোডে হাত না দিয়েই চালু বা বন্ধ করার সুইচ (Feature Toggle Console)
+- **#421** (`admin-console/admin-controls.ts`): নতুন রিপোর্ট, ফাইল বা সেক্টর যুক্ত ও হালনাগাদ করার অ্যাডমিন ড্যাশবোর্ড (Catalog Manager)
+- **#422** (`admin-console/admin-controls.ts`): শোকেস স্ক্রিনের স্লাইড, ছবি ও বাটন লিংক পরিবর্তন এবং সময়সূচি নির্ধারণ (Showcase Slide Manager)
+- **#423** (`admin-console/admin-controls.ts`): উৎসব বা বিশেষ ক্যাম্পেইনের জন্য ডিসকাউন্ট কুপন কোড ও মেয়াদ তৈরি (Promo & Coupon Generator)
+- **#424** (`admin-console/admin-controls.ts`): সব ইউজারের স্ক্রিনের ওপরে জরুরি নোটিশ বা অফার বার প্রকাশ করা (Announcement Publisher)
+- **#425** (`admin-console/admin-controls.ts`): পুরো প্ল্যাটফর্মের কনফিগারেশন ও ক্যাটালগের নিরাপদ ব্যাকআপ নেওয়া (System Backup Exporter)
+- **#426** (`admin-console/admin-controls.ts`): নতুন ফিচার প্রথমে ১০% ইউজার, পরে ১০০% ইউজারের জন্য চালু করার কন্ট্রোল (Gradual Rollout)
+- **#427** (`admin-console/admin-controls.ts`): একসাথে অনেকগুলো রিপোর্ট বা মেটাডেটা আপলোড করার অ্যাডমিন টুল (Bulk CSV/JSON Importer)
+- **#428** (`admin-console/maintenance-metrics.ts`): বিজ্ঞাপনদাতাদের জন্য গোপনীয়তা-সুরক্ষিত ভিউ ও ক্লিক রিপোর্ট (Sponsor Impression Counter)
+- **#429** (`admin-console/maintenance-metrics.ts`): সার্ভার আপগ্রেডের ২৪ ঘণ্টা আগে ইউজারদের জানিয়ে দেওয়ার পরিচ্ছন্ন নোটিশ (Maintenance Countdown Banner)
+- **#430** (`admin-console/revenue-payout-ledger.ts`): প্ল্যাটফর্মে যুক্ত হওয়া লেখক, গবেষক ও অ্যাফিলিয়েট পার্টনারদের প্রাপ্য টাকা স্বয়ংক্রিয়ভাবে হিসাব করে মাস শেষে পেমেন্ট পাঠানোর লেজার। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ঘ ▸ অ্যাপের কাঠামো ও ডিজাইন ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১০ │ src/ (রুট ফাইল) কাজ: src/-এর সরাসরি ফাইল মোট: ১টি ফোল্ডার · ১টি ফাইল · ১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────

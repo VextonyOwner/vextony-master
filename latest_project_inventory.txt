@@ -1,4 +1,4 @@
-TOTAL FILES: 353
+TOTAL FILES: 355
 ========================
 
 File: src/ai-missions/content-localization/index.ts
@@ -625,7 +625,10 @@ Imports: None
 File: src/hooks/README.md
 Imports: None
 
-File: src/infrastructure/edge-failover.js
+File: src/index.ts
+Imports: ./middleware
+
+File: src/infrastructure/edge-failover.ts
 Imports: None
 
 File: src/infrastructure/fleet-commander.ts
@@ -883,7 +886,7 @@ Imports: None
 File: src/security/jwt-shield.ts
 Imports: None
 
-File: src/security/login-auth.js
+File: src/security/login-auth.ts
 Imports: @/security/jwt-shield, @/security/zkp-identity-core
 
 File: src/security/malicious-payload-parser.ts
@@ -1017,6 +1020,9 @@ Imports: None
 
 File: src/_unassigned/engagement-ghost.ts
 Imports: None
+
+File: src/_unassigned/index.ts
+Imports: ./arbitrage-weapons, ./crypto-signal-ai, ./engagement-ghost, ./influence-grid, ./mass-psychology-hack, ./offshore-setup-logic, ./omega-point-logic, ./ops-payload, ./persuading-logic, ./saas-builder-core, ./shadow-crawl-parasite, ./shadow-influencer-network, ./solomon-architect, ./stealth-post-bot, ./vextony-final-command, ./viral-lab
 
 File: src/_unassigned/influence-grid.ts
 Imports: None

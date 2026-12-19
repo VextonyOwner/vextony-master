@@ -1,494 +1,941 @@
-TOTAL FILES: 186
+TOTAL FILES: 353
 ========================
 
+File: src/ai-missions/content-localization/index.ts
+Imports: None
+
+File: src/ai-missions/content-localization/README.md
+Imports: None
+
+File: src/ai-missions/data-media-feeds/index.ts
+Imports: None
+
+File: src/ai-missions/data-media-feeds/README.md
+Imports: None
+
+File: src/ai-missions/index.ts
+Imports: None
+
+File: src/ai-missions/README.md
+Imports: None
+
+File: src/ai-missions/security-compliance-ops/index.ts
+Imports: None
+
+File: src/ai-missions/security-compliance-ops/README.md
+Imports: None
+
+File: src/ai-missions/seo-growth-support/index.ts
+Imports: None
+
+File: src/ai-missions/seo-growth-support/README.md
+Imports: None
+
+File: src/app/about/README.md
+Imports: None
+
+File: src/app/api/auth/README.md
+Imports: None
+
+File: src/app/api/auth/[...nextauth]/README.md
+Imports: None
+
+File: src/app/api/cron/README.md
+Imports: None
+
 File: src/app/api/cron/route.ts
-Imports: next/server, next/server, @/infrastructure/api/quota-meter
+Imports: next/server, next/server, @/infrastructure/quota-manager
+
+File: src/app/api/health/README.md
+Imports: None
+
+File: src/app/api/README.md
+Imports: None
+
+File: src/app/api/search/README.md
+Imports: None
 
 File: src/app/api/search/route.ts
-Imports: next/server, next/server, @/features/search/services/search-engine, @/features/search/services/query-engine, @/infrastructure/api/quota-meter
+Imports: next/server, next/server, @/content-hub/search/instant-search-client, @/content-hub/search/instant-search, @/infrastructure/quota-manager
+
+File: src/app/api/webhooks/README.md
+Imports: None
+
+File: src/app/api/webhooks/sslcommerz/README.md
+Imports: None
+
+File: src/app/api/webhooks/stripe/README.md
+Imports: None
+
+File: src/app/app-shell.tsx
+Imports: react, ../types/content-library, ../commerce-growth/ads/digital-showcase-screen, ../content-hub/catalog/open-archive-panel, ../content-hub/catalog/executive-vault-panel, ../reading-studio/reader/article-reader, ../billing-wallet/wallet/wallet-dashboard
+
+File: src/app/contact/README.md
+Imports: None
 
 File: src/app/layout.tsx
 Imports: react, next
 
 File: src/app/page.tsx
-Imports: react, next, ../features/app-shell/components/main-grid
+Imports: react, next, ../content-hub/catalog/dynamic-button-grid
 
-File: src/features/account/services/membership-logic.js
-Imports: ../../billing/plan-comparison
-
-File: src/features/ads/components/digital-showcase.tsx
-Imports: react, ../../../types/content-library
-
-File: src/features/ads/services/ad-slot-manager.ts
+File: src/app/privacy-policy/README.md
 Imports: None
 
-File: src/features/analytics/services/intent-telemetry.ts
-Imports: events
-
-File: src/features/app-shell/components/application-layout.tsx
-Imports: react, ../../../types/content-library, ../../ads/components/digital-showcase, ../../content-catalog/components/vault-explorer, ../../content-catalog/components/executive-vault, ../../reader/components/article-reader, ../../wallet/wallet-dashboard
-
-File: src/features/app-shell/components/main-grid.tsx
-Imports: react, ./application-layout
-
-File: src/features/app-shell/services/app-state-hydrator.ts
+File: src/app/README.md
 Imports: None
 
-File: src/features/app-shell/services/button-registry.ts
+File: src/app/terms/README.md
 Imports: None
 
-File: src/features/audio/services/voice-clone-protection.ts
+File: src/app/trust-center/README.md
 Imports: None
 
-File: src/features/auth/services/brute-force-lock.ts
+File: src/billing-wallet/billing/decentralized-finance-audit.ts
 Imports: None
 
-File: src/features/auth/services/digital-identity-shield.ts
+File: src/billing-wallet/billing/fiat-inflation-tracker.ts
 Imports: None
 
-File: src/features/auth/services/zkp-core.ts
+File: src/billing-wallet/billing/global-tax-calculator.ts
+Imports: ../../content-hub/discovery/topic-vortex-engine
+
+File: src/billing-wallet/billing/halal-trade-validator.ts
 Imports: None
 
-File: src/features/automation/services/agent-constructor.ts
+File: src/billing-wallet/billing/index.ts
+Imports: ./pricing-catalog-config, ./plan-subscriptions, ./decentralized-finance-audit, ./halal-trade-validator, ./fiat-inflation-tracker, ./riba-detector-engine, ./shariah-banking-shield, ./global-tax-calculator
+
+File: src/billing-wallet/billing/plan-subscriptions.ts
+Imports: crypto, ./pricing-catalog-config, ../wallet/rollover-wallet-engine
+
+File: src/billing-wallet/billing/pricing-catalog-config.ts
 Imports: None
 
-File: src/features/automation/services/automation-logic.ts
+File: src/billing-wallet/billing/README.md
 Imports: None
 
-File: src/features/billing/config/package-catalog.ts
+File: src/billing-wallet/billing/riba-detector-engine.ts
 Imports: None
 
-File: src/features/billing/plan-comparison.ts
-Imports: crypto, ./config/package-catalog, ../wallet/services/rollover-freeze
-
-File: src/features/compliance/services/content-protection.ts
+File: src/billing-wallet/billing/shariah-banking-shield.ts
 Imports: None
 
-File: src/features/compliance/services/content-safety-filter.ts
+File: src/billing-wallet/index.ts
 Imports: None
 
-File: src/features/compliance/services/trade-regulations.ts
+File: src/billing-wallet/payments/index.ts
+Imports: ./verified-checkout, ./privacy-payment-gateway, ./stripe-payment-gateway
+
+File: src/billing-wallet/payments/privacy-payment-gateway.js
 Imports: None
 
-File: src/features/content-catalog/components/executive-vault.tsx
-Imports: react, ../../../types/content-library
-
-File: src/features/content-catalog/components/vault-explorer.tsx
-Imports: react, ../../../types/content-library
-
-File: src/features/content-catalog/data/articles/aerospace-space-free.ts
+File: src/billing-wallet/payments/README.md
 Imports: None
 
-File: src/features/content-catalog/data/articles/agriculture-free.ts
+File: src/billing-wallet/payments/stripe-payment-gateway.ts
 Imports: None
 
-File: src/features/content-catalog/data/articles/astral-gate-pillars.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/bio-neuro-tech-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/bio-neuro-tech-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/citizen-hall.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/education-research-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/education-research-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/energy-power-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/finance-banking-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/finance-banking-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/government-defense-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/healthcare-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/healthcare-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/it-ai-software-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/it-ai-software-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/legal-justice-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/legal-justice-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/manufacturing-heavy-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/media-arts-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/olympus-pillars.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/omega-archive-pillars.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/quantum-web4-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/quantum-web4-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/real-estate-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/real-estate-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/royal-vault.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/sovereign-law-pillars.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/synthetic-assets-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/synthetic-assets-paid.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/transport-tourism-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/truth-invader-pillars.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/universe-pillars.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/veritas-inventory.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/wholesale-retail-free.ts
-Imports: None
-
-File: src/features/content-catalog/data/articles/wholesale-retail-paid.ts
-Imports: None
-
-File: src/features/content-catalog/services/free-content-routes.ts
-Imports: events
-
-File: src/features/creator-studio/services/image-engine.ts
-Imports: None
-
-File: src/features/design-system/services/holographic-engine.ts
-Imports: None
-
-File: src/features/design-system/services/liquid-interface.js
-Imports: None
-
-File: src/features/device-platform/services/device-detector.js
-Imports: None
-
-File: src/features/device-platform/services/gpu-scaler.js
-Imports: None
-
-File: src/features/discovery/components/reading-feed.tsx
+File: src/billing-wallet/payments/verified-checkout.tsx
 Imports: react
 
-File: src/features/discovery/services/vortex-router.ts
+File: src/billing-wallet/promotions/index.ts
 Imports: None
 
-File: src/features/documents/services/format-architect.ts
+File: src/billing-wallet/promotions/README.md
 Imports: None
 
-File: src/features/finance/services/decentralized-finance.ts
+File: src/billing-wallet/README.md
 Imports: None
 
-File: src/features/finance/services/halal-trade-validator.ts
+File: src/billing-wallet/wallet/index.ts
+Imports: ./rollover-wallet-engine, ./web3-wallet-connect, ./wallet-dashboard
+
+File: src/billing-wallet/wallet/README.md
 Imports: None
 
-File: src/features/finance/services/inflation-tracker.ts
-Imports: None
+File: src/billing-wallet/wallet/rollover-wallet-engine.ts
+Imports: ../billing/pricing-catalog-config
 
-File: src/features/finance/services/riba-detector.ts
-Imports: None
-
-File: src/features/finance/services/shariah-banking-shield.ts
-Imports: None
-
-File: src/features/finance/services/tax-calculator.ts
-Imports: ../../discovery/services/vortex-router
-
-File: src/features/intelligence/services/command-engine.ts
-Imports: None
-
-File: src/features/intelligence/services/neural-stream-injector.ts
-Imports: None
-
-File: src/features/knowledge-hub/services/socratic-dialogue.ts
-Imports: events
-
-File: src/features/learning/data/courses/academy-inventory.ts
-Imports: None
-
-File: src/features/learning/data/courses/tech-skills-inventory.ts
-Imports: None
-
-File: src/features/learning/data/courses/vortex-inventory.ts
-Imports: None
-
-File: src/features/legal/config/trust-charter.ts
-Imports: None
-
-File: src/features/localization/services/language-manager.js
-Imports: None
-
-File: src/features/localization/services/platform-language-router.ts
-Imports: None
-
-File: src/features/marketing/services/campaign-planner.ts
-Imports: None
-
-File: src/features/marketing/services/funnel-architect.ts
-Imports: None
-
-File: src/features/marketing/services/signal-distributor.ts
-Imports: None
-
-File: src/features/marketplace/data/services/ecoserve-inventory.ts
-Imports: None
-
-File: src/features/marketplace/data/services/networking-inventory.ts
-Imports: None
-
-File: src/features/marketplace/services/direct-sourcing.ts
-Imports: None
-
-File: src/features/marketplace/services/supplier-blacklist.ts
-Imports: None
-
-File: src/features/observability/services/node-health.ts
-Imports: None
-
-File: src/features/observability/services/runtime-invariants.ts
-Imports: None
-
-File: src/features/observability/services/system-logs.ts
-Imports: events
-
-File: src/features/orders/services/shipping-optimizer.ts
-Imports: None
-
-File: src/features/partnerships/services/affiliate-funnel.ts
-Imports: None
-
-File: src/features/payments/components/verified-checkout.tsx
-Imports: react
-
-File: src/features/payments/services/shadow-pay.js
-Imports: None
-
-File: src/features/payments/services/stripe-gateway.ts
-Imports: None
-
-File: src/features/permissions/services/auth-gate.js
-Imports: @/features/permissions/services/jwt-session, @/features/auth/services/zkp-core
-
-File: src/features/permissions/services/jwt-session.ts
-Imports: None
-
-File: src/features/permissions/services/session-validator.ts
-Imports: events, crypto
-
-File: src/features/permissions/services/tenant-auth-router.ts
-Imports: None
-
-File: src/features/permissions/services/vault-access-guard.ts
-Imports: events
-
-File: src/features/permissions/services/vault-lock.ts
-Imports: None
-
-File: src/features/permissions/services/zero-trust-sentinel.ts
-Imports: None
-
-File: src/features/privacy/services/volatile-data-purge.ts
-Imports: None
-
-File: src/features/publishing/services/editorial-humanizer.ts
-Imports: None
-
-File: src/features/publishing/services/editorial-workflow.ts
-Imports: crypto, ../../../_unassigned/sovereign-master-constitution-brain
-
-File: src/features/publishing/services/metadata-generator.ts
-Imports: None
-
-File: src/features/publishing/services/story-publisher.ts
-Imports: events
-
-File: src/features/reader/components/article-reader.tsx
-Imports: react, ../../../types/content-library, ../../ads/components/digital-showcase
-
-File: src/features/search/services/query-engine.ts
-Imports: None
-
-File: src/features/search/services/search-engine.js
-Imports: None
-
-File: src/features/security/services/commit-integrity.ts
-Imports: None
-
-File: src/features/security/services/deep-scan.ts
-Imports: None
-
-File: src/features/security/services/encryption-core.ts
-Imports: None
-
-File: src/features/security/services/encryption.ts
-Imports: None
-
-File: src/features/security/services/interlock-trigger.ts
-Imports: None
-
-File: src/features/security/services/intrusion-alerts.js
-Imports: None
-
-File: src/features/security/services/kill-switch.js
-Imports: None
-
-File: src/features/trust-safety/services/ddos-mitigator.ts
-Imports: None
-
-File: src/features/trust-safety/services/deception-detection.ts
-Imports: None
-
-File: src/features/trust-safety/services/honeypot-detection.ts
-Imports: None
-
-File: src/features/trust-safety/services/inbound-firewall.ts
-Imports: None
-
-File: src/features/trust-safety/services/payload-sanitizer.ts
-Imports: events, crypto
-
-File: src/features/trust-safety/services/payment-risk-shield.ts
-Imports: None
-
-File: src/features/trust-safety/services/rate-limiter.ts
-Imports: None
-
-File: src/features/trust-safety/services/spam-protection.ts
-Imports: None
-
-File: src/features/trust-safety/services/threat-analysis.ts
-Imports: None
-
-File: src/features/utilities/components/quantum-clock.tsx
-Imports: react
-
-File: src/features/utilities/data/tools/ai-agents-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/arbitrage-weapons.ts
-Imports: None
-
-File: src/features/utilities/data/tools/armory-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/dashboard-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/future-lab-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/genesis-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/os-core-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/pulse-inventory.ts
-Imports: None
-
-File: src/features/utilities/data/tools/solvex-inventory.ts
-Imports: None
-
-File: src/features/video/services/video-data-pipeline.ts
-Imports: None
-
-File: src/features/wallet/services/rollover-freeze.ts
-Imports: ../../billing/config/package-catalog
-
-File: src/features/wallet/services/wallet-connect.js
-Imports: None
-
-File: src/features/wallet/wallet-dashboard.tsx
+File: src/billing-wallet/wallet/wallet-dashboard.tsx
 Imports: react, ../../types/content-library
 
-File: src/infrastructure/api/quota-meter.ts
+File: src/billing-wallet/wallet/web3-wallet-connect.js
 Imports: None
 
-File: src/infrastructure/database/multi-tenant-database.ts
+File: src/commerce-growth/ads/ad-slot-optimizer.ts
+Imports: None
+
+File: src/commerce-growth/ads/announcement-signal-distributor.ts
+Imports: None
+
+File: src/commerce-growth/ads/campaign-funnel-architect.tsx
+Imports: None
+
+File: src/commerce-growth/ads/digital-showcase-screen.tsx
+Imports: react, ../../types/content-library
+
+File: src/commerce-growth/ads/index.ts
+Imports: ./digital-showcase-screen, ./ad-slot-optimizer, ./privacy-campaign-tracker, ./campaign-funnel-architect, ./announcement-signal-distributor
+
+File: src/commerce-growth/ads/privacy-campaign-tracker.tsx
+Imports: None
+
+File: src/commerce-growth/ads/README.md
+Imports: None
+
+File: src/commerce-growth/index.ts
+Imports: None
+
+File: src/commerce-growth/marketplace/affiliate-funnel-tracker.ts
+Imports: None
+
+File: src/commerce-growth/marketplace/direct-sourcing-engine.ts
+Imports: None
+
+File: src/commerce-growth/marketplace/index.ts
+Imports: ./direct-sourcing-engine, ./supplier-blacklist, ./affiliate-funnel-tracker
+
+File: src/commerce-growth/marketplace/README.md
+Imports: None
+
+File: src/commerce-growth/marketplace/supplier-blacklist.ts
+Imports: None
+
+File: src/commerce-growth/README.md
+Imports: None
+
+File: src/commerce-growth/rewards/index.ts
+Imports: None
+
+File: src/commerce-growth/rewards/README.md
+Imports: None
+
+File: src/commerce-growth/storefront/index.ts
+Imports: ./shipping-optimizer
+
+File: src/commerce-growth/storefront/README.md
+Imports: None
+
+File: src/commerce-growth/storefront/shipping-optimizer.ts
+Imports: None
+
+File: src/community-tools/admin-console/index.ts
+Imports: None
+
+File: src/community-tools/admin-console/README.md
+Imports: None
+
+File: src/community-tools/community/index.ts
+Imports: None
+
+File: src/community-tools/community/README.md
+Imports: None
+
+File: src/community-tools/help-center/index.ts
+Imports: None
+
+File: src/community-tools/help-center/README.md
+Imports: None
+
+File: src/community-tools/index.ts
+Imports: None
+
+File: src/community-tools/messaging/index.ts
+Imports: None
+
+File: src/community-tools/messaging/README.md
+Imports: None
+
+File: src/community-tools/notifications/index.ts
+Imports: None
+
+File: src/community-tools/notifications/README.md
+Imports: None
+
+File: src/community-tools/organizations/index.ts
+Imports: None
+
+File: src/community-tools/organizations/README.md
+Imports: None
+
+File: src/community-tools/README.md
+Imports: None
+
+File: src/community-tools/utilities/index.ts
+Imports: ./quantum-live-clock
+
+File: src/community-tools/utilities/quantum-live-clock.tsx
+Imports: react
+
+File: src/community-tools/utilities/README.md
+Imports: None
+
+File: src/compliance/editorial-governance.ts
+Imports: crypto, ./sovereign-constitution
+
+File: src/compliance/index.ts
+Imports: ./mental-shield, ./propaganda-detector, ./trade-regulations, ./legal-trust-charter, ./editorial-governance, ./sovereign-constitution
+
+File: src/compliance/legal-trust-charter.ts
+Imports: None
+
+File: src/compliance/mental-shield.ts
+Imports: None
+
+File: src/compliance/propaganda-detector.ts
+Imports: None
+
+File: src/compliance/README.md
+Imports: None
+
+File: src/compliance/sovereign-constitution.ts
+Imports: events, crypto
+
+File: src/compliance/trade-regulations.ts
+Imports: None
+
+File: src/components/device-detector.js
+Imports: None
+
+File: src/components/gpu-scaler.js
+Imports: None
+
+File: src/components/index.ts
+Imports: ./device-detector, ./gpu-scaler
+
+File: src/components/README.md
+Imports: None
+
+File: src/config/bilingual-subdomain.ts
+Imports: None
+
+File: src/config/index.ts
+Imports: ./live-language-manager, ./bilingual-subdomain
+
+File: src/config/live-language-manager.js
+Imports: None
+
+File: src/config/README.md
+Imports: None
+
+File: src/content-data/articles/free-zone/aerospace-space-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/agriculture-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/astral-gate-pillars.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/bio-neuro-tech-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/citizen-hall.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/education-research-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/energy-power-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/finance-banking-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/future-lab-inventory.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/genesis-inventory.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/government-defense-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/healthcare-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/index.ts
+Imports: ./aerospace-space-free, ./agriculture-free, ./astral-gate-pillars, ./bio-neuro-tech-free, ./citizen-hall, ./education-research-free, ./energy-power-free, ./finance-banking-free, ./government-defense-free, ./healthcare-free, ./it-ai-software-free, ./legal-justice-free, ./manufacturing-heavy-free, ./media-arts-free, ./quantum-web4-free, ./real-estate-free, ./synthetic-assets-free, ./transport-tourism-free, ./truth-invader-pillars, ./universe-pillars, ./wholesale-retail-free, ./future-lab-inventory, ./genesis-inventory, ./pulse-inventory
+
+File: src/content-data/articles/free-zone/it-ai-software-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/legal-justice-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/manufacturing-heavy-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/media-arts-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/pulse-inventory.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/quantum-web4-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/README.md
+Imports: None
+
+File: src/content-data/articles/free-zone/real-estate-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/synthetic-assets-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/transport-tourism-free.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/truth-invader-pillars.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/universe-pillars.ts
+Imports: None
+
+File: src/content-data/articles/free-zone/wholesale-retail-free.ts
+Imports: None
+
+File: src/content-data/articles/index.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/bio-neuro-tech-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/education-research-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/finance-banking-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/healthcare-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/index.ts
+Imports: ./bio-neuro-tech-paid, ./education-research-paid, ./finance-banking-paid, ./healthcare-paid, ./it-ai-software-paid, ./legal-justice-paid, ./olympus-pillars, ./omega-archive-pillars, ./quantum-web4-paid, ./real-estate-paid, ./royal-vault, ./sovereign-law-pillars, ./synthetic-assets-paid, ./veritas-inventory, ./wholesale-retail-paid
+
+File: src/content-data/articles/paid-zone/it-ai-software-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/legal-justice-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/olympus-pillars.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/omega-archive-pillars.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/quantum-web4-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/README.md
+Imports: None
+
+File: src/content-data/articles/paid-zone/real-estate-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/royal-vault.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/sovereign-law-pillars.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/synthetic-assets-paid.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/veritas-inventory.ts
+Imports: None
+
+File: src/content-data/articles/paid-zone/wholesale-retail-paid.ts
+Imports: None
+
+File: src/content-data/articles/README.md
+Imports: None
+
+File: src/content-data/courses/free-zone/academy-inventory.ts
+Imports: None
+
+File: src/content-data/courses/free-zone/index.ts
+Imports: ./academy-inventory, ./tech-skills-inventory
+
+File: src/content-data/courses/free-zone/README.md
+Imports: None
+
+File: src/content-data/courses/free-zone/tech-skills-inventory.ts
+Imports: None
+
+File: src/content-data/courses/index.ts
+Imports: None
+
+File: src/content-data/courses/paid-zone/index.ts
+Imports: ./vortex-inventory
+
+File: src/content-data/courses/paid-zone/README.md
+Imports: None
+
+File: src/content-data/courses/paid-zone/vortex-inventory.ts
+Imports: None
+
+File: src/content-data/courses/README.md
+Imports: None
+
+File: src/content-data/index.ts
+Imports: None
+
+File: src/content-data/README.md
+Imports: None
+
+File: src/content-data/services/free-zone/ecoserve-inventory.ts
+Imports: None
+
+File: src/content-data/services/free-zone/index.ts
+Imports: ./ecoserve-inventory, ./networking-inventory
+
+File: src/content-data/services/free-zone/networking-inventory.ts
+Imports: None
+
+File: src/content-data/services/free-zone/README.md
+Imports: None
+
+File: src/content-data/services/index.ts
+Imports: None
+
+File: src/content-data/services/paid-zone/index.ts
+Imports: ./solvex-inventory
+
+File: src/content-data/services/paid-zone/README.md
+Imports: None
+
+File: src/content-data/services/paid-zone/solvex-inventory.ts
+Imports: None
+
+File: src/content-data/services/README.md
+Imports: None
+
+File: src/content-data/tools/index.ts
+Imports: None
+
+File: src/content-data/tools/paid-zone/ai-agents-inventory.ts
+Imports: None
+
+File: src/content-data/tools/paid-zone/armory-inventory.ts
+Imports: None
+
+File: src/content-data/tools/paid-zone/dashboard-inventory.ts
+Imports: None
+
+File: src/content-data/tools/paid-zone/index.ts
+Imports: ./ai-agents-inventory, ./armory-inventory, ./dashboard-inventory, ./os-core-inventory
+
+File: src/content-data/tools/paid-zone/os-core-inventory.ts
+Imports: None
+
+File: src/content-data/tools/paid-zone/README.md
+Imports: None
+
+File: src/content-data/tools/README.md
+Imports: None
+
+File: src/content-hub/catalog/dynamic-button-grid.tsx
+Imports: react, ../../app/app-shell
+
+File: src/content-hub/catalog/executive-vault-panel.tsx
+Imports: react, ../../types/content-library
+
+File: src/content-hub/catalog/index.ts
+Imports: ./dynamic-button-grid, ./executive-vault-panel, ./open-archive-panel, ./open-routes-manifest
+
+File: src/content-hub/catalog/open-archive-panel.tsx
+Imports: react, ../../types/content-library
+
+File: src/content-hub/catalog/open-routes-manifest.ts
+Imports: events
+
+File: src/content-hub/catalog/README.md
+Imports: None
+
+File: src/content-hub/data-explorer/index.ts
+Imports: None
+
+File: src/content-hub/data-explorer/README.md
+Imports: None
+
+File: src/content-hub/discovery/dynamic-feed.tsx
+Imports: react
+
+File: src/content-hub/discovery/index.ts
+Imports: ./dynamic-feed, ./topic-vortex-engine
+
+File: src/content-hub/discovery/README.md
+Imports: None
+
+File: src/content-hub/discovery/topic-vortex-engine.ts
+Imports: None
+
+File: src/content-hub/index.ts
+Imports: None
+
+File: src/content-hub/README.md
+Imports: None
+
+File: src/content-hub/search/index.ts
+Imports: ./instant-search, ./instant-search-client
+
+File: src/content-hub/search/instant-search-client.js
+Imports: None
+
+File: src/content-hub/search/instant-search.ts
+Imports: None
+
+File: src/content-hub/search/README.md
+Imports: None
+
+File: src/database/index.ts
+Imports: None
+
+File: src/database/README.md
+Imports: None
+
+File: src/engines/index.ts
+Imports: ./neural-pulse-reader
+
+File: src/engines/neural-pulse-reader.ts
+Imports: events
+
+File: src/engines/README.md
+Imports: None
+
+File: src/hooks/index.ts
+Imports: None
+
+File: src/hooks/README.md
+Imports: None
+
+File: src/infrastructure/edge-failover.js
+Imports: None
+
+File: src/infrastructure/immutable-ledger.ts
+Imports: events, crypto
+
+File: src/infrastructure/index.ts
+Imports: ./node-validator, ./system-monitoring, ./system-logs, ./quota-manager, ./multi-tenant-db, ./payload-buffer, ./edge-failover, ./immutable-ledger
+
+File: src/infrastructure/multi-tenant-db.ts
 Imports: pg
 
-File: src/infrastructure/messaging/payload-buffer.ts
-Imports: events, crypto, ../../_unassigned/sovereign-master-constitution-brain.ts
-
-File: src/infrastructure/networking/api-rotator.js
+File: src/infrastructure/node-validator.ts
 Imports: None
 
-File: src/infrastructure/networking/api-router-cache.ts
+File: src/infrastructure/payload-buffer.ts
+Imports: events, crypto, ../compliance/sovereign-constitution.ts
+
+File: src/infrastructure/quota-manager.ts
+Imports: None
+
+File: src/infrastructure/README.md
+Imports: None
+
+File: src/infrastructure/system-logs.ts
 Imports: events
 
-File: src/infrastructure/networking/device-network-risk.ts
+File: src/infrastructure/system-monitoring.ts
 Imports: None
 
-File: src/infrastructure/networking/ip-masker.ts
+File: src/integrations/index.ts
 Imports: None
 
-File: src/infrastructure/networking/proxy-balancer.ts
+File: src/integrations/README.md
 Imports: None
 
-File: src/infrastructure/networking/proxy-rotator.ts
+File: src/media-learning/audio/index.ts
+Imports: ./voice-clone-shield
+
+File: src/media-learning/audio/README.md
 Imports: None
 
-File: src/infrastructure/networking/region-failover.js
+File: src/media-learning/audio/voice-clone-shield.ts
 Imports: None
 
-File: src/infrastructure/networking/shadow-ingress.ts
+File: src/media-learning/index.ts
 Imports: None
 
-File: src/infrastructure/networking/sub-gateway.ts
+File: src/media-learning/knowledge-hub/index.ts
+Imports: ./socratic-dialogue-engine
+
+File: src/media-learning/knowledge-hub/README.md
 Imports: None
 
-File: src/infrastructure/networking/subdomain-router.ts
-Imports: None
-
-File: src/infrastructure/networking/vercel-gatekeeper.ts
+File: src/media-learning/knowledge-hub/socratic-dialogue-engine.ts
 Imports: events
 
-File: src/infrastructure/networking/vortex-gatekeeper.ts
-Imports: events
-
-File: src/infrastructure/payments/local-gateway-router.js
+File: src/media-learning/learning/index.ts
 Imports: None
 
-File: src/infrastructure/storage/immutable-ledger.ts
-Imports: events, crypto
+File: src/media-learning/learning/README.md
+Imports: None
+
+File: src/media-learning/README.md
+Imports: None
+
+File: src/media-learning/video/index.ts
+Imports: ./video-script-architect
+
+File: src/media-learning/video/README.md
+Imports: None
+
+File: src/media-learning/video/video-script-architect.ts
+Imports: None
 
 File: src/middleware.ts
 Imports: next/server, next/server
+
+File: src/native-apps/desktop-tauri/index.ts
+Imports: None
+
+File: src/native-apps/desktop-tauri/README.md
+Imports: None
+
+File: src/native-apps/index.ts
+Imports: None
+
+File: src/native-apps/mobile-capacitor/index.ts
+Imports: None
+
+File: src/native-apps/mobile-capacitor/README.md
+Imports: None
+
+File: src/native-apps/README.md
+Imports: None
+
+File: src/native-apps/universal-bridge/index.ts
+Imports: None
+
+File: src/native-apps/universal-bridge/README.md
+Imports: None
+
+File: src/networking/api-rotator.js
+Imports: None
+
+File: src/networking/api-router-cache.ts
+Imports: events
+
+File: src/networking/ghost-vpn-logic.ts
+Imports: None
+
+File: src/networking/index.ts
+Imports: ./api-rotator, ./api-router-cache, ./ghost-vpn-logic, ./ip-masker, ./proxy-balancer, ./proxy-rotator, ./shadow-ingress, ./omega-sub-gateway, ./subdomain-router, ./vercel-gatekeeper, ./vortex-gatekeeper, ./local-gateway-router
+
+File: src/networking/ip-masker.ts
+Imports: None
+
+File: src/networking/local-gateway-router.js
+Imports: None
+
+File: src/networking/omega-sub-gateway.ts
+Imports: None
+
+File: src/networking/proxy-balancer.ts
+Imports: None
+
+File: src/networking/proxy-rotator.ts
+Imports: None
+
+File: src/networking/README.md
+Imports: None
+
+File: src/networking/shadow-ingress.ts
+Imports: None
+
+File: src/networking/subdomain-router.ts
+Imports: None
+
+File: src/networking/vercel-gatekeeper.ts
+Imports: events
+
+File: src/networking/vortex-gatekeeper.ts
+Imports: events
+
+File: src/reading-studio/creator-studio/editorial-humanizer.ts
+Imports: None
+
+File: src/reading-studio/creator-studio/image-processor.ts
+Imports: None
+
+File: src/reading-studio/creator-studio/index.ts
+Imports: ./image-processor, ./editorial-humanizer, ./seo-metadata-generator, ./narrative-story-builder
+
+File: src/reading-studio/creator-studio/narrative-story-builder.ts
+Imports: events
+
+File: src/reading-studio/creator-studio/README.md
+Imports: None
+
+File: src/reading-studio/creator-studio/seo-metadata-generator.ts
+Imports: None
+
+File: src/reading-studio/documents/format-architect.ts
+Imports: None
+
+File: src/reading-studio/documents/index.ts
+Imports: ./format-architect
+
+File: src/reading-studio/documents/README.md
+Imports: None
+
+File: src/reading-studio/highlights-notes/index.ts
+Imports: None
+
+File: src/reading-studio/highlights-notes/README.md
+Imports: None
+
+File: src/reading-studio/index.ts
+Imports: None
+
+File: src/reading-studio/intelligence/content-intelligence-core.ts
+Imports: None
+
+File: src/reading-studio/intelligence/context-stream-injector.ts
+Imports: None
+
+File: src/reading-studio/intelligence/index.ts
+Imports: ./content-intelligence-core, ./context-stream-injector
+
+File: src/reading-studio/intelligence/README.md
+Imports: None
+
+File: src/reading-studio/reader/article-reader.tsx
+Imports: react, ../../types/content-library, ../../commerce-growth/ads/digital-showcase-screen
+
+File: src/reading-studio/reader/index.ts
+Imports: ./article-reader
+
+File: src/reading-studio/reader/README.md
+Imports: None
+
+File: src/reading-studio/README.md
+Imports: None
+
+File: src/README.md
+Imports: None
+
+File: src/security/access-permissions.ts
+Imports: events, crypto
+
+File: src/security/advanced-encryption.ts
+Imports: None
+
+File: src/security/brute-force-lock.ts
+Imports: None
+
+File: src/security/commit-integrity-check.ts
+Imports: None
+
+File: src/security/ddos-mitigator.ts
+Imports: None
+
+File: src/security/deception-detector.ts
+Imports: None
+
+File: src/security/defense-firewall.ts
+Imports: None
+
+File: src/security/digital-identity-shield.ts
+Imports: None
+
+File: src/security/emergency-kill-switch.js
+Imports: None
+
+File: src/security/encryption-core.ts
+Imports: None
+
+File: src/security/honeypot-bot-trap.ts
+Imports: None
+
+File: src/security/hybrid-auth-router.ts
+Imports: None
+
+File: src/security/index.ts
+Imports: ./brute-force-lock, ./digital-identity-shield, ./zkp-identity-core, ./login-auth, ./jwt-shield, ./access-permissions, ./hybrid-auth-router, ./vault-access-guard, ./vault-lock, ./zero-trust-sentinel, ./volatile-session-timer, ./commit-integrity-check, ./payload-deep-scan, ./encryption-core, ./advanced-encryption, ./interlock-trigger, ./intrusion-alert-system, ./emergency-kill-switch, ./ddos-mitigator, ./deception-detector, ./honeypot-bot-trap, ./defense-firewall, ./malicious-payload-parser, ./payment-security-shield, ./rate-limiter-interceptor, ./spam-immunity-guard, ./threat-analyzer
+
+File: src/security/interlock-trigger.ts
+Imports: None
+
+File: src/security/intrusion-alert-system.js
+Imports: None
+
+File: src/security/jwt-shield.ts
+Imports: None
+
+File: src/security/login-auth.js
+Imports: @/security/jwt-shield, @/security/zkp-identity-core
+
+File: src/security/malicious-payload-parser.ts
+Imports: events, crypto
+
+File: src/security/payload-deep-scan.ts
+Imports: None
+
+File: src/security/payment-security-shield.ts
+Imports: None
+
+File: src/security/rate-limiter-interceptor.ts
+Imports: None
+
+File: src/security/README.md
+Imports: None
+
+File: src/security/spam-immunity-guard.ts
+Imports: None
+
+File: src/security/threat-analyzer.ts
+Imports: None
+
+File: src/security/vault-access-guard.ts
+Imports: events
+
+File: src/security/vault-lock.ts
+Imports: None
+
+File: src/security/volatile-session-timer.ts
+Imports: None
+
+File: src/security/zero-trust-sentinel.ts
+Imports: None
+
+File: src/security/zkp-identity-core.ts
+Imports: None
+
+File: src/seo-growth/index.ts
+Imports: None
+
+File: src/seo-growth/README.md
+Imports: None
+
+File: src/store/button-matrix.ts
+Imports: None
+
+File: src/store/global-state-hydrator.ts
+Imports: None
+
+File: src/store/index.ts
+Imports: ./global-state-hydrator, ./button-matrix
+
+File: src/store/README.md
+Imports: None
+
+File: src/styles/holographic-engine.ts
+Imports: None
+
+File: src/styles/index.ts
+Imports: ./holographic-engine, ./liquid-interface
+
+File: src/styles/liquid-interface.js
+Imports: None
+
+File: src/styles/README.md
+Imports: None
 
 File: src/types/content-library.ts
 Imports: None
@@ -496,7 +943,61 @@ Imports: None
 File: src/types/env.d.ts
 Imports: None
 
+File: src/types/index.ts
+Imports: ./content-library
+
+File: src/types/README.md
+Imports: None
+
+File: src/user-workspace/account/index.ts
+Imports: ./membership-tier-logic
+
+File: src/user-workspace/account/membership-tier-logic.ts
+Imports: ../../billing-wallet/billing/plan-subscriptions
+
+File: src/user-workspace/account/README.md
+Imports: None
+
+File: src/user-workspace/index.ts
+Imports: None
+
+File: src/user-workspace/offline/index.ts
+Imports: None
+
+File: src/user-workspace/offline/README.md
+Imports: None
+
+File: src/user-workspace/onboarding/index.ts
+Imports: None
+
+File: src/user-workspace/onboarding/README.md
+Imports: None
+
+File: src/user-workspace/README.md
+Imports: None
+
+File: src/user-workspace/settings/index.ts
+Imports: None
+
+File: src/user-workspace/settings/README.md
+Imports: None
+
+File: src/workers/agent-constructor.tsx
+Imports: None
+
+File: src/workers/automation-logic.ts
+Imports: None
+
+File: src/workers/index.ts
+Imports: ./agent-constructor, ./automation-logic
+
+File: src/workers/README.md
+Imports: None
+
 File: src/_unassigned/ambient-audio-engine.js
+Imports: None
+
+File: src/_unassigned/arbitrage-weapons.ts
 Imports: None
 
 File: src/_unassigned/brainwave-sync.ts
@@ -517,7 +1018,7 @@ Imports: None
 File: src/_unassigned/mass-psychology-hack.ts
 Imports: None
 
-File: src/_unassigned/meditation-matrix.ts
+File: src/_unassigned/meditation-matrix.tsx
 Imports: None
 
 File: src/_unassigned/offshore-setup-logic.ts
@@ -532,6 +1033,9 @@ Imports: None
 File: src/_unassigned/persuading-logic.ts
 Imports: None
 
+File: src/_unassigned/README.md
+Imports: None
+
 File: src/_unassigned/saas-builder-core.ts
 Imports: None
 
@@ -543,9 +1047,6 @@ Imports: None
 
 File: src/_unassigned/solomon-architect.js
 Imports: None
-
-File: src/_unassigned/sovereign-master-constitution-brain.ts
-Imports: events, crypto
 
 File: src/_unassigned/stealth-post-bot.ts
 Imports: None

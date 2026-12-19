@@ -415,7 +415,7 @@
 - `src/security/interlock-trigger.ts` — implemented source present; #705
 - `src/security/intrusion-alert-system.js` — implemented source present; #699
 - `src/security/jwt-shield.ts` — implemented source present; #693
-- `src/security/login-auth.ts` — implemented source present at `src/security/login-auth.js`; #635, #636, #637, #638, #639, #640, #641, #642
+- `src/security/login-auth.ts` — implemented source present; #635, #636, #637, #638, #639, #640, #641, #642
 - `src/security/login-protection.ts` — planned; implementation not created; #654, #655, #656, #657
 - `src/security/malicious-payload-parser.ts` — implemented source present; #714
 - `src/security/multi-account-keys.ts` — planned; implementation not created; #643, #644, #645

@@ -4,7 +4,28 @@
  * [SECURITY LEVEL: INFINITE CEILING UNBOUNDED ARCHITECTURE GATEWAY]
  */
 
+interface RelocationEventPayload {
+  relocationEventId: string;
+  sourceRegion: string;
+  targetFailoverUrl: string;
+  latencyObserved: number;
+  loadWeightProcessed: number;
+  executedAt: string;
+}
+
+interface RelocationDecision {
+  relocationEnforced: boolean;
+  redirectTargetUrl: string | null;
+  relocationLogTrace: string;
+  payload: RelocationEventPayload | null;
+}
+
 class EmergencyRelocationController {
+  private failoverSystemArmed: boolean;
+  private primaryCloudRegion: string;
+  private secondaryBackupCloudRegionUrl: string;
+  private relocationExecutionRegistry: RelocationEventPayload[];
+
   constructor() {
     this.failoverSystemArmed = true;
     this.primaryCloudRegion = "us-east-1"; // Core Vercel AWS inbound cluster zone
@@ -18,7 +39,10 @@ class EmergencyRelocationController {
    * @param systemNetworkLatencyMs - Technical numeric data tracking response ticks from primary hosts
    * @param activeTrafficLoadWeight - Live capacity vector tracking inbound request density streams dynamically
    */
-  evaluateAndExecuteRelocation(systemNetworkLatencyMs = 0, activeTrafficLoadWeight = 0) {
+  evaluateAndExecuteRelocation(
+    systemNetworkLatencyMs: number = 0,
+    activeTrafficLoadWeight: number = 0
+  ): RelocationDecision {
     const criticalLatencyThresholdMs = 5000; // Optimal 5-second connection timeout ceiling parameters
     const maxTrafficDensityThreshold = 1000000; // Maximum allowed dynamic request cluster bounds
 
@@ -26,7 +50,7 @@ class EmergencyRelocationController {
 
     // Automatic distributed systems mitigation logic directly routing traffic away from damaged segments
     if (this.failoverSystemArmed && (systemNetworkLatencyMs > criticalLatencyThresholdMs || activeTrafficLoadWeight > maxTrafficDensityThreshold)) {
-      const compiledRelocationPayload = {
+      const compiledRelocationPayload: RelocationEventPayload = {
         relocationEventId: `VXT_FAILOVER_${Math.random().toString(36).substring(2, 8).toUpperCase()}`,
         sourceRegion: this.primaryCloudRegion.toUpperCase(),
         targetFailoverUrl: this.secondaryBackupCloudRegionUrl,

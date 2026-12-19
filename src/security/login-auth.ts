@@ -6,7 +6,17 @@
 import { CryptoShield } from "@/security/jwt-shield";
 import { AutonomousZKPEngine } from "@/security/zkp-identity-core";
 
+interface TrafficGateDecision {
+  accessAuthorized: boolean;
+  gateStatusCode: 200 | 401 | 403;
+  logTrace: string;
+}
+
 class AuthGateController {
+  private gatewayStatus: string;
+  private strictModeActive: boolean;
+  private appIdentifier: string;
+
   constructor() {
     this.gatewayStatus = "ARMED_PRODUCTION_ACTIVE";
     this.strictModeActive = true; // Global high-security enforcement interceptor rule
@@ -20,7 +30,11 @@ class AuthGateController {
    * @param inputKnowledgeHash - Combined cryptographic confirmation metrics string passed from viewport layers
    * @param scalarChallenge - Interlocking numeric challenge generated on-the-fly to execute ZKP calculations
    */
-  interceptAndFilterTraffic(clientRequestHeaderToken, inputKnowledgeHash = "", scalarChallenge = 1) {
+  interceptAndFilterTraffic(
+    clientRequestHeaderToken: string,
+    inputKnowledgeHash: string = "",
+    scalarChallenge: number = 1
+  ): TrafficGateDecision {
     if (!this.strictModeActive || this.gatewayStatus !== "ARMED_PRODUCTION_ACTIVE") {
       return { accessAuthorized: true, gateStatusCode: 200, logTrace: "GATE_BYPASS_WARNING_BY_MASTER_ASIF" };
     }
@@ -47,10 +61,13 @@ class AuthGateController {
       }
     }
 
+    const systemIssuer = cryptoVerificationResult.claimsPayload?.systemIssuer;
+    const issuerLogValue = typeof systemIssuer === "string" ? systemIssuer.toUpperCase() : undefined;
+
     return {
       accessAuthorized: true,
       gateStatusCode: 200,
-      logTrace: `TRAFFIC_AUTHORIZED_SUCCESSFULLY: ACCESS_GRANTED_FOR_${cryptoVerificationResult.claimsPayload?.systemIssuer?.toUpperCase()}`
+      logTrace: `TRAFFIC_AUTHORIZED_SUCCESSFULLY: ACCESS_GRANTED_FOR_${issuerLogValue}`
     };
   }
 }

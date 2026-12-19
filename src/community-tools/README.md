@@ -24,7 +24,8 @@
 - `src/community-tools/messaging/index.ts` — planned; implementation not created
 - `src/community-tools/messaging/live-briefings.ts` — planned; implementation not created; #351, #352, #353
 - `src/community-tools/notifications/alert-center.ts` — planned; implementation not created; #359, #360, #361, #362, #363, #364, #365
-- `src/community-tools/notifications/index.ts` — planned; implementation not created
+- `src/community-tools/notifications/announcement-signal-distributor.ts` — implemented source present; #296
+- `src/community-tools/notifications/index.ts` — implemented source present
 - `src/community-tools/notifications/whatsapp-telegram-digest.ts` — planned; implementation not created; #366
 - `src/community-tools/organizations/client-crm.ts` — planned; implementation not created; #385, #386, #387, #388
 - `src/community-tools/organizations/editorial-team.ts` — planned; implementation not created; #389, #390, #391, #392
@@ -35,13 +36,17 @@
 - `src/community-tools/organizations/team-workspace.ts` — planned; implementation not created; #375, #376, #377, #378, #379, #380, #381, #382
 - `src/community-tools/utilities/advanced-calculators.ts` — planned; implementation not created; #409, #410, #411, #412, #413
 - `src/community-tools/utilities/daily-calculators.ts` — planned; implementation not created; #401, #402, #403, #404, #405, #406, #407, #408
+- `src/community-tools/utilities/embeddable-calculator-widget.ts` — planned; implementation not created; #280
 - `src/community-tools/utilities/eye-wellbeing.ts` — planned; implementation not created; #414, #415, #416, #417
-- `src/community-tools/utilities/index.ts` — planned; implementation not created
+- `src/community-tools/utilities/index.ts` — implemented source present
+- `src/community-tools/utilities/meditation-matrix.tsx` — implemented source present; #809
 - `src/community-tools/utilities/programmatic-converter-pages.ts` — planned; implementation not created; #418
 - `src/community-tools/utilities/quantum-live-clock.tsx` — implemented source present; #419
 
 ## Blueprint features
 
+- **#280** (`utilities/embeddable-calculator-widget.ts`): যাকাত ক্যালকুলেটর, মুদ্রা কনভার্টার বা ROI টুলগুলোর জন্য ২ লাইনের <iframe> এম্বেড উইজেট স্ক্রিন, যা অন্য ব্লগে বসানো যাবে।
+- **#296** (`notifications/announcement-signal-distributor.ts`): নতুন রিপোর্ট, অফার বা গুরুত্বপূর্ণ আপডেটের বার্তা বিভিন্ন চ্যানেলে পৌঁছে দেওয়ার ডিস্ট্রিবিউটর। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৭ │ src/seo-growth/ কাজ: গুগল ও এআই সার্চে র‍্যাংকিং মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#337** (`community/reader-comments.ts`): প্রতিটি রিপোর্টের নিচে পাঠকদের মতামত ও প্রশ্ন লেখার জায়গা (Moderated Comments)
 - **#338** (`community/reader-comments.ts`): যারা পেইড রিপোর্ট কিনেছে তাদের কমেন্টের পাশে বিশেষ বিশ্বাসযোগ্যতার ব্যাজ (Verified Reader Badge)
 - **#339** (`community/reader-comments.ts`): ইনস্ট্যান্ট রিঅ্যাকশন বাটন (Insightful, Well Researched, Helpful)
@@ -136,3 +141,4 @@
 - **#428** (`admin-console/maintenance-metrics.ts`): বিজ্ঞাপনদাতাদের জন্য গোপনীয়তা-সুরক্ষিত ভিউ ও ক্লিক রিপোর্ট (Sponsor Impression Counter)
 - **#429** (`admin-console/maintenance-metrics.ts`): সার্ভার আপগ্রেডের ২৪ ঘণ্টা আগে ইউজারদের জানিয়ে দেওয়ার পরিচ্ছন্ন নোটিশ (Maintenance Countdown Banner)
 - **#430** (`admin-console/revenue-payout-ledger.ts`): প্ল্যাটফর্মে যুক্ত হওয়া লেখক, গবেষক ও অ্যাফিলিয়েট পার্টনারদের প্রাপ্য টাকা স্বয়ংক্রিয়ভাবে হিসাব করে মাস শেষে পেমেন্ট পাঠানোর লেজার। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ঘ ▸ অ্যাপের কাঠামো ও ডিজাইন ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১০ │ src/ (রুট ফাইল) কাজ: src/-এর সরাসরি ফাইল মোট: ১টি ফোল্ডার · ১টি ফাইল · ১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#809** (`utilities/meditation-matrix.tsx`): রিল্যাক্সিং অ্যানিমেশন ক্যানভাস।

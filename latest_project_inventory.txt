@@ -67,9 +67,6 @@ Imports: None
 File: src/app/api/webhooks/stripe/README.md
 Imports: None
 
-File: src/app/app-shell.tsx
-Imports: react, ../types/content-library, ../commerce-growth/ads/digital-showcase-screen, ../content-hub/catalog/open-archive-panel, ../content-hub/catalog/executive-vault-panel, ../reading-studio/reader/article-reader, ../billing-wallet/wallet/wallet-dashboard
-
 File: src/app/contact/README.md
 Imports: None
 
@@ -125,7 +122,10 @@ File: src/billing-wallet/index.ts
 Imports: None
 
 File: src/billing-wallet/payments/index.ts
-Imports: ./verified-checkout, ./privacy-payment-gateway, ./stripe-payment-gateway
+Imports: ./verified-checkout, ./privacy-payment-gateway, ./stripe-payment-gateway, ./payment-security-shield
+
+File: src/billing-wallet/payments/payment-security-shield.ts
+Imports: None
 
 File: src/billing-wallet/payments/privacy-payment-gateway.js
 Imports: None
@@ -166,9 +166,6 @@ Imports: None
 File: src/commerce-growth/ads/ad-slot-optimizer.ts
 Imports: None
 
-File: src/commerce-growth/ads/announcement-signal-distributor.ts
-Imports: None
-
 File: src/commerce-growth/ads/campaign-funnel-architect.tsx
 Imports: None
 
@@ -176,7 +173,7 @@ File: src/commerce-growth/ads/digital-showcase-screen.tsx
 Imports: react, ../../types/content-library
 
 File: src/commerce-growth/ads/index.ts
-Imports: ./digital-showcase-screen, ./ad-slot-optimizer, ./privacy-campaign-tracker, ./campaign-funnel-architect, ./announcement-signal-distributor
+Imports: ./digital-showcase-screen, ./ad-slot-optimizer, ./privacy-campaign-tracker, ./campaign-funnel-architect
 
 File: src/commerce-growth/ads/privacy-campaign-tracker.tsx
 Imports: None
@@ -247,8 +244,11 @@ Imports: None
 File: src/community-tools/messaging/README.md
 Imports: None
 
-File: src/community-tools/notifications/index.ts
+File: src/community-tools/notifications/announcement-signal-distributor.ts
 Imports: None
+
+File: src/community-tools/notifications/index.ts
+Imports: ./announcement-signal-distributor
 
 File: src/community-tools/notifications/README.md
 Imports: None
@@ -263,7 +263,10 @@ File: src/community-tools/README.md
 Imports: None
 
 File: src/community-tools/utilities/index.ts
-Imports: ./quantum-live-clock
+Imports: ./quantum-live-clock, ./meditation-matrix
+
+File: src/community-tools/utilities/meditation-matrix.tsx
+Imports: None
 
 File: src/community-tools/utilities/quantum-live-clock.tsx
 Imports: react
@@ -295,6 +298,9 @@ Imports: events, crypto
 File: src/compliance/trade-regulations.ts
 Imports: None
 
+File: src/components/app-shell.tsx
+Imports: react, ../types/content-library, ../commerce-growth/ads/digital-showcase-screen, ../content-hub/catalog/open-archive-panel, ../content-hub/catalog/executive-vault-panel, ../reading-studio/reader/article-reader, ../billing-wallet/wallet/wallet-dashboard
+
 File: src/components/device-detector.js
 Imports: None
 
@@ -302,7 +308,7 @@ File: src/components/gpu-scaler.js
 Imports: None
 
 File: src/components/index.ts
-Imports: ./device-detector, ./gpu-scaler
+Imports: ./device-detector, ./gpu-scaler, ./app-shell
 
 File: src/components/README.md
 Imports: None
@@ -539,7 +545,7 @@ File: src/content-data/tools/README.md
 Imports: None
 
 File: src/content-hub/catalog/dynamic-button-grid.tsx
-Imports: react, ../../app/app-shell
+Imports: react, ../../components/app-shell
 
 File: src/content-hub/catalog/executive-vault-panel.tsx
 Imports: react, ../../types/content-library
@@ -593,18 +599,24 @@ File: src/content-hub/search/README.md
 Imports: None
 
 File: src/database/index.ts
-Imports: None
+Imports: ./multi-tenant-db
+
+File: src/database/multi-tenant-db.ts
+Imports: pg
 
 File: src/database/README.md
 Imports: None
 
 File: src/engines/index.ts
-Imports: ./neural-pulse-reader
+Imports: ./neural-pulse-reader, ./truth-verifier-v3
 
 File: src/engines/neural-pulse-reader.ts
 Imports: events
 
 File: src/engines/README.md
+Imports: None
+
+File: src/engines/truth-verifier-v3.js
 Imports: None
 
 File: src/hooks/index.ts
@@ -616,14 +628,14 @@ Imports: None
 File: src/infrastructure/edge-failover.js
 Imports: None
 
+File: src/infrastructure/fleet-commander.ts
+Imports: None
+
 File: src/infrastructure/immutable-ledger.ts
 Imports: events, crypto
 
 File: src/infrastructure/index.ts
-Imports: ./node-validator, ./system-monitoring, ./system-logs, ./quota-manager, ./multi-tenant-db, ./payload-buffer, ./edge-failover, ./immutable-ledger
-
-File: src/infrastructure/multi-tenant-db.ts
-Imports: pg
+Imports: ./node-validator, ./system-monitoring, ./system-logs, ./quota-manager, ./payload-buffer, ./edge-failover, ./immutable-ledger, ./fleet-commander
 
 File: src/infrastructure/node-validator.ts
 Imports: None
@@ -649,8 +661,14 @@ Imports: None
 File: src/integrations/README.md
 Imports: None
 
+File: src/media-learning/audio/ambient-audio-engine.js
+Imports: None
+
+File: src/media-learning/audio/brainwave-sync.ts
+Imports: None
+
 File: src/media-learning/audio/index.ts
-Imports: ./voice-clone-shield
+Imports: ./voice-clone-shield, ./ambient-audio-engine, ./brainwave-sync
 
 File: src/media-learning/audio/README.md
 Imports: None
@@ -764,15 +782,12 @@ File: src/reading-studio/creator-studio/image-processor.ts
 Imports: None
 
 File: src/reading-studio/creator-studio/index.ts
-Imports: ./image-processor, ./editorial-humanizer, ./seo-metadata-generator, ./narrative-story-builder
+Imports: ./image-processor, ./editorial-humanizer, ./narrative-story-builder
 
 File: src/reading-studio/creator-studio/narrative-story-builder.ts
 Imports: events
 
 File: src/reading-studio/creator-studio/README.md
-Imports: None
-
-File: src/reading-studio/creator-studio/seo-metadata-generator.ts
 Imports: None
 
 File: src/reading-studio/documents/format-architect.ts
@@ -857,7 +872,7 @@ File: src/security/hybrid-auth-router.ts
 Imports: None
 
 File: src/security/index.ts
-Imports: ./brute-force-lock, ./digital-identity-shield, ./zkp-identity-core, ./login-auth, ./jwt-shield, ./access-permissions, ./hybrid-auth-router, ./vault-access-guard, ./vault-lock, ./zero-trust-sentinel, ./volatile-session-timer, ./commit-integrity-check, ./payload-deep-scan, ./encryption-core, ./advanced-encryption, ./interlock-trigger, ./intrusion-alert-system, ./emergency-kill-switch, ./ddos-mitigator, ./deception-detector, ./honeypot-bot-trap, ./defense-firewall, ./malicious-payload-parser, ./payment-security-shield, ./rate-limiter-interceptor, ./spam-immunity-guard, ./threat-analyzer
+Imports: ./brute-force-lock, ./digital-identity-shield, ./zkp-identity-core, ./login-auth, ./jwt-shield, ./access-permissions, ./hybrid-auth-router, ./vault-access-guard, ./vault-lock, ./zero-trust-sentinel, ./volatile-session-timer, ./commit-integrity-check, ./payload-deep-scan, ./encryption-core, ./advanced-encryption, ./interlock-trigger, ./intrusion-alert-system, ./emergency-kill-switch, ./ddos-mitigator, ./deception-detector, ./honeypot-bot-trap, ./defense-firewall, ./malicious-payload-parser, ./rate-limiter-interceptor, ./spam-immunity-guard, ./threat-analyzer
 
 File: src/security/interlock-trigger.ts
 Imports: None
@@ -875,9 +890,6 @@ File: src/security/malicious-payload-parser.ts
 Imports: events, crypto
 
 File: src/security/payload-deep-scan.ts
-Imports: None
-
-File: src/security/payment-security-shield.ts
 Imports: None
 
 File: src/security/rate-limiter-interceptor.ts
@@ -908,9 +920,12 @@ File: src/security/zkp-identity-core.ts
 Imports: None
 
 File: src/seo-growth/index.ts
-Imports: None
+Imports: ./seo-metadata-generator
 
 File: src/seo-growth/README.md
+Imports: None
+
+File: src/seo-growth/seo-metadata-generator.ts
 Imports: None
 
 File: src/store/button-matrix.ts
@@ -994,13 +1009,7 @@ Imports: ./agent-constructor, ./automation-logic
 File: src/workers/README.md
 Imports: None
 
-File: src/_unassigned/ambient-audio-engine.js
-Imports: None
-
 File: src/_unassigned/arbitrage-weapons.ts
-Imports: None
-
-File: src/_unassigned/brainwave-sync.ts
 Imports: None
 
 File: src/_unassigned/crypto-signal-ai.ts
@@ -1009,16 +1018,10 @@ Imports: None
 File: src/_unassigned/engagement-ghost.ts
 Imports: None
 
-File: src/_unassigned/fleet-commander.ts
-Imports: None
-
 File: src/_unassigned/influence-grid.ts
 Imports: None
 
 File: src/_unassigned/mass-psychology-hack.ts
-Imports: None
-
-File: src/_unassigned/meditation-matrix.tsx
 Imports: None
 
 File: src/_unassigned/offshore-setup-logic.ts
@@ -1049,9 +1052,6 @@ File: src/_unassigned/solomon-architect.js
 Imports: None
 
 File: src/_unassigned/stealth-post-bot.ts
-Imports: None
-
-File: src/_unassigned/truth-verifier-v3.js
 Imports: None
 
 File: src/_unassigned/vextony-final-command.js

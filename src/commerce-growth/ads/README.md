@@ -8,10 +8,9 @@
 ## Planned files
 
 - `src/commerce-growth/ads/ad-slot-optimizer.js` — implemented source present at `src/commerce-growth/ads/ad-slot-optimizer.ts`; #293
-- `src/commerce-growth/ads/announcement-signal-distributor.ts` — implemented source present; #296
 - `src/commerce-growth/ads/campaign-funnel-architect.tsx` — implemented source present; #294
 - `src/commerce-growth/ads/digital-showcase-screen.tsx` — implemented source present; #292
-- `src/commerce-growth/ads/index.ts` — planned; implementation not created
+- `src/commerce-growth/ads/index.ts` — implemented source present
 - `src/commerce-growth/ads/marketing-campaigns.ts` — planned; implementation not created; #288, #289, #290, #291
 - `src/commerce-growth/ads/privacy-campaign-tracker.tsx` — implemented source present; #295
 - `src/commerce-growth/ads/showcase-screen.ts` — planned; implementation not created; #282, #283, #284, #285, #286, #287
@@ -32,4 +31,3 @@
 - **#293** (`ad-slot-optimizer.js`): স্পন্সর স্লাইড ও বিজ্ঞাপন স্লটগুলো যেন পাঠকের পড়ায় ব্যাঘাত না ঘটিয়ে নির্ধারিত জায়গায় প্রদর্শিত হয় তার কন্ট্রোলার।
 - **#294** (`campaign-funnel-architect.tsx`): বিশেষ ক্যাম্পেইন ও অফার ল্যান্ডিং পেজের কনভার্সন ফানেল তৈরি করার কম্পোনেন্ট।
 - **#295** (`privacy-campaign-tracker.tsx`): ইউজারের ব্যক্তিগত গোপনীয়তা লঙ্ঘন না করে ক্যাম্পেইন ট্রাফিক পরিমাপ করার ড্যাশবোর্ড।
-- **#296** (`announcement-signal-distributor.ts`): নতুন রিপোর্ট, অফার বা গুরুত্বপূর্ণ আপডেটের বার্তা বিভিন্ন চ্যানেলে পৌঁছে দেওয়ার ডিস্ট্রিবিউটর। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৭ │ src/seo-growth/ কাজ: গুগল ও এআই সার্চে র‍্যাংকিং মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────

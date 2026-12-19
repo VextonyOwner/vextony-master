@@ -8,7 +8,8 @@
 ## Planned files
 
 - `src/billing-wallet/payments/hybrid-checkout-modal.tsx` — planned; implementation not created; #229
-- `src/billing-wallet/payments/index.ts` — planned; implementation not created
+- `src/billing-wallet/payments/index.ts` — implemented source present
+- `src/billing-wallet/payments/payment-security-shield.ts` — implemented source present; #712
 - `src/billing-wallet/payments/privacy-payment-gateway.js` — implemented source present; #231
 - `src/billing-wallet/payments/refund-processor.ts` — planned; implementation not created; #228
 - `src/billing-wallet/payments/stripe-payment-gateway.ts` — implemented source present; #230
@@ -28,3 +29,4 @@
 - **#229** (`hybrid-checkout-modal.tsx`): আন্তর্জাতিক কার্ড (Stripe) এবং আঞ্চলিক পেমেন্ট মাধ্যম নির্বাচন করে নিরাপদে চেকআউট করার মডাল স্ক্রিন।
 - **#230** (`stripe-payment-gateway.ts`): Stripe পেমেন্ট গেটওয়ের সাথে সার্ভার-সাইড সংযোগ, পেমেন্ট সেশন তৈরি এবং লেনদেন যাচাই করার ইঞ্জিন।
 - **#231** (`privacy-payment-gateway.js`): গোপনীয়তা-সুরক্ষিত বিকল্প পেমেন্ট প্রসেসিং গেটওয়ে মডিউল। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#712** (`payment-security-shield.ts`): পেমেন্ট লেনদেনে জালিয়াতি প্রতিরোধক শিল্ড।

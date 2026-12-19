@@ -10,7 +10,7 @@
 | `src/app/api/search/route.ts` | `src/app/api/search/route.ts` (route entrypoint থাকবে) | 125, 126 | `GET`; request validation, search engine ও quota manager | উচ্চ |
 | `src/app/layout.tsx` | `src/app/layout.tsx` (Next layout থাকবে) | 001 | `metadata`, `viewport`, `RootLayout` | উচ্চ |
 | `src/app/page.tsx` | `src/app/page.tsx` (Next page থাকবে) | 001 | `SovereignRootHomePage`; main grid render | উচ্চ |
-| `src/components/AmbientAudioEngine.js` | `src/_unassigned/ambient-audio-engine.js` | মেলে না | `GlobalAudioEngine`; Web Audio ambient/chime helper | কম |
+| `src/components/AmbientAudioEngine.js` | `src/media-learning/audio/ambient-audio-engine.js` | মেলে না | `GlobalAudioEngine`; Web Audio ambient/chime helper | কম |
 | `src/components/DynamicFeed.tsx` | `src/features/discovery/components/reading-feed.tsx` | 142 | `DynamicFeed`; feed item rendering | মাঝারি |
 | `src/components/Dynamic_Button_Grid.tsx` | `src/features/app-shell/components/main-grid.tsx` | 001 | `DynamicButtonGrid`; `MasterGridOrchestrator` wrapper | উচ্চ |
 | `src/components/Holographic_Engine.ts` | `src/features/design-system/services/holographic-engine.ts` | মেলে না | `HolographicEngine`, `GlobalHolographicCore`, `getEngine` | মাঝারি |
@@ -59,7 +59,7 @@
 | `src/lib/core-ai/agent-constructor.ts` | `src/features/automation/services/agent-constructor.ts` | মেলে না | `VextonyAgentConstructor`, `hydrateUniversalAgentMatrix`; no matching scheduled-digest behavior | কম |
 | `src/lib/core-ai/neural-core-injector.ts` | `src/features/intelligence/services/neural-stream-injector.ts` | মেলে না | `VextonyNeuralCoreInjector`, `interceptAndSanitizeNeuralStream` | কম |
 | `src/lib/core-ai/vortex.brain.ts` | `src/features/discovery/services/vortex-router.ts` | মেলে না | `VortexDataBrainCoreEngine`, `executeParallelVortexStreamRouting`; no matching popularity-ranking behavior | কম |
-| `src/lib/forensics/Truth_Verifier_V3.js` | `src/_unassigned/truth-verifier-v3.js` | মেলে না | No named export; no verifiable matching feature established | কম |
+| `src/lib/forensics/Truth_Verifier_V3.js` | `src/engines/truth-verifier-v3.js` | মেলে না | No named export; no verifiable matching feature established | কম |
 | `src/lib/forensics/black-parser.ts` | `src/features/trust-safety/services/payload-sanitizer.ts` | 123 | `BlackParser`, `sanitizeAndParsePayload`, quarantine logs | মাঝারি |
 | `src/lib/forensics/deception-detector.ts` | `src/features/trust-safety/services/deception-detection.ts` | 122 | `VextonyDeceptionDetector`, `hydrateUniversalDeceptionMatrix` | মাঝারি |
 | `src/lib/forensics/deep-scan-tool.ts` | `src/features/security/services/deep-scan.ts` | মেলে না | `VextonyDeepScanTool`, `engageHeuristicSensors`; no matching blueprint feature | কম |
@@ -68,18 +68,18 @@
 | `src/lib/forensics/encryption-core.ts` | `src/features/security/services/encryption-core.ts` | মেলে না | `VextonyEncryptionCore`, `generateSovereignPayloadHash` | কম |
 | `src/lib/forensics/format-architect.ts` | `src/features/documents/services/format-architect.ts` | 202 | `VextonyFormatArchitect`, `compileSanitizedStructuralFormat` | মাঝারি |
 | `src/lib/forensics/propaganda-detector.ts` | `src/features/compliance/services/content-safety-filter.ts` | 116 | `VextonyPropagandaDetector`, `analyzeTextInboundPropaganda` | মাঝারি |
-| `src/lib/influence/brainwave-sync.ts` | `src/_unassigned/brainwave-sync.ts` | মেলে না | `VextonyBrainwaveSync`; sync registry with no matching blueprint feature | কম |
+| `src/lib/influence/brainwave-sync.ts` | `src/media-learning/audio/brainwave-sync.ts` | মেলে না | `VextonyBrainwaveSync`; sync registry with no matching blueprint feature | কম |
 | `src/lib/influence/engagement-ghost.ts` | `src/_unassigned/engagement-ghost.ts` | মেলে না | `VextonyEngagementGhost`; robots/engagement matrix | কম |
 | `src/lib/influence/influence-grid.ts` | `src/_unassigned/influence-grid.ts` | মেলে না | `VextonyInfluenceGrid`; regional influence matrix | কম |
 | `src/lib/influence/mass-psychology-hack.ts` | `src/_unassigned/mass-psychology-hack.ts` | মেলে না | `VextonyMassPsychologyHack`; psychographic matrix | কম |
-| `src/lib/influence/meditation-matrix.ts` | `src/_unassigned/meditation-matrix.ts` | মেলে না | `VextonyMeditationMatrix`; regional matrix; no matching feature identified | কম |
+| `src/lib/influence/meditation-matrix.ts` | `src/community-tools/utilities/meditation-matrix.tsx` | মেলে না | `VextonyMeditationMatrix`; regional matrix; no matching feature identified | কম |
 | `src/lib/influence/mental-shield.ts` | `src/features/compliance/services/content-protection.ts` | 116 | `VextonyMentalShield`; paid-zone protection registry | কম |
 | `src/lib/influence/persuading-logic.ts` | `src/_unassigned/persuading-logic.ts` | মেলে না | `VextonyPersuadingLogic`; regional persuasion template | কম |
 | `src/lib/marketing-growth/Automation_Logic.ts` | `src/features/automation/services/automation-logic.ts` | মেলে না | `AutomationLogicCoreEngine`, `triggerAutopilotMemoryDefragmentation` | কম |
 | `src/lib/marketing-growth/Shadow_Crawl_Parasite.js` | `src/_unassigned/shadow-crawl-parasite.js` | মেলে না | No named export; crawler/parasite implementation has no blueprint match | কম |
 | `src/lib/marketing-growth/auto-funnel-architect.ts` | `src/features/marketing/services/funnel-architect.ts` | 321 | `VextonyAutoFunnelArchitect`, `FunnelStepBlueprint` | মাঝারি |
 | `src/lib/marketing-growth/direct-source-bot.ts` | `src/features/marketplace/services/direct-sourcing.ts` | 237 | `VextonyDirectSourceBot`, `SupplierInventoryContract` | কম |
-| `src/lib/marketing-growth/fleet-commander.ts` | `src/_unassigned/fleet-commander.ts` | মেলে না | `VextonyFleetCommander`; fleet registry and integrity check | কম |
+| `src/lib/marketing-growth/fleet-commander.ts` | `src/infrastructure/fleet-commander.ts` | মেলে না | `VextonyFleetCommander`; fleet registry and integrity check | কম |
 | `src/lib/marketing-growth/ghost-marketer.ts` | `src/features/marketing/services/campaign-planner.ts` | 320, 322 | `VextonyGhostMarketer`, `MarketingCampaignBlueprint` | কম |
 | `src/lib/marketing-growth/shadow-influencer-network.ts` | `src/_unassigned/shadow-influencer-network.ts` | মেলে না | `VextonyShadowInfluencerNetwork`; network node verification | কম |
 | `src/lib/marketing-growth/signal-distributor.ts` | `src/features/marketing/services/signal-distributor.ts` | মেলে না | `VextonySignalDistributor`, `SignalEventBlueprint` | কম |

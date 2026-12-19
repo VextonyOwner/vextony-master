@@ -21,7 +21,6 @@ export * as deceptionDetector from "./deception-detector";
 export * as honeypotBotTrap from "./honeypot-bot-trap";
 export * as defenseFirewall from "./defense-firewall";
 export * as maliciousPayloadParser from "./malicious-payload-parser";
-export * as paymentSecurityShield from "./payment-security-shield";
 export * as rateLimiterInterceptor from "./rate-limiter-interceptor";
 export * as spamImmunityGuard from "./spam-immunity-guard";
 export * as threatAnalyzer from "./threat-analyzer";

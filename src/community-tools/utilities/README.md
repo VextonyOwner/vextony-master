@@ -9,13 +9,16 @@
 
 - `src/community-tools/utilities/advanced-calculators.ts` — planned; implementation not created; #409, #410, #411, #412, #413
 - `src/community-tools/utilities/daily-calculators.ts` — planned; implementation not created; #401, #402, #403, #404, #405, #406, #407, #408
+- `src/community-tools/utilities/embeddable-calculator-widget.ts` — planned; implementation not created; #280
 - `src/community-tools/utilities/eye-wellbeing.ts` — planned; implementation not created; #414, #415, #416, #417
-- `src/community-tools/utilities/index.ts` — planned; implementation not created
+- `src/community-tools/utilities/index.ts` — implemented source present
+- `src/community-tools/utilities/meditation-matrix.tsx` — implemented source present; #809
 - `src/community-tools/utilities/programmatic-converter-pages.ts` — planned; implementation not created; #418
 - `src/community-tools/utilities/quantum-live-clock.tsx` — implemented source present; #419
 
 ## Blueprint features
 
+- **#280** (`embeddable-calculator-widget.ts`): যাকাত ক্যালকুলেটর, মুদ্রা কনভার্টার বা ROI টুলগুলোর জন্য ২ লাইনের <iframe> এম্বেড উইজেট স্ক্রিন, যা অন্য ব্লগে বসানো যাবে।
 - **#401** (`daily-calculators.ts`): সার্চ বারে যেকোনো অঙ্ক লিখলেই তাৎক্ষণিক উত্তর দেখানো (Instant Search Calculator)
 - **#402** (`daily-calculators.ts`): বিশ্বের ১৬০+ মুদ্রার বিনিময় হার হিসাব করার কনভার্টার (Live Currency Converter)
 - **#403** (`daily-calculators.ts`): দৈর্ঘ্য, ওজন, তাপমাত্রা, ক্ষেত্রফল ও ডেটা স্টোরেজ (MB/GB/TB) রূপান্তর (Unit Converter)
@@ -35,3 +38,4 @@
 - **#417** (`eye-wellbeing.ts`): নির্ধারিত ঘুমের সময় হলে স্বয়ংক্রিয়ভাবে ডার্ক মোড ও নীরব নোটিফিকেশন চালু করা (Bedtime Reading Mode)
 - **#418** (`programmatic-converter-pages.ts`): একটি মাত্র কোড ফাইল দিয়ে হাজার হাজার নির্দিষ্ট সার্চ পেজ তৈরি করা (যেমন: "USD to BDT Today", "100 Gram Gold Zakat in Bangladesh", "SAR to BDT")।
 - **#419** (`quantum-live-clock.tsx`): হেডার ও ড্যাশবোর্ডে ইউজারের স্থানীয় সময় ও তারিখ নিখুঁতভাবে দেখানোর লাইভ ঘড়ি উইজেট। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#809** (`meditation-matrix.tsx`): রিল্যাক্সিং অ্যানিমেশন ক্যানভাস।

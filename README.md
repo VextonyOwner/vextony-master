@@ -11,15 +11,11 @@
 - `.env.example` — planned; implementation not created
 - `.github/workflows/ci-check.yml` — planned; implementation not created; #799
 - `public/llms.txt` — planned; implementation not created; #796
-- `src/_unassigned/ambient-audio-engine.js` — implemented source present; #802
 - `src/_unassigned/arbitrage-weapons.ts` — implemented source present; #801
-- `src/_unassigned/brainwave-sync.ts` — implemented source present; #803
 - `src/_unassigned/crypto-signal-ai.py` — implemented source present at `src/_unassigned/crypto-signal-ai.ts`; #804
 - `src/_unassigned/engagement-ghost.ts` — implemented source present; #805
-- `src/_unassigned/fleet-commander.ts` — implemented source present; #806
 - `src/_unassigned/influence-grid.json` — implemented source present at `src/_unassigned/influence-grid.ts`; #807
 - `src/_unassigned/mass-psychology-hack.ts` — implemented source present; #808
-- `src/_unassigned/meditation-matrix.tsx` — implemented source present; #809
 - `src/_unassigned/offshore-setup-logic.ts` — implemented source present; #810
 - `src/_unassigned/omega-point-logic.js` — implemented source present; #811
 - `src/_unassigned/ops-payload.ts` — implemented source present; #812
@@ -29,7 +25,6 @@
 - `src/_unassigned/shadow-influencer-network.ts` — implemented source present; #816
 - `src/_unassigned/solomon-architect.js` — implemented source present; #817
 - `src/_unassigned/stealth-post-bot.ts` — implemented source present; #818
-- `src/_unassigned/truth-verifier-v3.js` — implemented source present; #819
 - `src/_unassigned/vextony-final-command.js` — implemented source present; #820
 - `src/ai-missions/content-localization/01-content-writer.ts` — planned; implementation not created; #569
 - `src/ai-missions/content-localization/03-cultural-localizer.ts` — planned; implementation not created; #570
@@ -70,14 +65,12 @@
 - `src/app/api/search/route.ts` — implemented source present; #457
 - `src/app/api/webhooks/sslcommerz/route.ts` — planned; implementation not created; #453
 - `src/app/api/webhooks/stripe/route.ts` — planned; implementation not created; #452
-- `src/app/app-shell.ts` — implemented source present at `src/app/app-shell.tsx`; #432, #433, #434, #435, #436, #437, #438, #439
 - `src/app/contact/page.tsx` — planned; implementation not created; #450
 - `src/app/layout.tsx` — implemented source present; #445
 - `src/app/manifest.ts` — planned; implementation not created; #444
 - `src/app/opengraph-image.tsx` — planned; implementation not created; #443
 - `src/app/page.tsx` — implemented source present; #446
 - `src/app/privacy-policy/page.tsx` — planned; implementation not created; #448
-- `src/app/release-ledger.ts` — planned; implementation not created; #440
 - `src/app/robots.ts` — planned; implementation not created; #442
 - `src/app/sitemap.ts` — planned; implementation not created; #441
 - `src/app/terms/page.tsx` — planned; implementation not created; #449
@@ -94,7 +87,8 @@
 - `src/billing-wallet/billing/shariah-banking-shield.ts` — implemented source present; #243
 - `src/billing-wallet/index.ts` — planned; implementation not created
 - `src/billing-wallet/payments/hybrid-checkout-modal.tsx` — planned; implementation not created; #229
-- `src/billing-wallet/payments/index.ts` — planned; implementation not created
+- `src/billing-wallet/payments/index.ts` — implemented source present
+- `src/billing-wallet/payments/payment-security-shield.ts` — implemented source present; #712
 - `src/billing-wallet/payments/privacy-payment-gateway.js` — implemented source present; #231
 - `src/billing-wallet/payments/refund-processor.ts` — planned; implementation not created; #228
 - `src/billing-wallet/payments/stripe-payment-gateway.ts` — implemented source present; #230
@@ -108,10 +102,9 @@
 - `src/billing-wallet/wallet/wallet-dashboard.ts` — implemented source present at `src/billing-wallet/wallet/wallet-dashboard.tsx`; #208, #209, #210, #211, #212, #213, #214, #215
 - `src/billing-wallet/wallet/web3-wallet-connect.js` — implemented source present; #219
 - `src/commerce-growth/ads/ad-slot-optimizer.js` — implemented source present at `src/commerce-growth/ads/ad-slot-optimizer.ts`; #293
-- `src/commerce-growth/ads/announcement-signal-distributor.ts` — implemented source present; #296
 - `src/commerce-growth/ads/campaign-funnel-architect.tsx` — implemented source present; #294
 - `src/commerce-growth/ads/digital-showcase-screen.tsx` — implemented source present; #292
-- `src/commerce-growth/ads/index.ts` — planned; implementation not created
+- `src/commerce-growth/ads/index.ts` — implemented source present
 - `src/commerce-growth/ads/marketing-campaigns.ts` — planned; implementation not created; #288, #289, #290, #291
 - `src/commerce-growth/ads/privacy-campaign-tracker.tsx` — implemented source present; #295
 - `src/commerce-growth/ads/showcase-screen.ts` — planned; implementation not created; #282, #283, #284, #285, #286, #287
@@ -123,7 +116,6 @@
 - `src/commerce-growth/marketplace/partner-portals.ts` — planned; implementation not created; #269, #270, #271
 - `src/commerce-growth/marketplace/supplier-blacklist.json` — implemented source present at `src/commerce-growth/marketplace/supplier-blacklist.ts`; #273
 - `src/commerce-growth/marketplace/vendor-services.ts` — planned; implementation not created; #266, #267, #268
-- `src/commerce-growth/rewards/embeddable-calculator-widget.ts` — planned; implementation not created; #280
 - `src/commerce-growth/rewards/index.ts` — planned; implementation not created
 - `src/commerce-growth/rewards/referral-rewards.ts` — planned; implementation not created; #276, #277, #278, #279
 - `src/commerce-growth/rewards/unlock-by-share-gate.ts` — planned; implementation not created; #281
@@ -151,7 +143,8 @@
 - `src/community-tools/messaging/index.ts` — planned; implementation not created
 - `src/community-tools/messaging/live-briefings.ts` — planned; implementation not created; #351, #352, #353
 - `src/community-tools/notifications/alert-center.ts` — planned; implementation not created; #359, #360, #361, #362, #363, #364, #365
-- `src/community-tools/notifications/index.ts` — planned; implementation not created
+- `src/community-tools/notifications/announcement-signal-distributor.ts` — implemented source present; #296
+- `src/community-tools/notifications/index.ts` — implemented source present
 - `src/community-tools/notifications/whatsapp-telegram-digest.ts` — planned; implementation not created; #366
 - `src/community-tools/organizations/client-crm.ts` — planned; implementation not created; #385, #386, #387, #388
 - `src/community-tools/organizations/editorial-team.ts` — planned; implementation not created; #389, #390, #391, #392
@@ -162,11 +155,12 @@
 - `src/community-tools/organizations/team-workspace.ts` — planned; implementation not created; #375, #376, #377, #378, #379, #380, #381, #382
 - `src/community-tools/utilities/advanced-calculators.ts` — planned; implementation not created; #409, #410, #411, #412, #413
 - `src/community-tools/utilities/daily-calculators.ts` — planned; implementation not created; #401, #402, #403, #404, #405, #406, #407, #408
+- `src/community-tools/utilities/embeddable-calculator-widget.ts` — planned; implementation not created; #280
 - `src/community-tools/utilities/eye-wellbeing.ts` — planned; implementation not created; #414, #415, #416, #417
-- `src/community-tools/utilities/index.ts` — planned; implementation not created
+- `src/community-tools/utilities/index.ts` — implemented source present
+- `src/community-tools/utilities/meditation-matrix.tsx` — implemented source present; #809
 - `src/community-tools/utilities/programmatic-converter-pages.ts` — planned; implementation not created; #418
 - `src/community-tools/utilities/quantum-live-clock.tsx` — implemented source present; #419
-- `src/compliance/Sovereign_Master_Constitution_Brain.ts` — implemented source present at `src/compliance/sovereign-constitution.ts`; #746
 - `src/compliance/consumer-rights.ts` — planned; implementation not created; #729, #730, #731
 - `src/compliance/cookie-consent-ledger.ts` — planned; implementation not created; #741
 - `src/compliance/dmca-watermark-guard.ts` — planned; implementation not created; #740
@@ -178,16 +172,18 @@
 - `src/compliance/legal-trust-charter.ts` — implemented source present; #742
 - `src/compliance/mental-shield.ts` — implemented source present; #745
 - `src/compliance/propaganda-detector.ts` — implemented source present; #744
+- `src/compliance/Sovereign_Master_Constitution_Brain.ts` — implemented source present at `src/compliance/sovereign-constitution.ts`; #746
 - `src/compliance/trade-regulations.ts` — implemented source present; #743
 - `src/compliance/zakat-nisab-live-oracle.ts` — planned; implementation not created; #738
 - `src/components/accessibility-audit.ts` — planned; implementation not created; #505, #506, #507
 - `src/components/accessibility-core.ts` — planned; implementation not created; #497, #498, #499, #500, #501, #502, #503, #504
 - `src/components/adaptive-navigation-shell.ts` — planned; implementation not created; #508
+- `src/components/app-shell.tsx` — implemented source present; #432, #433, #434, #435, #436, #437, #438, #439
 - `src/components/device-addons.ts` — planned; implementation not created; #480, #481, #482
 - `src/components/device-detector.js` — implemented source present; #509
 - `src/components/device-layout.ts` — planned; implementation not created; #472, #473, #474, #475, #476, #477, #478, #479
 - `src/components/gpu-scaler.js` — implemented source present; #510
-- `src/components/index.ts` — planned; implementation not created
+- `src/components/index.ts` — implemented source present
 - `src/components/navigation-bars.ts` — planned; implementation not created; #483, #484, #485, #486, #487, #488, #489, #490
 - `src/components/navigation-menus.ts` — planned; implementation not created; #491, #492, #493, #494, #495, #496
 - `src/components/space-telemetry-widget.tsx` — planned; implementation not created; #511
@@ -199,6 +195,7 @@
 - `src/config/language-registry.ts` — planned; implementation not created; #532, #533, #534, #535, #536, #537, #538, #539
 - `src/config/live-language-manager.js` — implemented source present; #545
 - `src/config/localization-brain.ts` — planned; implementation not created; #546
+- `src/config/release-ledger.ts` — planned; implementation not created; #440
 - `src/content-data/articles/free-zone/aerospace-space-free.ts` — implemented source present; #159
 - `src/content-data/articles/free-zone/agriculture-free.ts` — implemented source present; #160
 - `src/content-data/articles/free-zone/astral-gate-pillars.ts` — implemented source present; #161
@@ -283,18 +280,20 @@
 - `src/content-hub/search/search-filters.ts` — planned; implementation not created; #038, #039, #040, #041, #042, #043, #044, #045
 - `src/content-hub/search/search-ranking-brain.ts` — planned; implementation not created; #050
 - `src/content-hub/search/smart-search.ts` — planned; implementation not created; #046, #047, #048
-- `src/database/index.ts` — planned; implementation not created
+- `src/database/index.ts` — implemented source present
 - `src/database/migrations.ts` — planned; implementation not created; #794
+- `src/database/multi-tenant-db.ts` — implemented source present; #784
 - `src/database/query-connection-pooler.ts` — planned; implementation not created; #795
 - `src/database/schema.ts` — planned; implementation not created; #791, #792
 - `src/database/seed.ts` — planned; implementation not created; #793
 - `src/engines/ai-token-cost-watchdog.ts` — planned; implementation not created; #564
 - `src/engines/conversion-funnel-tracker.ts` — planned; implementation not created; #566
 - `src/engines/hallucination-citation-verifier.ts` — planned; implementation not created; #565
-- `src/engines/index.ts` — planned; implementation not created
+- `src/engines/index.ts` — implemented source present
 - `src/engines/llm-fallback-router.ts` — planned; implementation not created; #563
 - `src/engines/neural-pulse-reader.ts` — implemented source present; #567
 - `src/engines/readership-analytics.ts` — planned; implementation not created; #558, #559, #560, #561, #562
+- `src/engines/truth-verifier-v3.js` — implemented source present; #819
 - `src/hooks/index.ts` — planned; implementation not created
 - `src/hooks/use-debounce.ts` — planned; implementation not created; #531
 - `src/hooks/use-local-storage.ts` — planned; implementation not created; #530
@@ -305,11 +304,11 @@
 - `src/infrastructure/distributed-tracing.ts` — planned; implementation not created; #782
 - `src/infrastructure/edge-failover.ts` — implemented source present; #769
 - `src/infrastructure/file-uploader.ts` — planned; implementation not created; #780
+- `src/infrastructure/fleet-commander.ts` — implemented source present; #806
 - `src/infrastructure/graceful-shutdown-handler.ts` — planned; implementation not created; #778
 - `src/infrastructure/image-cdn-optimizer.ts` — planned; implementation not created; #781
 - `src/infrastructure/immutable-ledger.ts` — implemented source present; #785
-- `src/infrastructure/index.ts` — planned; implementation not created
-- `src/infrastructure/multi-tenant-db.ts` — implemented source present; #784
+- `src/infrastructure/index.ts` — implemented source present
 - `src/infrastructure/node-validator.ts` — implemented source present; #789
 - `src/infrastructure/payload-buffer.ts` — implemented source present; #786
 - `src/infrastructure/proxy-image-cache.ts` — planned; implementation not created; #790
@@ -328,19 +327,21 @@
 - `src/integrations/regional-markets.ts` — planned; implementation not created; #610, #611, #612, #613, #614
 - `src/integrations/third-party-sync.ts` — planned; implementation not created; #604, #605, #606, #607, #608, #609
 - `src/integrations/transactional-template-engine.ts` — planned; implementation not created; #621
+- `src/media-learning/audio/ambient-audio-engine.js` — implemented source present; #802
 - `src/media-learning/audio/audio-bookmarks.ts` — planned; implementation not created; #131
 - `src/media-learning/audio/audio-narrator.ts` — planned; implementation not created; #123, #124, #125, #126, #127, #128, #129, #130
-- `src/media-learning/audio/index.ts` — planned; implementation not created
+- `src/media-learning/audio/brainwave-sync.ts` — implemented source present; #803
+- `src/media-learning/audio/index.ts` — implemented source present
 - `src/media-learning/audio/voice-clone-shield.js` — implemented source present at `src/media-learning/audio/voice-clone-shield.ts`; #132
 - `src/media-learning/index.ts` — planned; implementation not created
 - `src/media-learning/knowledge-hub/help-glossary.ts` — planned; implementation not created; #152, #153, #154, #155, #156, #157
 - `src/media-learning/knowledge-hub/index.ts` — planned; implementation not created
 - `src/media-learning/knowledge-hub/socratic-dialogue-engine.ts` — implemented source present; #158
 - `src/media-learning/learning/index.ts` — planned; implementation not created
+- `src/media-learning/learning/knowledge-games.ts` — planned; implementation not created; #142, #143, #144, #145
 - `src/media-learning/learning/study-tracks.ts` — planned; implementation not created; #147, #148, #149, #150, #151
 - `src/media-learning/video/dual-subtitles.ts` — planned; implementation not created; #141
 - `src/media-learning/video/index.ts` — planned; implementation not created
-- `src/media-learning/video/knowledge-games.ts` — planned; implementation not created; #142, #143, #144, #145
 - `src/media-learning/video/video-player.ts` — planned; implementation not created; #133, #134, #135, #136, #137, #138, #139, #140
 - `src/media-learning/video/video-script-architect.ts` — implemented source present; #146
 - `src/middleware.ts` — implemented source present; #431
@@ -376,10 +377,9 @@
 - `src/reading-studio/creator-studio/dynamic-social-og-generator.ts` — planned; implementation not created; #110
 - `src/reading-studio/creator-studio/editorial-humanizer.ts` — implemented source present; #112
 - `src/reading-studio/creator-studio/image-processor.ts` — implemented source present; #111
-- `src/reading-studio/creator-studio/index.ts` — planned; implementation not created
+- `src/reading-studio/creator-studio/index.ts` — implemented source present
 - `src/reading-studio/creator-studio/narrative-story-builder.ts` — implemented source present; #114
 - `src/reading-studio/creator-studio/publishing-flow.ts` — planned; implementation not created; #104, #105, #106, #107, #108, #109
-- `src/reading-studio/creator-studio/seo-metadata-generator.ts` — implemented source present; #115
 - `src/reading-studio/creator-studio/visual-cards.ts` — planned; implementation not created; #100, #101, #102, #103
 - `src/reading-studio/documents/citation-pdf-verifier.ts` — planned; implementation not created; #098
 - `src/reading-studio/documents/document-viewer.ts` — planned; implementation not created; #093, #094, #095, #096, #097
@@ -415,7 +415,7 @@
 - `src/security/google-one-tap-login.ts` — planned; implementation not created; #682
 - `src/security/honeypot-bot-trap.ts` — implemented source present; #713
 - `src/security/hybrid-auth-router.ts` — implemented source present; #690
-- `src/security/index.ts` — planned; implementation not created
+- `src/security/index.ts` — implemented source present
 - `src/security/interlock-trigger.ts` — implemented source present; #705
 - `src/security/intrusion-alert-system.js` — implemented source present; #699
 - `src/security/jwt-shield.ts` — implemented source present; #693
@@ -424,11 +424,9 @@
 - `src/security/malicious-payload-parser.ts` — implemented source present; #714
 - `src/security/multi-account-keys.ts` — planned; implementation not created; #643, #644, #645
 - `src/security/payload-deep-scan.ts` — implemented source present; #704
-- `src/security/payment-security-shield.ts` — implemented source present; #712
 - `src/security/privacy-controls.ts` — planned; implementation not created; #658, #659, #660, #661, #662, #663, #664, #665
 - `src/security/prompt-injection-sanitizer.ts` — planned; implementation not created; #688
 - `src/security/rate-limiter-interceptor.ts` — implemented source present; #707
-- `src/security/session-auth-store.ts` — planned; implementation not created; #691
 - `src/security/session-provider.tsx` — planned; implementation not created; #683
 - `src/security/spam-immunity-guard.ts` — implemented source present; #709
 - `src/security/threat-analyzer.ts` — implemented source present; #711
@@ -441,14 +439,16 @@
 - `src/security/zero-trust-sentinel.ts` — implemented source present; #695
 - `src/security/zkp-identity-core.ts` — implemented source present; #696
 - `src/seo-growth/ai-citation-optimizer.ts` — planned; implementation not created; #298
-- `src/seo-growth/index.ts` — planned; implementation not created
+- `src/seo-growth/index.ts` — implemented source present
 - `src/seo-growth/indexnow-instant-ping.ts` — planned; implementation not created; #299
 - `src/seo-growth/json-ld-schema.ts` — planned; implementation not created; #297
 - `src/seo-growth/llms-full.ts` — planned; implementation not created; #300
+- `src/seo-growth/seo-metadata-generator.ts` — implemented source present; #115
 - `src/store/button-matrix.ts` — implemented source present; #527
 - `src/store/global-state-hydrator.ts` — implemented source present; #526
 - `src/store/index.ts` — planned; implementation not created
 - `src/store/offline-conflict-resolver.ts` — planned; implementation not created; #525
+- `src/store/session-auth-store.ts` — planned; implementation not created; #691
 - `src/store/workspace-profiles.ts` — planned; implementation not created; #521, #522, #523, #524
 - `src/store/workspace-tabs.ts` — planned; implementation not created; #513, #514, #515, #516, #517, #518, #519, #520
 - `src/styles/display-contrast.ts` — planned; implementation not created; #466, #467, #468
@@ -598,7 +598,7 @@
 - **#112** (`src/reading-studio/creator-studio/editorial-humanizer.ts`): এআই দিয়ে লেখা খসড়া আর্টিকেলকে মানুষের স্বাভাবিক লেখার ছন্দে ও প্রাঞ্জল ভাষায় রূপান্তর করার এডিটোরিয়াল ইঞ্জিন।
 - **#113** (`src/reading-studio/creator-studio/content-execution-engine.ts`): নতুন আর্টিকেল বা রিসার্চ সামারি তৈরি ও সম্পাদনা করার মূল প্রোডাকশন ইঞ্জিন।
 - **#114** (`src/reading-studio/creator-studio/narrative-story-builder.ts`): ঐতিহাসিক, বৈজ্ঞানিক ও শিক্ষামূলক বিষয়গুলোকে গল্পের ছলে সহজবোধ্য করে সাজানোর কন্টেন্ট মডিউল।
-- **#115** (`src/reading-studio/creator-studio/seo-metadata-generator.ts`): প্রতিটি আর্টিকেল ও পেজের জন্য গুগল-বান্ধব SEO শিরোনাম (Title), বিবরণ (Meta Description) এবং ওপেনগ্রাফ ট্যাগ তৈরির ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#115** (`src/seo-growth/seo-metadata-generator.ts`): প্রতিটি আর্টিকেল ও পেজের জন্য গুগল-বান্ধব SEO শিরোনাম (Title), বিবরণ (Meta Description) এবং ওপেনগ্রাফ ট্যাগ তৈরির ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#116** (`src/reading-studio/intelligence/smart-summary.ts`): দীর্ঘ রিপোর্টের মূল ৩টি পয়েন্ট এক ক্লিকে সংক্ষিপ্ত আকারে দেখানো (Executive Key Takeaways)
 - **#117** (`src/reading-studio/intelligence/smart-summary.ts`): ইউজার যে রিপোর্ট পড়ছে তার সাথে প্রাসঙ্গিক অন্য রিপোর্টগুলো নিচে সাজিয়ে দেওয়া (Related Briefs)
 - **#118** (`src/reading-studio/intelligence/smart-summary.ts`): রিপোর্টের কোনো জটিল বা কারিগরি লাইন সিলেক্ট করলে সহজ ভাষায় ব্যাখ্যা দেখানো (Inline Concept Explainer)
@@ -625,10 +625,10 @@
 - **#139** (`src/media-learning/video/video-player.ts`): দুর্বল ইন্টারনেটে ভিডিওর ছবি বন্ধ রেখে শুধু অডিও চালানো (Audio-Only Stream Mode)
 - **#140** (`src/media-learning/video/video-player.ts`): গবেষণা ভিডিওর কোনো চার্ট বা স্লাইড এক ক্লিকে পরিষ্কার ছবি হিসেবে সেভ করা (Video Frame Screenshot)
 - **#141** (`src/media-learning/video/dual-subtitles.ts`): ভিডিও দেখার সময় নিচে একই সাথে দুটি ভাষায় (যেমন ইংরেজি ও বাংলা) সাবটাইটেল দেখা (Dual-Language Subtitles)
-- **#142** (`src/media-learning/video/knowledge-games.ts`): ইতিহাস, বিজ্ঞান, ভূগোল ও অর্থনীতির ওপর প্রতিদিন ৫টি পরিচ্ছন্ন সাধারণ জ্ঞান প্রশ্নোত্তর (Daily Knowledge Trivia)
-- **#143** (`src/media-learning/video/knowledge-games.ts`): অবসর সময়ে মস্তিষ্কের ব্যায়ামের জন্য ক্লাসিক শব্দ-ধাঁধা ও লজিক পাজল
-- **#144** (`src/media-learning/video/knowledge-games.ts`): মানব ইতিহাসের গুরুত্বপূর্ণ আবিষ্কার ও ঘটনাগুলো টাইমলাইনে ঘুরে দেখা (Historical Timeline Explorer)
-- **#145** (`src/media-learning/video/knowledge-games.ts`): ইন্টারনেট সংযোগ চলে গেলে অবসর কাটানোর জন্য হালকা ক্লাসিক অফলাইন মিনি-গেম
+- **#142** (`src/media-learning/learning/knowledge-games.ts`): ইতিহাস, বিজ্ঞান, ভূগোল ও অর্থনীতির ওপর প্রতিদিন ৫টি পরিচ্ছন্ন সাধারণ জ্ঞান প্রশ্নোত্তর (Daily Knowledge Trivia)
+- **#143** (`src/media-learning/learning/knowledge-games.ts`): অবসর সময়ে মস্তিষ্কের ব্যায়ামের জন্য ক্লাসিক শব্দ-ধাঁধা ও লজিক পাজল
+- **#144** (`src/media-learning/learning/knowledge-games.ts`): মানব ইতিহাসের গুরুত্বপূর্ণ আবিষ্কার ও ঘটনাগুলো টাইমলাইনে ঘুরে দেখা (Historical Timeline Explorer)
+- **#145** (`src/media-learning/learning/knowledge-games.ts`): ইন্টারনেট সংযোগ চলে গেলে অবসর কাটানোর জন্য হালকা ক্লাসিক অফলাইন মিনি-গেম
 - **#146** (`src/media-learning/video/video-script-architect.ts`): গবেষণা রিপোর্ট থেকে শিক্ষামূলক ভিডিও ও অডিও ব্রিফিংয়ের স্ক্রিপ্ট ও চ্যাপ্টার টাইমস্ট্যাম্প তৈরি করার ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#147** (`src/media-learning/learning/study-tracks.ts`): নতুন থেকে বিশেষজ্ঞ পর্যায়ের পাঠকদের জন্য সাজানো ধারাবাহিক পাঠ্যক্রম (Curated Reading Tracks)
 - **#148** (`src/media-learning/learning/study-tracks.ts`): দীর্ঘ রিপোর্ট পড়ার পর মূল বিষয়গুলো মনে রাখার জন্য ঐচ্ছিক প্রশ্নোত্তর (Concept Self-Check)
@@ -763,7 +763,7 @@
 - **#277** (`src/commerce-growth/rewards/referral-rewards.ts`): বন্ধুদের সাইন-আপে পাওয়া বোনাস রিডিং ক্রেডিটের হিসাব (Referral Bonus Tracker)
 - **#278** (`src/commerce-growth/rewards/referral-rewards.ts`): নিয়মিত পাঠকদের জন্য সম্মাননা ও মাইলফলক ব্যাজ (Verified Member Badges)
 - **#279** (`src/commerce-growth/rewards/referral-rewards.ts`): প্রাইভেসি-সচেতন ইউজারদের জন্য ট্র্যাকিং প্যারামিটার ছাড়া ক্লিন ইনভাইট লিংক (Zero- Tracking Referral Link)
-- **#280** (`src/commerce-growth/rewards/embeddable-calculator-widget.ts`): যাকাত ক্যালকুলেটর, মুদ্রা কনভার্টার বা ROI টুলগুলোর জন্য ২ লাইনের <iframe> এম্বেড উইজেট স্ক্রিন, যা অন্য ব্লগে বসানো যাবে।
+- **#280** (`src/community-tools/utilities/embeddable-calculator-widget.ts`): যাকাত ক্যালকুলেটর, মুদ্রা কনভার্টার বা ROI টুলগুলোর জন্য ২ লাইনের <iframe> এম্বেড উইজেট স্ক্রিন, যা অন্য ব্লগে বসানো যাবে।
 - **#281** (`src/commerce-growth/rewards/unlock-by-share-gate.ts`): পেইড রিপোর্ট বা টুল আনলক করার পপ-আপ UI: "৩ জন বন্ধুকে রেফার করলে এই রিপোর্টটি ফ্রি আনলক হবে"। ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#282** (`src/commerce-growth/ads/showcase-screen.ts`): ৩.৫ সেকেন্ডের স্মুথ অটো-লুপ সিনেমা স্ক্রিন (Digital Showcase Screen)
 - **#283** (`src/commerce-growth/ads/showcase-screen.ts`): শুধুমাত্র ওপরের ডান কোণার নির্দিষ্ট Explore ↗ বাটনে ক্লিক করলেই গন্তব্যে যাওয়ার ব্যবস্থা
@@ -779,7 +779,7 @@
 - **#293** (`src/commerce-growth/ads/ad-slot-optimizer.js`): স্পন্সর স্লাইড ও বিজ্ঞাপন স্লটগুলো যেন পাঠকের পড়ায় ব্যাঘাত না ঘটিয়ে নির্ধারিত জায়গায় প্রদর্শিত হয় তার কন্ট্রোলার।
 - **#294** (`src/commerce-growth/ads/campaign-funnel-architect.tsx`): বিশেষ ক্যাম্পেইন ও অফার ল্যান্ডিং পেজের কনভার্সন ফানেল তৈরি করার কম্পোনেন্ট।
 - **#295** (`src/commerce-growth/ads/privacy-campaign-tracker.tsx`): ইউজারের ব্যক্তিগত গোপনীয়তা লঙ্ঘন না করে ক্যাম্পেইন ট্রাফিক পরিমাপ করার ড্যাশবোর্ড।
-- **#296** (`src/commerce-growth/ads/announcement-signal-distributor.ts`): নতুন রিপোর্ট, অফার বা গুরুত্বপূর্ণ আপডেটের বার্তা বিভিন্ন চ্যানেলে পৌঁছে দেওয়ার ডিস্ট্রিবিউটর। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৭ │ src/seo-growth/ কাজ: গুগল ও এআই সার্চে র‍্যাংকিং মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#296** (`src/community-tools/notifications/announcement-signal-distributor.ts`): নতুন রিপোর্ট, অফার বা গুরুত্বপূর্ণ আপডেটের বার্তা বিভিন্ন চ্যানেলে পৌঁছে দেওয়ার ডিস্ট্রিবিউটর। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৭ │ src/seo-growth/ কাজ: গুগল ও এআই সার্চে র‍্যাংকিং মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#297** (`src/seo-growth/json-ld-schema.ts`): গুগল সার্চে আপনার আর্টিকেল, কোর্স, FAQ এবং রিভিউগুলোকে স্টার রেটিং ও প্রশ্নোত্তরসহ (Rich Snippets) আকর্ষণীয়ভাবে দেখানোর স্ট্রাকচার্ড ডেটা জেনারেটর।
 - **#298** (`src/seo-growth/ai-citation-optimizer.ts`): প্রতিটি আর্টিকেল ও টুলের শুরুতে সংক্ষিপ্ত "Direct Answer Block" সাজানো, যাতে ChatGPT, Perplexity ও Google AI Overview-তে আপনার সাইট ১ নম্বরে উদ্ধৃত (Cite) হয়।
 - **#299** (`src/seo-growth/indexnow-instant-ping.ts`): আপনার সাইটে নতুন কোনো আর্টিকেল বা টুল পাবলিশ হওয়ার সাথে সাথেই Microsoft Bing, Yandex এবং সার্চ ইঞ্জিনগুলোকে সরাসরি সিগন্যাল (IndexNow API) পাঠিয়ে ১ মিনিটের মধ্যে ইনডেক্স করানো।
@@ -915,15 +915,15 @@
 - **#429** (`src/community-tools/admin-console/maintenance-metrics.ts`): সার্ভার আপগ্রেডের ২৪ ঘণ্টা আগে ইউজারদের জানিয়ে দেওয়ার পরিচ্ছন্ন নোটিশ (Maintenance Countdown Banner)
 - **#430** (`src/community-tools/admin-console/revenue-payout-ledger.ts`): প্ল্যাটফর্মে যুক্ত হওয়া লেখক, গবেষক ও অ্যাফিলিয়েট পার্টনারদের প্রাপ্য টাকা স্বয়ংক্রিয়ভাবে হিসাব করে মাস শেষে পেমেন্ট পাঠানোর লেজার। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ঘ ▸ অ্যাপের কাঠামো ও ডিজাইন ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১০ │ src/ (রুট ফাইল) কাজ: src/-এর সরাসরি ফাইল মোট: ১টি ফোল্ডার · ১টি ফাইল · ১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#431** (`src/middleware.ts`): Next.js-এর মূল এজ রাউটিং, নিরাপত্তা ও সাবডোমেন গেটকিপার। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১১ │ src/app/ কাজ: Next.js-এর পেজ রুট, API রুট ও অ্যাপের মূল ফ্রেম মোট: ১৫টি ফোল্ডার · ১৯টি ফাইল · ২৬টি ফিচার/UI (এই ফোল্ডারে index.ts নেই) ⚠ কেন index.ts নেই: Next.js App Router নিজেই page.tsx ও route.ts দেখে রুট বানায়। এখানে index.ts রাখলে বিল্ডে কনফ্লিক্ট বা এরর হতে পারে — তাই এই ফোল্ডারের কোথাও index.ts বসবে না। ════════════════════════════════════════════════════════════════════════════════════════════════════ 🗺 ফোল্ডার-মানচিত্র (গঠন এক নজরে) src/app/ ├── 📄 app-shell · release-ledger · sitemap · robots · opengraph-image · manifest · layout · page (৮টি ফাইল) ├── 📂 about/ ................ page.tsx → /about ├── 📂 privacy-policy/ ....... page.tsx → /privacy-policy ├── 📂 terms/ ................ page.tsx → /terms ├── 📂 contact/ .............. page.tsx → /contact ├── 📂 trust-center/ ......... page.tsx → /trust-center └── 📂 api/ (নিজস্ব ফাইল নেই — শুধু রুট-গ্রুপ) ├── 📂 webhooks/ (নিজস্ব ফাইল নেই) │ ├── 📂 stripe/ ....... route.ts → POST /api/webhooks/stripe │ └── 📂 sslcommerz/ ... route.ts → POST /api/webhooks/sslcommerz ├── 📂 auth/ (নিজস্ব ফাইল নেই) │ └── 📂 [...nextauth]/ route.ts → /api/auth/* ├── 📂 health/ ........... route.ts → GET /api/health ├── 📂 cron/ ............. route.ts → /api/cron └── 📂 search/ ........... route.ts → /api/search ────────────────────────────────────────────────────────────────────────────────────────────────
-- **#432** (`src/app/app-shell.ts`): মূল অ্যাপ ও ওয়েবসাইটের ইউনিফাইড লেআউট ফ্রেম
-- **#433** (`src/app/app-shell.ts`): সব ফোল্ডারের প্লাগ-অ্যান্ড-প্লে সংযোগ ব্যবস্থা (মূল কোডে হাত না দিয়ে নতুন ফিচার যোগ করা)
-- **#434** (`src/app/app-shell.ts`): গ্লোবাল ইউজার সেশন, থিম ও কারেন্সি স্টেট সিঙ্ক
-- **#435** (`src/app/app-shell.ts`): কোনো অংশে সাময়িক ত্রুটি হলে পুরো পেজ ক্র্যাশ না করে নিরাপদ রিকভারি স্ক্রিন (Error Boundary)
-- **#436** (`src/app/app-shell.ts`): প্রোগ্রামিং ফাইল যেন কখনোই বাটন বা শিরোনাম হিসেবে না দেখায় তার ডিসপ্লে সেফটি গার্ড
-- **#437** (`src/app/app-shell.ts`): পেজ লোডিংয়ের সময় স্মুথ স্কেলিটন শিমার (Skeleton Loader)
-- **#438** (`src/app/app-shell.ts`): মডাল ও ড্রপডাউন পপ-আপের কেন্দ্রীয় স্তর নিয়ন্ত্রণ (Z-Index Layer Manager)
-- **#439** (`src/app/app-shell.ts`): ভুল করে কোনো নোট মুছে ফেললে বা বুকমার্ক সরালে কীবোর্ডে Ctrl+Z বা Undo বাটনে চেপে আগের অবস্থায় ফেরা
-- **#440** (`src/app/release-ledger.ts`): ওয়েব, মোবাইল এবং ডেস্কটপ অ্যাপের সব আপডেটের সমন্বিত ভার্সন ইতিহাস (Cross-Platform Release Ledger)
+- **#432** (`src/components/app-shell.tsx`): মূল অ্যাপ ও ওয়েবসাইটের ইউনিফাইড লেআউট ফ্রেম
+- **#433** (`src/components/app-shell.tsx`): সব ফোল্ডারের প্লাগ-অ্যান্ড-প্লে সংযোগ ব্যবস্থা (মূল কোডে হাত না দিয়ে নতুন ফিচার যোগ করা)
+- **#434** (`src/components/app-shell.tsx`): গ্লোবাল ইউজার সেশন, থিম ও কারেন্সি স্টেট সিঙ্ক
+- **#435** (`src/components/app-shell.tsx`): কোনো অংশে সাময়িক ত্রুটি হলে পুরো পেজ ক্র্যাশ না করে নিরাপদ রিকভারি স্ক্রিন (Error Boundary)
+- **#436** (`src/components/app-shell.tsx`): প্রোগ্রামিং ফাইল যেন কখনোই বাটন বা শিরোনাম হিসেবে না দেখায় তার ডিসপ্লে সেফটি গার্ড
+- **#437** (`src/components/app-shell.tsx`): পেজ লোডিংয়ের সময় স্মুথ স্কেলিটন শিমার (Skeleton Loader)
+- **#438** (`src/components/app-shell.tsx`): মডাল ও ড্রপডাউন পপ-আপের কেন্দ্রীয় স্তর নিয়ন্ত্রণ (Z-Index Layer Manager)
+- **#439** (`src/components/app-shell.tsx`): ভুল করে কোনো নোট মুছে ফেললে বা বুকমার্ক সরালে কীবোর্ডে Ctrl+Z বা Undo বাটনে চেপে আগের অবস্থায় ফেরা
+- **#440** (`src/config/release-ledger.ts`): ওয়েব, মোবাইল এবং ডেস্কটপ অ্যাপের সব আপডেটের সমন্বিত ভার্সন ইতিহাস (Cross-Platform Release Ledger)
 - **#441** (`src/app/sitemap.ts`): নতুন আর্টিকেল বা টুল যোগ হওয়া মাত্রই ২৬৪টি ভাষার লিংক স্বয়ংক্রিয়ভাবে গুগলকে দেওয়ার ডাইনামিক সাইটম্যাপ।
 - **#442** (`src/app/robots.ts`): গুগল ও বিং বটকে ফ্রি জোনের সব পেজ ইনডেক্স করার অনুমতি দেওয়া এবং পেইড/অ্যাডমিন পেজ গোপন রাখার গার্ড।
 - **#443** (`src/app/opengraph-image.tsx`): রিপোর্ট বা টুলের লিংক ফেসবুক বা হোয়াটসঅ্যাপে শেয়ার করলে স্বয়ংক্রিয়ভাবে সুন্দর প্রিভিউ কার্ড ছবি তৈরি করা।
@@ -1174,7 +1174,7 @@
 - **#688** (`src/security/prompt-injection-sanitizer.ts`): ইউজার বা হ্যাকাররা সার্চ বক্সে গোপন কমান্ড লিখে আপনার এআই-কে বিভ্রান্ত (Prompt Injection) করার চেষ্টা করলে তা ধরে ব্লক করা।
 - **#689** (`src/security/webhook-replay-guard.ts`): হ্যাকাররা যেন পুরনো পেমেন্ট সিগন্যাল নকল করে বারবার পাঠিয়ে ফ্রি ক্রেডিট নিতে না পারে, তার টাইমস্ট্যাম্প ভেরিফিকেশন গার্ড।
 - **#690** (`src/security/hybrid-auth-router.ts`): ফ্রি ও পেইড টায়ার অনুযায়ী ইউজার রাউটিং নিয়ন্ত্রক।
-- **#691** (`src/security/session-auth-store.ts`): লগইন সেশন ও টোকেন অবস্থা সংরক্ষণকারী মডিউল।
+- **#691** (`src/store/session-auth-store.ts`): লগইন সেশন ও টোকেন অবস্থা সংরক্ষণকারী মডিউল।
 - **#692** (`src/security/vault-access-guard.ts`): পেইড কন্টেন্ট ভল্টে অননুমোদিত প্রবেশ প্রতিরোধক গার্ড।
 - **#693** (`src/security/jwt-shield.ts`): ক্রিপ্টোগ্রাফিক JWT টোকেন সুরক্ষা ও যাচাইকারী শিল্ড।
 - **#694** (`src/security/vault-lock.ts`): সংবেদনশীল ডেটা ব্লক সুরক্ষা লক।
@@ -1195,7 +1195,7 @@
 - **#709** (`src/security/spam-immunity-guard.ts`): সার্চ ও ফর্ম সাবমিশনে স্প্যাম প্রতিরোধক।
 - **#710** (`src/security/defense-firewall.ts`): ওয়েব অ্যাপ্লিকেশন ফায়ারওয়াল রুলস ইঞ্জিন।
 - **#711** (`src/security/threat-analyzer.ts`): সন্দেহজনক ট্রাফিক আচরণ বিশ্লেষণকারী।
-- **#712** (`src/security/payment-security-shield.ts`): পেমেন্ট লেনদেনে জালিয়াতি প্রতিরোধক শিল্ড।
+- **#712** (`src/billing-wallet/payments/payment-security-shield.ts`): পেমেন্ট লেনদেনে জালিয়াতি প্রতিরোধক শিল্ড।
 - **#713** (`src/security/honeypot-bot-trap.ts`): ক্ষতিকর বট শনাক্ত করে ব্লক করার ফাঁদ।
 - **#714** (`src/security/malicious-payload-parser.ts`): ক্ষতিকর পেলোড স্যানিটাইজার।
 - **#715** (`src/security/deception-detector.ts`): ভুয়া তথ্য ও প্রতারণামূলক ইনপুট শনাক্তকারী। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৪ │ src/compliance/ কাজ: আইন, নীতিমালা, গোপনীয়তা ও নৈতিক নিয়ম মোট: ১টি ফোল্ডার · ১৩টি ফাইল (+১টি index.ts) · ৩১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
@@ -1267,7 +1267,7 @@
 - **#781** (`src/infrastructure/image-cdn-optimizer.ts`): সব ছবি ও থাম্বনেইল স্বয়ংক্রিয়ভাবে আধুনিক WebP / AVIF ফরম্যাটে ছোট করে লোড করা, যাতে স্লো ইন্টারনেটেও পেজ ১ সেকেন্ডে খোলে।
 - **#782** (`src/infrastructure/distributed-tracing.ts`): ওয়েবসাইটের কোন বাটন বা API রিকোয়েস্ট কত মিলিসেকেন্ড সময় নিচ্ছে তা রিয়েল-টাইমে মেপে স্লো অংশ খুঁজে বের করা (OpenTelemetry)।
 - **#783** (`src/infrastructure/dead-letter-queue.ts`): নেটওয়ার্ক সমস্যার কারণে কোনো ইমেইল, ওয়েবহুক বা ক্রেডিট আপডেট আটকে গেলে সেটি হারিয়ে না ফেলে আলাদা নিরাপদ কিউতে রেখে পুনরায় সম্পন্ন করা।
-- **#784** (`src/infrastructure/multi-tenant-db.ts`): মাল্টি-টেন্যান্ট ডেটাবেজ কানেকশন ও ডেটা আইসোলেশন ম্যানেজার।
+- **#784** (`src/database/multi-tenant-db.ts`): মাল্টি-টেন্যান্ট ডেটাবেজ কানেকশন ও ডেটা আইসোলেশন ম্যানেজার।
 - **#785** (`src/infrastructure/immutable-ledger.ts`): অপরিবর্তনীয় লেনদেন ও অডিট খাতা।
 - **#786** (`src/infrastructure/payload-buffer.ts`): বিভিন্ন চ্যানেলের ডেটা বাফারিং ও কিউ ম্যানেজার।
 - **#787** (`src/infrastructure/quota-manager.ts`): এপিআই ও রিসোর্স ব্যবহারের কোটা নিয়ন্ত্রক।
@@ -1285,14 +1285,14 @@
 - **#799** (`.github/workflows/ci-check.yml`): GitHub-এ কোনো নতুন কোড পুশ করলেই স্বয়ংক্রিয়ভাবে বিল্ড ও এরর চেক করার নিরাপত্তা পাইপলাইন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ৩১ │ / (প্রজেক্টের রুট) কাজ: প্রজেক্টের রুটের কনফিগ ফাইল মোট: ১টি ফোল্ডার · ১টি ফাইল · ১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#800** (`.env.example`): আপনার ২৬টি API চাবির নাম ও নমুনা কাঠামোর নিরাপদ টেমপ্লেট ফাইল। ████████████████████████████████████████████████████████████████████████████████████████████████████ █ স্তর ঝ ▸ অমীমাংসিত (পর্যালোচনা বাকি) ████████████████████████████████████████████████████████████████████████████████████████████████████ ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ৩২ │ src/_unassigned/ কাজ: পর্যালোচনার অপেক্ষায় থাকা পুরনো ফাইল মোট: ১টি ফোল্ডার · ২০টি ফাইল · ২০টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#801** (`src/_unassigned/arbitrage-weapons.ts`): অমীমাংসিত টুল ডেটা ফাইল ।
-- **#802** (`src/_unassigned/ambient-audio-engine.js`): ব্যাকগ্রাউন্ড অ্যাম্বিয়েন্ট সাউন্ড ইঞ্জিন।
-- **#803** (`src/_unassigned/brainwave-sync.ts`): অডিও ফ্রিকোয়েন্সি ও পালস সিনক্রোনাইজার।
+- **#802** (`src/media-learning/audio/ambient-audio-engine.js`): ব্যাকগ্রাউন্ড অ্যাম্বিয়েন্ট সাউন্ড ইঞ্জিন।
+- **#803** (`src/media-learning/audio/brainwave-sync.ts`): অডিও ফ্রিকোয়েন্সি ও পালস সিনক্রোনাইজার।
 - **#804** (`src/_unassigned/crypto-signal-ai.py`): পাইথন ক্রিপ্টো মার্কেট বিশ্লেষণ স্ক্রিপ্ট।
 - **#805** (`src/_unassigned/engagement-ghost.ts`): পুরনো অটো-এনগেজমেন্ট স্ক্রিপ্ট।
-- **#806** (`src/_unassigned/fleet-commander.ts`): সার্ভার কন্টেইনার অর্কেস্ট্রেটর।
+- **#806** (`src/infrastructure/fleet-commander.ts`): সার্ভার কন্টেইনার অর্কেস্ট্রেটর।
 - **#807** (`src/_unassigned/influence-grid.json`): পুরনো ডেমোগ্রাফিক গ্রিড ডেটা।
 - **#808** (`src/_unassigned/mass-psychology-hack.ts`): পুরনো ট্রেন্ড সেন্টিমেন্ট স্ক্রিপ্ট।
-- **#809** (`src/_unassigned/meditation-matrix.tsx`): রিল্যাক্সিং অ্যানিমেশন ক্যানভাস।
+- **#809** (`src/community-tools/utilities/meditation-matrix.tsx`): রিল্যাক্সিং অ্যানিমেশন ক্যানভাস।
 - **#810** (`src/_unassigned/offshore-setup-logic.ts`): পুরনো কর্পোরেট স্ট্রাকচার লজিক।
 - **#811** (`src/_unassigned/omega-point-logic.js`): পুরনো থ্রেড কোঅর্ডিনেটর স্ক্রিপ্ট।
 - **#812** (`src/_unassigned/ops-payload.ts`): পুরনো অপারেশনাল পেলোড ডেটা।
@@ -1302,7 +1302,7 @@
 - **#816** (`src/_unassigned/shadow-influencer-network.ts`): পুরনো সোশ্যাল নেটওয়ার্ক স্ক্রিপ্ট।
 - **#817** (`src/_unassigned/solomon-architect.js`): পুরনো ডিসিশন ট্রি লজিক।
 - **#818** (`src/_unassigned/stealth-post-bot.ts`): পুরনো অটো-পোস্টিং স্ক্রিপ্ট।
-- **#819** (`src/_unassigned/truth-verifier-v3.js`): পুরনো ফ্যাক্ট-চেকিং স্ক্রিপ্ট।
+- **#819** (`src/engines/truth-verifier-v3.js`): পুরনো ফ্যাক্ট-চেকিং স্ক্রিপ্ট।
 - **#820** (`src/_unassigned/vextony-final-command.js`): পুরনো সিস্টেম ক্লিনআপ স্ক্রিপ্ট । ████████████████████████████████████████████████████████████████████████████████████████████████████ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ████████████████████████████████████████████████████████████████████████████████████████████████████
 
 ## Environment template

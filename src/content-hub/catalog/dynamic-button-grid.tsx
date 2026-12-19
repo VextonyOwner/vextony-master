@@ -3,7 +3,7 @@
 import React from "react";
 import MasterGridOrchestrator, {
   MasterGridOrchestratorProps
-} from "../../app/app-shell";
+} from "../../components/app-shell";
 
 // ============================================================================
 // VEXTONY DYNAMIC BUTTON GRID (CLEAN ENTRY BRIDGE)

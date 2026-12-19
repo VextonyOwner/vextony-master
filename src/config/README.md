@@ -14,9 +14,11 @@
 - `src/config/language-registry.ts` — planned; implementation not created; #532, #533, #534, #535, #536, #537, #538, #539
 - `src/config/live-language-manager.js` — implemented source present; #545
 - `src/config/localization-brain.ts` — planned; implementation not created; #546
+- `src/config/release-ledger.ts` — planned; implementation not created; #440
 
 ## Blueprint features
 
+- **#440** (`release-ledger.ts`): ওয়েব, মোবাইল এবং ডেস্কটপ অ্যাপের সব আপডেটের সমন্বিত ভার্সন ইতিহাস (Cross-Platform Release Ledger)
 - **#532** (`language-registry.ts`): ২৬৪টি ভাষা ও সাবডোমেন সিলেক্টর (en., bn., ar., es., fr., ja. ইত্যাদি)
 - **#533** (`language-registry.ts`): ভাষার নাম লিখে দ্রুত খুঁজে বের করার ইনস্ট্যান্ট সার্চ বক্স
 - **#534** (`language-registry.ts`): আরবি, উর্দু, ফার্সি ও হিব্রু ভাষার জন্য স্বয়ংক্রিয় ডান-থেকে-বামে (Auto-RTL) লেআউট

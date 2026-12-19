@@ -7,14 +7,16 @@
 
 ## Planned files
 
-- `src/database/index.ts` — planned; implementation not created
+- `src/database/index.ts` — implemented source present
 - `src/database/migrations.ts` — planned; implementation not created; #794
+- `src/database/multi-tenant-db.ts` — implemented source present; #784
 - `src/database/query-connection-pooler.ts` — planned; implementation not created; #795
 - `src/database/schema.ts` — planned; implementation not created; #791, #792
 - `src/database/seed.ts` — planned; implementation not created; #793
 
 ## Blueprint features
 
+- **#784** (`multi-tenant-db.ts`): মাল্টি-টেন্যান্ট ডেটাবেজ কানেকশন ও ডেটা আইসোলেশন ম্যানেজার।
 - **#791** (`schema.ts`): ইউজার অ্যাকাউন্ট, ওয়ালেট ক্রেডিট, ফ্রোজেন রোলওভার ব্যালেন্স, কেনা রিপোর্ট, বুকমার্ক এবং লেনদেনের আসল ডেটাবেজ টেবিল নকশা (Prisma বা Drizzle স্কিমা)।
 - **#792** (`schema.ts`): এটি ছাড়া ইউজার পেজ রিফ্রেশ করলে বা অন্য ডিভাইস থেকে লগইন করলে তার কেনা ক্রেডিট ও নোট স্থায়ীভাবে সেভ থাকবে না।
 - **#793** (`seed.ts`): প্রথমবার সার্ভার বা নতুন ডেটাবেজ চালু হলে আপনার src/content-data/ ফোল্ডারের ৪৯টি ফাইলের শিরোনাম, ক্যাটাগরি ও মেটাডেটা স্বয়ংক্রিয়ভাবে ডেটাবেজে লোড করার প্রাথমিক স্ক্রিপ্ট।

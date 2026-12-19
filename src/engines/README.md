@@ -10,10 +10,11 @@
 - `src/engines/ai-token-cost-watchdog.ts` — planned; implementation not created; #564
 - `src/engines/conversion-funnel-tracker.ts` — planned; implementation not created; #566
 - `src/engines/hallucination-citation-verifier.ts` — planned; implementation not created; #565
-- `src/engines/index.ts` — planned; implementation not created
+- `src/engines/index.ts` — implemented source present
 - `src/engines/llm-fallback-router.ts` — planned; implementation not created; #563
 - `src/engines/neural-pulse-reader.ts` — implemented source present; #567
 - `src/engines/readership-analytics.ts` — planned; implementation not created; #558, #559, #560, #561, #562
+- `src/engines/truth-verifier-v3.js` — implemented source present; #819
 
 ## Blueprint features
 
@@ -27,3 +28,4 @@
 - **#565** (`hallucination-citation-verifier.ts`): এআই কোনো আর্টিকেল বা তথ্য লিখলে, ভেতরের সূত্র বা লিংকগুলো আসলেই বাস্তব কি না তা পাবলিশ করার আগে যাচাই করা।
 - **#566** (`conversion-funnel-tracker.ts`): কতজন ভিজিটর হোমপেজে এল → কতজন আর্টিকেল পড়ল → কতজন ওয়ালেটে গেল → কতজন পেমেন্ট করল, তার ধাপে ধাপে হিসাব রাখা।
 - **#567** (`neural-pulse-reader.ts`): ইউজারের পাঠাভ্যাস ও ইন্টারঅ্যাকশন বিশ্লেষণকারী অ্যানালিটিক্স ইঞ্জিন। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২০ │ src/ai-missions/ কাজ: এআই-চালিত ব্যাকএন্ড মিশন (লোকালাইজেশন, ডেটা ফিড, SEO, নিরাপত্তা) মোট: ৫টি ফোল্ডার · ২৭টি ফাইল (+৫টি index.ts) · ২৭টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#819** (`truth-verifier-v3.js`): পুরনো ফ্যাক্ট-চেকিং স্ক্রিপ্ট।

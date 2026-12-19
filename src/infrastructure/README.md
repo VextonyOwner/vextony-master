@@ -10,13 +10,13 @@
 - `src/infrastructure/custom-domain-ssl-provisioner.ts` — planned; implementation not created; #779
 - `src/infrastructure/dead-letter-queue.ts` — planned; implementation not created; #783
 - `src/infrastructure/distributed-tracing.ts` — planned; implementation not created; #782
-- `src/infrastructure/edge-failover.ts` — implemented source present at `src/infrastructure/edge-failover.js`; #769
+- `src/infrastructure/edge-failover.ts` — implemented source present; #769
 - `src/infrastructure/file-uploader.ts` — planned; implementation not created; #780
+- `src/infrastructure/fleet-commander.ts` — implemented source present; #806
 - `src/infrastructure/graceful-shutdown-handler.ts` — planned; implementation not created; #778
 - `src/infrastructure/image-cdn-optimizer.ts` — planned; implementation not created; #781
 - `src/infrastructure/immutable-ledger.ts` — implemented source present; #785
-- `src/infrastructure/index.ts` — planned; implementation not created
-- `src/infrastructure/multi-tenant-db.ts` — implemented source present; #784
+- `src/infrastructure/index.ts` — implemented source present
 - `src/infrastructure/node-validator.ts` — implemented source present; #789
 - `src/infrastructure/payload-buffer.ts` — implemented source present; #786
 - `src/infrastructure/proxy-image-cache.ts` — planned; implementation not created; #790
@@ -52,10 +52,10 @@
 - **#781** (`image-cdn-optimizer.ts`): সব ছবি ও থাম্বনেইল স্বয়ংক্রিয়ভাবে আধুনিক WebP / AVIF ফরম্যাটে ছোট করে লোড করা, যাতে স্লো ইন্টারনেটেও পেজ ১ সেকেন্ডে খোলে।
 - **#782** (`distributed-tracing.ts`): ওয়েবসাইটের কোন বাটন বা API রিকোয়েস্ট কত মিলিসেকেন্ড সময় নিচ্ছে তা রিয়েল-টাইমে মেপে স্লো অংশ খুঁজে বের করা (OpenTelemetry)।
 - **#783** (`dead-letter-queue.ts`): নেটওয়ার্ক সমস্যার কারণে কোনো ইমেইল, ওয়েবহুক বা ক্রেডিট আপডেট আটকে গেলে সেটি হারিয়ে না ফেলে আলাদা নিরাপদ কিউতে রেখে পুনরায় সম্পন্ন করা।
-- **#784** (`multi-tenant-db.ts`): মাল্টি-টেন্যান্ট ডেটাবেজ কানেকশন ও ডেটা আইসোলেশন ম্যানেজার।
 - **#785** (`immutable-ledger.ts`): অপরিবর্তনীয় লেনদেন ও অডিট খাতা।
 - **#786** (`payload-buffer.ts`): বিভিন্ন চ্যানেলের ডেটা বাফারিং ও কিউ ম্যানেজার।
 - **#787** (`quota-manager.ts`): এপিআই ও রিসোর্স ব্যবহারের কোটা নিয়ন্ত্রক।
 - **#788** (`system-logs.ts`): সিস্টেমের কার্যক্রম ও এরর লগ সংরক্ষণকারী।
 - **#789** (`node-validator.ts`): সার্ভার নোড ও ইনবাউন্ড ডেটা টাইপ ভ্যালিডেটর ।
 - **#790** (`proxy-image-cache.ts`): AI দিয়ে তৈরি করা থাম্বনেইল ছবিগুলোর লিংক ও ফাইল ক্যাশ করে রাখা, যাতে ইউজারদের স্ক্রিনে ছবিগুলো দ্রুত লোড হয়। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৭ │ src/database/ কাজ: ডেটাবেজ স্কিমা, সিড, মাইগ্রেশন ও কানেকশন পুল মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৫টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#806** (`fleet-commander.ts`): সার্ভার কন্টেইনার অর্কেস্ট্রেটর।

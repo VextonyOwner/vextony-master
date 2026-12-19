@@ -8,22 +8,20 @@
 ## Planned files
 
 - `src/commerce-growth/ads/ad-slot-optimizer.js` — implemented source present at `src/commerce-growth/ads/ad-slot-optimizer.ts`; #293
-- `src/commerce-growth/ads/announcement-signal-distributor.ts` — implemented source present; #296
 - `src/commerce-growth/ads/campaign-funnel-architect.tsx` — implemented source present; #294
 - `src/commerce-growth/ads/digital-showcase-screen.tsx` — implemented source present; #292
-- `src/commerce-growth/ads/index.ts` — planned; implementation not created
+- `src/commerce-growth/ads/index.ts` — implemented source present
 - `src/commerce-growth/ads/marketing-campaigns.ts` — planned; implementation not created; #288, #289, #290, #291
 - `src/commerce-growth/ads/privacy-campaign-tracker.tsx` — implemented source present; #295
 - `src/commerce-growth/ads/showcase-screen.ts` — planned; implementation not created; #282, #283, #284, #285, #286, #287
 - `src/commerce-growth/index.ts` — planned; implementation not created
 - `src/commerce-growth/marketplace/affiliate-funnel-tracker.ts` — implemented source present; #275
-- `src/commerce-growth/marketplace/direct-sourcing-engine.js` — implemented source present at `src/commerce-growth/marketplace/direct-sourcing-engine.ts`; #274
+- `src/commerce-growth/marketplace/direct-sourcing-engine.js` — implemented source present; #274
 - `src/commerce-growth/marketplace/dispute-refund-arbitrator.ts` — planned; implementation not created; #272
 - `src/commerce-growth/marketplace/index.ts` — planned; implementation not created
 - `src/commerce-growth/marketplace/partner-portals.ts` — planned; implementation not created; #269, #270, #271
 - `src/commerce-growth/marketplace/supplier-blacklist.json` — implemented source present at `src/commerce-growth/marketplace/supplier-blacklist.ts`; #273
 - `src/commerce-growth/marketplace/vendor-services.ts` — planned; implementation not created; #266, #267, #268
-- `src/commerce-growth/rewards/embeddable-calculator-widget.ts` — planned; implementation not created; #280
 - `src/commerce-growth/rewards/index.ts` — planned; implementation not created
 - `src/commerce-growth/rewards/referral-rewards.ts` — planned; implementation not created; #276, #277, #278, #279
 - `src/commerce-growth/rewards/unlock-by-share-gate.ts` — planned; implementation not created; #281
@@ -62,7 +60,6 @@
 - **#277** (`rewards/referral-rewards.ts`): বন্ধুদের সাইন-আপে পাওয়া বোনাস রিডিং ক্রেডিটের হিসাব (Referral Bonus Tracker)
 - **#278** (`rewards/referral-rewards.ts`): নিয়মিত পাঠকদের জন্য সম্মাননা ও মাইলফলক ব্যাজ (Verified Member Badges)
 - **#279** (`rewards/referral-rewards.ts`): প্রাইভেসি-সচেতন ইউজারদের জন্য ট্র্যাকিং প্যারামিটার ছাড়া ক্লিন ইনভাইট লিংক (Zero- Tracking Referral Link)
-- **#280** (`rewards/embeddable-calculator-widget.ts`): যাকাত ক্যালকুলেটর, মুদ্রা কনভার্টার বা ROI টুলগুলোর জন্য ২ লাইনের <iframe> এম্বেড উইজেট স্ক্রিন, যা অন্য ব্লগে বসানো যাবে।
 - **#281** (`rewards/unlock-by-share-gate.ts`): পেইড রিপোর্ট বা টুল আনলক করার পপ-আপ UI: "৩ জন বন্ধুকে রেফার করলে এই রিপোর্টটি ফ্রি আনলক হবে"। ────────────────────────────────────────────────────────────────────────────────────────────────
 - **#282** (`ads/showcase-screen.ts`): ৩.৫ সেকেন্ডের স্মুথ অটো-লুপ সিনেমা স্ক্রিন (Digital Showcase Screen)
 - **#283** (`ads/showcase-screen.ts`): শুধুমাত্র ওপরের ডান কোণার নির্দিষ্ট Explore ↗ বাটনে ক্লিক করলেই গন্তব্যে যাওয়ার ব্যবস্থা
@@ -78,4 +75,3 @@
 - **#293** (`ads/ad-slot-optimizer.js`): স্পন্সর স্লাইড ও বিজ্ঞাপন স্লটগুলো যেন পাঠকের পড়ায় ব্যাঘাত না ঘটিয়ে নির্ধারিত জায়গায় প্রদর্শিত হয় তার কন্ট্রোলার।
 - **#294** (`ads/campaign-funnel-architect.tsx`): বিশেষ ক্যাম্পেইন ও অফার ল্যান্ডিং পেজের কনভার্সন ফানেল তৈরি করার কম্পোনেন্ট।
 - **#295** (`ads/privacy-campaign-tracker.tsx`): ইউজারের ব্যক্তিগত গোপনীয়তা লঙ্ঘন না করে ক্যাম্পেইন ট্রাফিক পরিমাপ করার ড্যাশবোর্ড।
-- **#296** (`ads/announcement-signal-distributor.ts`): নতুন রিপোর্ট, অফার বা গুরুত্বপূর্ণ আপডেটের বার্তা বিভিন্ন চ্যানেলে পৌঁছে দেওয়ার ডিস্ট্রিবিউটর। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ০৭ │ src/seo-growth/ কাজ: গুগল ও এআই সার্চে র‍্যাংকিং মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────

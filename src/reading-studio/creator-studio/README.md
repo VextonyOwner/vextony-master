@@ -11,10 +11,9 @@
 - `src/reading-studio/creator-studio/dynamic-social-og-generator.ts` — planned; implementation not created; #110
 - `src/reading-studio/creator-studio/editorial-humanizer.ts` — implemented source present; #112
 - `src/reading-studio/creator-studio/image-processor.ts` — implemented source present; #111
-- `src/reading-studio/creator-studio/index.ts` — planned; implementation not created
+- `src/reading-studio/creator-studio/index.ts` — implemented source present
 - `src/reading-studio/creator-studio/narrative-story-builder.ts` — implemented source present; #114
 - `src/reading-studio/creator-studio/publishing-flow.ts` — planned; implementation not created; #104, #105, #106, #107, #108, #109
-- `src/reading-studio/creator-studio/seo-metadata-generator.ts` — implemented source present; #115
 - `src/reading-studio/creator-studio/visual-cards.ts` — planned; implementation not created; #100, #101, #102, #103
 
 ## Blueprint features
@@ -34,4 +33,3 @@
 - **#112** (`editorial-humanizer.ts`): এআই দিয়ে লেখা খসড়া আর্টিকেলকে মানুষের স্বাভাবিক লেখার ছন্দে ও প্রাঞ্জল ভাষায় রূপান্তর করার এডিটোরিয়াল ইঞ্জিন।
 - **#113** (`content-execution-engine.ts`): নতুন আর্টিকেল বা রিসার্চ সামারি তৈরি ও সম্পাদনা করার মূল প্রোডাকশন ইঞ্জিন।
 - **#114** (`narrative-story-builder.ts`): ঐতিহাসিক, বৈজ্ঞানিক ও শিক্ষামূলক বিষয়গুলোকে গল্পের ছলে সহজবোধ্য করে সাজানোর কন্টেন্ট মডিউল।
-- **#115** (`seo-metadata-generator.ts`): প্রতিটি আর্টিকেল ও পেজের জন্য গুগল-বান্ধব SEO শিরোনাম (Title), বিবরণ (Meta Description) এবং ওপেনগ্রাফ ট্যাগ তৈরির ইঞ্জিন। ────────────────────────────────────────────────────────────────────────────────────────────────

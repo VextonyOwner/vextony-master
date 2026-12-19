@@ -7,9 +7,11 @@
 
 ## Planned files
 
+- `src/media-learning/audio/ambient-audio-engine.js` — implemented source present; #802
 - `src/media-learning/audio/audio-bookmarks.ts` — planned; implementation not created; #131
 - `src/media-learning/audio/audio-narrator.ts` — planned; implementation not created; #123, #124, #125, #126, #127, #128, #129, #130
-- `src/media-learning/audio/index.ts` — planned; implementation not created
+- `src/media-learning/audio/brainwave-sync.ts` — implemented source present; #803
+- `src/media-learning/audio/index.ts` — implemented source present
 - `src/media-learning/audio/voice-clone-shield.js` — implemented source present at `src/media-learning/audio/voice-clone-shield.ts`; #132
 
 ## Blueprint features
@@ -24,3 +26,5 @@
 - **#130** (`audio-narrator.ts`): কোলাহলপূর্ণ জায়গায় স্পষ্ট শোনার জন্য ভয়েস এনহ্যান্সার ও ভলিউম বুস্ট
 - **#131** (`audio-bookmarks.ts`): অডিও রিডার শোনার সময় হেডফোনের বাটনে বা স্ক্রিনে ট্যাপ করে নির্দিষ্ট সেকেন্ডে অডিও বুকমার্ক ও নোট যোগ করা
 - **#132** (`voice-clone-shield.js`): প্ল্যাটফর্মের অডিও ব্রিফিং ও ভয়েস ডেটা যেন কেউ অবৈধভাবে নকল বা বিকৃত করতে না পারে, তার অডিও সুরক্ষা ফিল্টার। ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#802** (`ambient-audio-engine.js`): ব্যাকগ্রাউন্ড অ্যাম্বিয়েন্ট সাউন্ড ইঞ্জিন।
+- **#803** (`brainwave-sync.ts`): অডিও ফ্রিকোয়েন্সি ও পালস সিনক্রোনাইজার।

@@ -11,6 +11,7 @@
 - `src/store/global-state-hydrator.ts` — implemented source present; #526
 - `src/store/index.ts` — planned; implementation not created
 - `src/store/offline-conflict-resolver.ts` — planned; implementation not created; #525
+- `src/store/session-auth-store.ts` — planned; implementation not created; #691
 - `src/store/workspace-profiles.ts` — planned; implementation not created; #521, #522, #523, #524
 - `src/store/workspace-tabs.ts` — planned; implementation not created; #513, #514, #515, #516, #517, #518, #519, #520
 
@@ -31,3 +32,4 @@
 - **#525** (`offline-conflict-resolver.ts`): ইউজার অফলাইনে থাকা অবস্থায় মোবাইল ও ল্যাপটপ দুই জায়গাতেই নোট লিখলে, ইন্টারনেট ফিরে এলে কোনো লেখা না হারিয়ে দুটোই একসাথে যুক্ত করার ইঞ্জিন।
 - **#526** (`global-state-hydrator.ts`): সার্ভার থেকে ক্লায়েন্টে ইউজারের ভাষা, থিম ও সেশন স্টেট সিঙ্ক করার ইঞ্জিন।
 - **#527** (`button-matrix.ts`): ড্যাশবোর্ডের বাটন ও ক্যাটাগরি ম্যাপিং রেজিস্ট্রি। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ১৫ │ src/hooks/ কাজ: কাস্টম রিঅ্যাক্ট হুক মোট: ১টি ফোল্ডার · ৪টি ফাইল (+১টি index.ts) · ৪টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────
+- **#691** (`session-auth-store.ts`): লগইন সেশন ও টোকেন অবস্থা সংরক্ষণকারী মডিউল।

@@ -25,7 +25,7 @@
 - `src/security/google-one-tap-login.ts` — planned; implementation not created; #682
 - `src/security/honeypot-bot-trap.ts` — implemented source present; #713
 - `src/security/hybrid-auth-router.ts` — implemented source present; #690
-- `src/security/index.ts` — planned; implementation not created
+- `src/security/index.ts` — implemented source present
 - `src/security/interlock-trigger.ts` — implemented source present; #705
 - `src/security/intrusion-alert-system.js` — implemented source present; #699
 - `src/security/jwt-shield.ts` — implemented source present; #693
@@ -34,11 +34,9 @@
 - `src/security/malicious-payload-parser.ts` — implemented source present; #714
 - `src/security/multi-account-keys.ts` — planned; implementation not created; #643, #644, #645
 - `src/security/payload-deep-scan.ts` — implemented source present; #704
-- `src/security/payment-security-shield.ts` — implemented source present; #712
 - `src/security/privacy-controls.ts` — planned; implementation not created; #658, #659, #660, #661, #662, #663, #664, #665
 - `src/security/prompt-injection-sanitizer.ts` — planned; implementation not created; #688
 - `src/security/rate-limiter-interceptor.ts` — implemented source present; #707
-- `src/security/session-auth-store.ts` — planned; implementation not created; #691
 - `src/security/session-provider.tsx` — planned; implementation not created; #683
 - `src/security/spam-immunity-guard.ts` — implemented source present; #709
 - `src/security/threat-analyzer.ts` — implemented source present; #711
@@ -109,7 +107,6 @@
 - **#688** (`prompt-injection-sanitizer.ts`): ইউজার বা হ্যাকাররা সার্চ বক্সে গোপন কমান্ড লিখে আপনার এআই-কে বিভ্রান্ত (Prompt Injection) করার চেষ্টা করলে তা ধরে ব্লক করা।
 - **#689** (`webhook-replay-guard.ts`): হ্যাকাররা যেন পুরনো পেমেন্ট সিগন্যাল নকল করে বারবার পাঠিয়ে ফ্রি ক্রেডিট নিতে না পারে, তার টাইমস্ট্যাম্প ভেরিফিকেশন গার্ড।
 - **#690** (`hybrid-auth-router.ts`): ফ্রি ও পেইড টায়ার অনুযায়ী ইউজার রাউটিং নিয়ন্ত্রক।
-- **#691** (`session-auth-store.ts`): লগইন সেশন ও টোকেন অবস্থা সংরক্ষণকারী মডিউল।
 - **#692** (`vault-access-guard.ts`): পেইড কন্টেন্ট ভল্টে অননুমোদিত প্রবেশ প্রতিরোধক গার্ড।
 - **#693** (`jwt-shield.ts`): ক্রিপ্টোগ্রাফিক JWT টোকেন সুরক্ষা ও যাচাইকারী শিল্ড।
 - **#694** (`vault-lock.ts`): সংবেদনশীল ডেটা ব্লক সুরক্ষা লক।
@@ -130,7 +127,6 @@
 - **#709** (`spam-immunity-guard.ts`): সার্চ ও ফর্ম সাবমিশনে স্প্যাম প্রতিরোধক।
 - **#710** (`defense-firewall.ts`): ওয়েব অ্যাপ্লিকেশন ফায়ারওয়াল রুলস ইঞ্জিন।
 - **#711** (`threat-analyzer.ts`): সন্দেহজনক ট্রাফিক আচরণ বিশ্লেষণকারী।
-- **#712** (`payment-security-shield.ts`): পেমেন্ট লেনদেনে জালিয়াতি প্রতিরোধক শিল্ড।
 - **#713** (`honeypot-bot-trap.ts`): ক্ষতিকর বট শনাক্ত করে ব্লক করার ফাঁদ।
 - **#714** (`malicious-payload-parser.ts`): ক্ষতিকর পেলোড স্যানিটাইজার।
 - **#715** (`deception-detector.ts`): ভুয়া তথ্য ও প্রতারণামূলক ইনপুট শনাক্তকারী। ════════════════════════════════════════════════════════════════════════════════════════════════════ 📁 ফোল্ডার ২৪ │ src/compliance/ কাজ: আইন, নীতিমালা, গোপনীয়তা ও নৈতিক নিয়ম মোট: ১টি ফোল্ডার · ১৩টি ফাইল (+১টি index.ts) · ৩১টি ফিচার/UI ════════════════════════════════════════════════════════════════════════════════════════════════════ ────────────────────────────────────────────────────────────────────────────────────────────────

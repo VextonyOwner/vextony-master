@@ -10,11 +10,12 @@
 - `src/components/accessibility-audit.ts` — planned; implementation not created; #505, #506, #507
 - `src/components/accessibility-core.ts` — planned; implementation not created; #497, #498, #499, #500, #501, #502, #503, #504
 - `src/components/adaptive-navigation-shell.ts` — planned; implementation not created; #508
+- `src/components/app-shell.tsx` — implemented source present; #432, #433, #434, #435, #436, #437, #438, #439
 - `src/components/device-addons.ts` — planned; implementation not created; #480, #481, #482
 - `src/components/device-detector.js` — implemented source present; #509
 - `src/components/device-layout.ts` — planned; implementation not created; #472, #473, #474, #475, #476, #477, #478, #479
 - `src/components/gpu-scaler.js` — implemented source present; #510
-- `src/components/index.ts` — planned; implementation not created
+- `src/components/index.ts` — implemented source present
 - `src/components/navigation-bars.ts` — planned; implementation not created; #483, #484, #485, #486, #487, #488, #489, #490
 - `src/components/navigation-menus.ts` — planned; implementation not created; #491, #492, #493, #494, #495, #496
 - `src/components/space-telemetry-widget.tsx` — planned; implementation not created; #511
@@ -22,6 +23,14 @@
 
 ## Blueprint features
 
+- **#432** (`app-shell.tsx`): মূল অ্যাপ ও ওয়েবসাইটের ইউনিফাইড লেআউট ফ্রেম
+- **#433** (`app-shell.tsx`): সব ফোল্ডারের প্লাগ-অ্যান্ড-প্লে সংযোগ ব্যবস্থা (মূল কোডে হাত না দিয়ে নতুন ফিচার যোগ করা)
+- **#434** (`app-shell.tsx`): গ্লোবাল ইউজার সেশন, থিম ও কারেন্সি স্টেট সিঙ্ক
+- **#435** (`app-shell.tsx`): কোনো অংশে সাময়িক ত্রুটি হলে পুরো পেজ ক্র্যাশ না করে নিরাপদ রিকভারি স্ক্রিন (Error Boundary)
+- **#436** (`app-shell.tsx`): প্রোগ্রামিং ফাইল যেন কখনোই বাটন বা শিরোনাম হিসেবে না দেখায় তার ডিসপ্লে সেফটি গার্ড
+- **#437** (`app-shell.tsx`): পেজ লোডিংয়ের সময় স্মুথ স্কেলিটন শিমার (Skeleton Loader)
+- **#438** (`app-shell.tsx`): মডাল ও ড্রপডাউন পপ-আপের কেন্দ্রীয় স্তর নিয়ন্ত্রণ (Z-Index Layer Manager)
+- **#439** (`app-shell.tsx`): ভুল করে কোনো নোট মুছে ফেললে বা বুকমার্ক সরালে কীবোর্ডে Ctrl+Z বা Undo বাটনে চেপে আগের অবস্থায় ফেরা
 - **#472** (`device-layout.ts`): Android ও iOS ফোনের নিচের অংশে বৃদ্ধাঙ্গুলি (Thumb-Zone) দিয়ে চালানোর উপযোগী বাটন লেআউট
 - **#473** (`device-layout.ts`): Windows, macOS ও Linux বড় মনিটরে মাল্টি-কলাম ওয়াইড ভিউ
 - **#474** (`device-layout.ts`): ট্যাবলেট (iPad/Android Tab) ও ফোল্ডেবল ফোনে দুই পাশে ভাগ করা (Split-View) স্ক্রিন

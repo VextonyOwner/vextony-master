@@ -1,4 +1,4 @@
-TOTAL FILES: 355
+TOTAL FILES: 363
 ========================
 
 File: src/ai-missions/content-localization/index.ts
@@ -520,6 +520,24 @@ Imports: None
 File: src/content-data/services/README.md
 Imports: None
 
+File: src/content-data/templates/free-zone/index.ts
+Imports: None
+
+File: src/content-data/templates/free-zone/README.md
+Imports: None
+
+File: src/content-data/templates/index.ts
+Imports: None
+
+File: src/content-data/templates/paid-zone/index.ts
+Imports: None
+
+File: src/content-data/templates/paid-zone/README.md
+Imports: None
+
+File: src/content-data/templates/README.md
+Imports: None
+
 File: src/content-data/tools/index.ts
 Imports: None
 
@@ -619,6 +637,12 @@ Imports: None
 File: src/engines/truth-verifier-v3.js
 Imports: None
 
+File: src/flagship-apps/index.ts
+Imports: None
+
+File: src/flagship-apps/README.md
+Imports: None
+
 File: src/hooks/index.ts
 Imports: None
 
@@ -626,7 +650,7 @@ File: src/hooks/README.md
 Imports: None
 
 File: src/index.ts
-Imports: ./middleware
+Imports: None
 
 File: src/infrastructure/edge-failover.ts
 Imports: None
@@ -1022,7 +1046,7 @@ File: src/_unassigned/engagement-ghost.ts
 Imports: None
 
 File: src/_unassigned/index.ts
-Imports: ./arbitrage-weapons, ./crypto-signal-ai, ./engagement-ghost, ./influence-grid, ./mass-psychology-hack, ./offshore-setup-logic, ./omega-point-logic, ./ops-payload, ./persuading-logic, ./saas-builder-core, ./shadow-crawl-parasite, ./shadow-influencer-network, ./solomon-architect, ./stealth-post-bot, ./vextony-final-command, ./viral-lab
+Imports: None
 
 File: src/_unassigned/influence-grid.ts
 Imports: None

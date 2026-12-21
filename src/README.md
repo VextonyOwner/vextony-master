@@ -253,6 +253,9 @@
 - `src/content-data/tools/paid-zone/dashboard-inventory.ts` — implemented source present; #206
 - `src/content-data/tools/paid-zone/index.ts` — planned; implementation not created
 - `src/content-data/tools/paid-zone/os-core-inventory.ts` — implemented source present; #207
+- `src/content-data/templates/free-zone/index.ts` — implemented source present
+- `src/content-data/templates/index.ts` — implemented source present
+- `src/content-data/templates/paid-zone/index.ts` — implemented source present
 - `src/content-hub/catalog/archive-browser.ts` — planned; implementation not created; #001, #002, #003, #004, #005, #006, #007, #008
 - `src/content-hub/catalog/catalog-loader.ts` — planned; implementation not created; #009, #010
 - `src/content-hub/catalog/dynamic-button-grid.tsx` — implemented source present; #011, #012
@@ -290,6 +293,7 @@
 - `src/engines/neural-pulse-reader.ts` — implemented source present; #567
 - `src/engines/readership-analytics.ts` — planned; implementation not created; #558, #559, #560, #561, #562
 - `src/engines/truth-verifier-v3.js` — implemented source present; #819
+- `src/flagship-apps/index.ts` — implemented source present
 - `src/hooks/index.ts` — planned; implementation not created
 - `src/hooks/use-debounce.ts` — planned; implementation not created; #531
 - `src/hooks/use-local-storage.ts` — planned; implementation not created; #530

@@ -6,6 +6,7 @@ const planPath = path.join(__dirname, "Vextony-Final-Plan-Organized.txt");
 const trackerPath = path.join(__dirname, "Vextony-Progress-Tracker.html");
 const bengaliDigits = "০১২৩৪৫৬৭৮৯";
 const toNumber = value => Number(String(value).replace(/[০-৯]/g, digit => bengaliDigits.indexOf(digit)));
+const toBengali = value => String(value).replace(/\d/g, digit => bengaliDigits[Number(digit)]);
 
 const keyMigrations = {
   "src/commerce-growth/ads/showcase-screen.ts": "src/commerce-growth/ads/digital-showcase-screen.tsx",
@@ -28,6 +29,152 @@ const keyMigrations = {
 function extractPath(value) {
   const withoutRoute = value.split(/\s+→\s+/)[0].trim();
   return withoutRoute.match(/^(\S+\/)/)?.[1] ?? withoutRoute;
+}
+
+function recalculatePlan(text) {
+  const lines = text.split(/\r?\n/);
+  const existingFolders = lines
+    .map(line => line.match(/^\s*📁\s*ফোল্ডার\s+([০-৯]+)\s*│/u))
+    .filter(Boolean)
+    .map(match => toNumber(match[1]));
+  const existingFiles = lines
+    .map(line => line.match(/^\s*📄\s*ফাইল\s+([০-৯]+)\s*│/u))
+    .filter(Boolean)
+    .map(match => toNumber(match[1]));
+  let nextFolderNumber = Math.max(0, ...existingFolders);
+  let nextFileNumber = Math.max(0, ...existingFiles);
+  let currentFolderNumber = null;
+  const nextSubfolderNumber = new Map();
+
+  for (let i = 0; i < lines.length; i++) {
+    let match = lines[i].match(/^(\s*📁\s*ফোল্ডার\s+)([০-৯]+|AUTO)(\s*│)/u);
+    if (match) {
+      currentFolderNumber = match[2] === "AUTO" ? ++nextFolderNumber : toNumber(match[2]);
+      nextSubfolderNumber.set(currentFolderNumber, 0);
+      lines[i] = `${match[1]}${toBengali(currentFolderNumber).padStart(2, "০")}${match[3]}${lines[i].slice(match[0].length)}`;
+      continue;
+    }
+
+    match = lines[i].match(/^(\s*📂\s*)([০-৯.]+|AUTO)(\s*│)/u);
+    if (match && currentFolderNumber !== null) {
+      if (match[2] === "AUTO") {
+        const subNumber = nextSubfolderNumber.get(currentFolderNumber) ?? 0;
+        lines[i] = `${match[1]}${toBengali(currentFolderNumber).padStart(2, "০")}.${toBengali(subNumber)}${match[3]}${lines[i].slice(match[0].length)}`;
+        nextSubfolderNumber.set(currentFolderNumber, subNumber + 1);
+      } else {
+        const [parent, child] = match[2].split(".");
+        if (toNumber(parent) !== currentFolderNumber) {
+          throw new Error(`Subfolder ${match[2]} is under the wrong folder`);
+        }
+        const nextNumber = Math.max(nextSubfolderNumber.get(currentFolderNumber) ?? 0, toNumber(child) + 1);
+        nextSubfolderNumber.set(currentFolderNumber, nextNumber);
+      }
+      continue;
+    }
+
+    match = lines[i].match(/^(\s*📄\s*ফাইল\s+)([০-৯]+|AUTO)(\s*│)/u);
+    if (match && match[2] === "AUTO") {
+      lines[i] = `${match[1]}${toBengali(++nextFileNumber).padStart(3, "০")}${match[3]}${lines[i].slice(match[0].length)}`;
+    }
+  }
+
+  const folderStarts = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (/^\s*📁\s*ফোল্ডার\s+[০-৯]+\s*│/u.test(lines[i])) folderStarts.push(i);
+  }
+  const folderStats = folderStarts.map((start, index) => {
+    const end = folderStarts[index + 1] ?? lines.length;
+    const header = lines[start].match(/^\s*📁\s*ফোল্ডার\s+([০-৯]+)\s*│\s*(.+)$/u);
+    const block = lines.slice(start, end);
+    const files = block
+      .map(line => line.match(/^\s*📄\s*ফাইল\s+([০-৯]+)\s*│\s*(.+)$/u))
+      .filter(Boolean)
+      .map(match => match[2].trim().split(/\s+/)[0]);
+    const indexCount = files.filter(name => name === "index.ts").length;
+    const featureCount = block.filter(line => /^\s*#[০-৯]+\s+/u.test(line)).length;
+    const subfolderCount = block.filter(line => /^\s*📂\s*[০-৯.]+\s*│/u.test(line)).length;
+    const totalLines = block
+      .map((line, offset) => line.trimStart().startsWith("মোট:") ? start + offset : -1)
+      .filter(lineNumber => lineNumber >= 0);
+    if (totalLines.length !== 1) throw new Error(`Expected one total line in folder ${header[1]}`);
+
+    const fileCount = files.length - indexCount;
+    const indent = lines[totalLines[0]].match(/^\s*/)[0];
+    const indexSuffix = indexCount ? ` (+${toBengali(indexCount)}টি index.ts)` : "";
+    lines[totalLines[0]] = `${indent}মোট: ${toBengali(subfolderCount)}টি ফোল্ডার · ${toBengali(fileCount)}টি ফাইল${indexSuffix} · ${toBengali(featureCount)}টি ফিচার/UI`;
+    return {
+      num: toNumber(header[1]),
+      path: extractPath(header[2]),
+      subfolderCount,
+      fileCount,
+      indexCount,
+      featureCount
+    };
+  });
+
+  const allFiles = lines
+    .map(line => line.match(/^\s*📄\s*ফাইল\s+([০-৯]+)\s*│\s*(.+)$/u))
+    .filter(Boolean)
+    .map(match => match[2].trim().split(/\s+/)[0]);
+  const allFeatures = lines.filter(line => /^\s*#[০-৯]+\s+/u.test(line)).length;
+  const indexCount = allFiles.filter(name => name === "index.ts").length;
+  const totalSubfolders = folderStats.reduce((sum, folder) => sum + folder.subfolderCount, 0);
+  const summaryRows = [
+    ["   • মূল ফোল্ডার", `   • মূল ফোল্ডার        : ${toBengali(folderStats.length)}টি`],
+    ["   • মোট ফোল্ডার (সাব-সহ)", `   • মোট ফোল্ডার (সাব-সহ): ${toBengali(totalSubfolders)}টি`],
+    ["   • মূল ফাইল", `   • মূল ফাইল           : ${toBengali(allFiles.length - indexCount)}টি`],
+    ["   • নতুন index.ts", `   • নতুন index.ts       : ${toBengali(indexCount)}টি  (src/app/-এ নেই)`],
+    ["   • মোট ফাইল (index-সহ)", `   • মোট ফাইল (index-সহ) : ${toBengali(allFiles.length)}টি`],
+    ["   • মোট ফিচার/UI", `   • মোট ফিচার/UI       : ${toBengali(allFeatures)}টি  (#০০১ থেকে #${toBengali(allFeatures)})`]
+  ];
+  const summaryStart = lines.findIndex(line => line.includes("📊 এক নজরে"));
+  const rulesStart = lines.findIndex(line => line.includes("🗺  সাজানোর নিয়ম"));
+  if (summaryStart < 0 || rulesStart < 0) throw new Error("Plan summary section was not found");
+  for (const [prefix, replacement] of summaryRows) {
+    const rowIndex = lines.findIndex((line, index) => index > summaryStart && index < rulesStart && line.startsWith(prefix));
+    if (rowIndex < 0) throw new Error(`Plan summary row was not found: ${prefix}`);
+    lines[rowIndex] = replacement;
+  }
+
+  const tocStart = lines.findIndex(line => line.includes("📑 সূচিপত্র"));
+  const treeStart = lines.findIndex(line => line.trim() === "vextony-master/");
+  const tocRows = [];
+  for (let i = tocStart + 1; i < treeStart; i++) {
+    if (/^\s*(?:[০-৯]+|AUTO)\s+.+?\s+[০-৯]+\s+ফাইল\s+·\s*[০-৯]+\s+ফিচার$/u.test(lines[i])) tocRows.push(i);
+  }
+  if (tocRows.length !== folderStats.length) {
+    throw new Error(`TOC has ${tocRows.length} folder rows; plan has ${folderStats.length}`);
+  }
+  tocRows.forEach((rowIndex, index) => {
+    const match = lines[rowIndex].match(/^(\s*)(?:[০-৯]+|AUTO)\s+(.+?)\s+[০-৯]+\s+ফাইল\s+·\s*[০-৯]+\s+ফিচার$/u);
+    const folder = folderStats[index];
+    const label = match[2].trimEnd();
+    if (extractPath(label) !== folder.path) {
+      throw new Error(`TOC path ${extractPath(label)} does not match ${folder.path}`);
+    }
+    lines[rowIndex] = `${match[1]}${toBengali(folder.num).padStart(2, "০")}  ${label.padEnd(37)} ${toBengali(folder.fileCount).padStart(2, " ")} ফাইল · ${toBengali(folder.featureCount).padStart(3, " ")} ফিচার`;
+  });
+
+  const contentData = folderStats.find(folder => folder.path === "src/content-data/");
+  if (contentData) {
+    for (let i = 0; i < lines.length; i++) {
+      lines[i] = lines[i].replace(
+        /(src\/content-data\/ ফোল্ডারের\s*)[০-৯]+(টি)/u,
+        `$1${toBengali(contentData.fileCount)}$2`
+      );
+    }
+  }
+  const unassigned = folderStats.find(folder => folder.path === "src/_unassigned/");
+  if (unassigned) {
+    for (let i = 0; i < lines.length; i++) {
+      lines[i] = lines[i].replace(
+        /(📂 _unassigned\/\s*\(অমীমাংসিত\s*)[০-৯]+(টি ফাইল\))/u,
+        `$1${toBengali(unassigned.fileCount + unassigned.indexCount)}$2`
+      );
+    }
+  }
+
+  return lines.join(text.includes("\r\n") ? "\r\n" : "\n");
 }
 
 function parsePlan(text) {
@@ -150,23 +297,26 @@ function validateData(layers) {
   const subs = folders.flatMap(folder => folder.subs);
   const files = subs.flatMap(subfolder => subfolder.files.map(file => ({ ...file, path: subfolder.path })));
   const features = files.flatMap(file => file.features);
-  const assertSequence = (values, max, label) => {
-    const ids = values.map(value => value.no);
+  const assertSequence = (ids, label) => {
+    const max = ids.length ? Math.max(...ids) : 0;
     if (ids.length !== max || new Set(ids).size !== max || ids.some(id => id < 1 || id > max)) {
-      throw new Error(`${label} IDs must be unique and span 001-${max}; found ${ids.length}`);
+      throw new Error(`${label} IDs must be unique and gap-free; found ${ids.length}`);
     }
   };
 
-  const folderIds = folders.map(folder => toNumber(folder.num));
-  if (folders.length !== 32 || JSON.stringify(folderIds) !== JSON.stringify(Array.from({ length: 32 }, (_, i) => i + 1))) {
-    throw new Error(`Expected 32 unique folders; found ${folders.length}`);
+  assertSequence(folders.map(folder => toNumber(folder.num)), "Folder");
+  if (new Set(folders.map(folder => folder.path)).size !== folders.length) {
+    throw new Error("Top-level folder paths must be unique");
   }
-  if (subs.length !== 98) throw new Error(`Expected 98 folder entries including subfolders; found ${subs.length}`);
-  assertSequence(files, 473, "File");
-  assertSequence(features, 821, "Feature");
-  if (files.filter(file => file.name === "index.ts").length !== 75 || files.filter(file => file.name !== "index.ts").length !== 398) {
-    throw new Error("Planned source/index totals do not match 398 + 75");
+  for (const folder of folders) {
+    folder.subs.forEach((subfolder, index) => {
+      if (subfolder.num !== `${folder.num}.${toBengali(index)}`) {
+        throw new Error(`Subfolder numbering is not continuous under ${folder.path}`);
+      }
+    });
   }
+  assertSequence(files.map(file => file.no), "File");
+  assertSequence(features.map(feature => feature.no), "Feature");
 
   const records = new Map(files.map(file => [file.no, file]));
   if (records.get(170)?.name !== "viral-lab.js" || records.get(172)?.name !== "digital-showcase-screen.tsx") {
@@ -184,13 +334,26 @@ function validateData(layers) {
   for (const [oldKey, newKey] of Object.entries(keyMigrations)) {
     if (!oldKey || !keys.has(newKey)) throw new Error(`Invalid progress-key migration: ${oldKey} -> ${newKey}`);
   }
+  const requiredIndexes = [
+    "src/content-data/templates/index.ts",
+    "src/content-data/templates/free-zone/index.ts",
+    "src/content-data/templates/paid-zone/index.ts",
+    "src/flagship-apps/index.ts"
+  ];
+  for (const indexPath of requiredIndexes) {
+    if (!keys.has(indexPath) || !fs.existsSync(path.join(root, ...indexPath.split("/")))) {
+      throw new Error(`Required folder index is missing from the plan or source tree: ${indexPath}`);
+    }
+  }
 
   return { folders, subs, files, features };
 }
 
-const plan = fs.readFileSync(planPath, "utf8");
+const originalPlan = fs.readFileSync(planPath, "utf8");
+const plan = recalculatePlan(originalPlan);
 const data = parsePlan(plan);
 const totals = validateData(data);
+if (plan !== originalPlan) fs.writeFileSync(planPath, plan, "utf8");
 const html = fs.readFileSync(trackerPath, "utf8");
 const dataStart = html.indexOf("const DATA=");
 const keyStart = html.indexOf("const KEY=");

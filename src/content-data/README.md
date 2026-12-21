@@ -2,8 +2,8 @@
 
 ## Responsibility
 
-- English: Article, course, service, and tool data separated by access tier.
-- বাংলা: অ্যাক্সেস স্তর অনুযায়ী আর্টিকেল, কোর্স, সার্ভিস ও টুলের ডেটা।
+- English: Article, course, service, tool, and downloadable template-kit data separated by access tier.
+- বাংলা: অ্যাক্সেস স্তর অনুযায়ী আর্টিকেল, কোর্স, সার্ভিস, টুল ও ডাউনলোডযোগ্য টেমপ্লেট কিটের ডেটা।
 
 ## Planned files
 
@@ -68,6 +68,9 @@
 - `src/content-data/tools/paid-zone/dashboard-inventory.ts` — implemented source present; #206
 - `src/content-data/tools/paid-zone/index.ts` — planned; implementation not created
 - `src/content-data/tools/paid-zone/os-core-inventory.ts` — implemented source present; #207
+- `src/content-data/templates/free-zone/index.ts` — implemented source present
+- `src/content-data/templates/index.ts` — implemented source present
+- `src/content-data/templates/paid-zone/index.ts` — implemented source present
 
 ## Blueprint features
 
